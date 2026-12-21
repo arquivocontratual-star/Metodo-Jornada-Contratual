@@ -115,9 +115,9 @@ mark{color:inherit;background:linear-gradient(transparent 52%,var(--hl) 52%,var(
 .gets li b{color:#fff}
 .gets svg{flex:none;width:26px;height:26px;padding:5px;border-radius:8px;background:rgba(201,127,114,.2);color:var(--rose-l);margin-top:1px}
 .intro-v{position:relative;display:flex;justify-content:center;margin-top:-6px}
-.intro-v img{width:min(64%,300px);filter:drop-shadow(0 20px 26px rgba(0,0,0,.45))}
-.intro .note{position:absolute;z-index:2;font-family:var(--hand);font-weight:700;color:var(--ink);background:var(--note);padding:.4em .7em;border-radius:6px;box-shadow:0 10px 20px -10px rgba(0,0,0,.6);font-size:20px;line-height:1;white-space:nowrap}
-.intro .n1{left:0;top:18%;transform:rotate(-5deg)}.intro .n2{right:0;top:52%;transform:rotate(4deg)}
+.intro-v img{width:min(58%,280px);filter:drop-shadow(0 20px 26px rgba(0,0,0,.45))}
+.intro .note{position:absolute;z-index:2;font-family:var(--hand);font-weight:700;color:var(--ink);background:var(--note);padding:.4em .7em;border-radius:6px;box-shadow:0 10px 20px -10px rgba(0,0,0,.6);font-size:16px;line-height:1;white-space:nowrap}
+.intro .n1{left:0;top:3%;transform:rotate(-5deg)}.intro .n2{right:0;top:21%;transform:rotate(4deg)}.intro .n3{left:0;top:42%;transform:rotate(3deg)}.intro .n4{right:0;top:60%;transform:rotate(-4deg)}.intro .n5{left:2%;top:80%;transform:rotate(-2deg)}
 .micro{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-top:14px;font-size:13.5px;color:#a9aec6}
 .micro span{display:flex;align-items:center;gap:6px}
 
@@ -343,6 +343,8 @@ body.res #resultado{display:block}
 .gab-g{display:grid;gap:26px;align-items:center}
 .gab-ph{position:relative;max-width:330px;margin:0 auto}
 .gab-ph .ph{border-radius:22px;overflow:hidden;border:6px solid #fff;transform:rotate(-2deg);box-shadow:0 30px 50px -24px rgba(0,0,0,.8);background:#fff}
+.gab-ph{margin-bottom:56px!important}
+.gab-ph .cap{position:absolute;left:-4px;bottom:-58px;transform:rotate(-3deg);max-width:60%;font-family:var(--hand);font-weight:700;font-size:23px;line-height:1.05;color:var(--rose-l)}
 .gab-ph .mini{position:absolute;right:-8px;bottom:-24px;width:42%;filter:drop-shadow(0 14px 18px rgba(0,0,0,.5))}
 .gab-t p{color:#cfd3e4}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
@@ -462,7 +464,10 @@ body.res #resultado{display:block}
 @media (min-width:760px){
   .stage{padding-top:34px}
   .intro{grid-template-columns:1.15fr .85fr;align-items:center;gap:26px}
-  .intro-v img{width:100%}
+  .intro-v img{width:84%}
+  .intro .note{font-size:17px}
+  .intro .n2,.intro .n4{right:-16%}
+  .intro .n1,.intro .n3,.intro .n5{left:0}
   .r-hero-g{grid-template-columns:1.2fr .8fr}
   .r-hero-v img{width:100%}
   .padrao{grid-template-columns:repeat(3,1fr)}
@@ -637,7 +642,7 @@ body.res #resultado{display:block}
   <section class="sec dk">
     <div class="wrap">
       <div class="gab-g">
-        <div class="gab-ph rv"><div class="ph"><img src="assets/img/gabriel.webp" alt="Gabriel, fundador da Arquivo Contratual" width="427" height="547" loading="lazy"></div><img class="mini" src="assets/img/joinha.webp" alt="" width="505" height="753" loading="lazy" aria-hidden="true"></div>
+        <div class="gab-ph rv"><div class="ph"><img src="assets/img/gabriel.webp" alt="Gabriel, fundador da Arquivo Contratual" width="427" height="547" loading="lazy"></div><img class="mini" src="assets/img/joinha.webp" alt="" width="505" height="753" loading="lazy" aria-hidden="true"><span class="cap" aria-hidden="true">o de verdade ↑<br>e o do Instagram →</span></div>
         <div class="gab-t rv">
           <span class="chip">Quem desenvolveu a Jornada Contratual</span>
           <h2 class="h2" style="color:#fff">Meu nome é <mark>Gabriel.</mark></h2>
@@ -653,6 +658,9 @@ body.res #resultado{display:block}
           <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-joinha.webp" alt="Post: Um joinha no WhatsApp fecha contrato?" width="600" height="800" loading="lazy"></a>
           <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-relaxa.webp" alt="Post: Relaxa, nada foi assinado." width="600" height="800" loading="lazy"></a>
           <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-vale.webp" alt="Post: Esse contrato vale?" width="600" height="800" loading="lazy"></a>
+          <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-word.webp" alt="Post: Abriu o Word e já escreveu Cláusula 1ª? Pulou 10 decisões." width="600" height="800" loading="lazy"></a>
+          <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-registro.webp" alt="Post: Pagou, assinou a escritura e a fazenda ainda não é sua?" width="600" height="800" loading="lazy"></a>
+          <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-regua.webp" alt="Post: Parecer de 40 páginas pra aluguel de trator?" width="600" height="800" loading="lazy"></a>
         </div>
       </div>
     </div>
@@ -745,7 +753,6 @@ body.res #resultado{display:block}
     <img src="assets/img/logo-ac-branco.png" alt="Arquivo Contratual" width="109" height="26" loading="lazy" style="height:26px;width:auto;opacity:.85">
     <p style="margin:0">© <span id="yr">2026</span> Arquivo Contratual · CNPJ 46.197.574/0001-00 · <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener">@arquivocontratual</a></p>
     <p style="margin:0">As situações do diagnóstico têm finalidade educativa e não substituem a análise do caso concreto. O Método Jornada Contratual é uma formação com materiais e ferramentas de apoio; não há promessa de faturamento, de captação de clientes ou de resultado. Pagamento, acesso e reembolso são processados pela Hubla.</p>
-    <p class="lgpd" style="margin:0"><b>Privacidade e proteção de dados (LGPD).</b> Os dados informados neste diagnóstico (nome, WhatsApp, profissão e respostas) são tratados pela Arquivo Contratual nos termos da Lei nº 13.709/2018 (Lei Geral de Proteção de Dados), apenas para apresentar o seu resultado, entrar em contato sobre ele e sobre o Método Jornada Contratual e aprimorar nossos conteúdos. Não vendemos seus dados. Eles são armazenados com medidas de segurança e acessados somente por quem precisa deles para essas finalidades, com apoio de fornecedores de tecnologia (hospedagem, planilhas e ferramentas de medição, como Meta Pixel e Microsoft Clarity, que usam cookies para entender o uso da página). Você pode, a qualquer momento, pedir acesso, correção ou exclusão dos seus dados, ou deixar de receber contatos, pelo e-mail arquivocontratual@gmail.com.</p>
   </div></footer>
 </div>
 
@@ -1002,7 +1009,7 @@ var R={
    '<button class="btn btn-p btn-full" id="go">'+(resume?'Continuar de onde parei':'Começar o diagnóstico')+' <span class="arr">→</span></button>'+
    (resume?'<button class="btn btn-g btn-full" id="reset" style="margin-top:10px;color:#cfd3e4">Recomeçar do zero</button>':'')+
    '<div class="micro"><span>⏱ cerca de 4 minutos</span><span>🔒 sem cadastro para começar</span><span>★ criado pela Arquivo Contratual · +1.900 alunos</span></div></div>'+
-   '<div class="intro-v" aria-hidden="true"><span class="note n1">qual lei se aplica?</span><span class="note n2">o que eu investigo?</span><img src="assets/img/lupa.webp" alt="" width="576" height="758"></div>'+
+   '<div class="intro-v" aria-hidden="true"><span class="note n1">qual lei se aplica?</span><span class="note n2">o que eu investigo?</span><span class="note n3">o que não pode faltar?</span><span class="note n4">quanto eu cobro?</span><span class="note n5">será que a IA fez certo?</span><img src="assets/img/lupa.webp" alt="" width="576" height="758"></div>'+
   '</div>';
   $('#go',el).onclick=function(){
     if(!S.started){S.started=true;track('QuizStart',{},true);try{gtag('event','quiz_start')}catch(e){}}
@@ -1095,7 +1102,6 @@ var R={
     '</div><input id="outra" placeholder="Qual profissão?" style="margin-top:8px;'+(prof==='outra'?'':'display:none')+'" value="'+esc(S.lead&&S.lead.outra||'')+'"><div class="err">Escolha uma opção.</div></div>'+
     '<button class="btn btn-p btn-full" type="submit">Liberar meu diagnóstico <span class="arr">→</span></button>'+
     '<p class="priv">🔒 Seus dados ficam com a Arquivo Contratual e são usados para enviar seu diagnóstico e falar com você sobre ele. Nada de spam.</p>'+
-    '<details><summary>Como tratamos seus dados (LGPD)</summary><p><b>Privacidade e proteção de dados (LGPD).</b> Os dados informados neste diagnóstico (nome, WhatsApp, profissão e respostas) são tratados pela Arquivo Contratual nos termos da Lei nº 13.709/2018 (Lei Geral de Proteção de Dados), apenas para apresentar o seu resultado, entrar em contato sobre ele e sobre o Método Jornada Contratual e aprimorar nossos conteúdos. Não vendemos seus dados. Eles são armazenados com medidas de segurança e acessados somente por quem precisa deles para essas finalidades, com apoio de fornecedores de tecnologia (hospedagem, planilhas e ferramentas de medição, como Meta Pixel e Microsoft Clarity, que usam cookies para entender o uso da página). Você pode, a qualquer momento, pedir acesso, correção ou exclusão dos seus dados, ou deixar de receber contatos, pelo e-mail arquivocontratual@gmail.com.</p></details>'+
    '</form></div>';
   var tel=$('#tel',el); tel.addEventListener('input',function(){tel.value=maskTel(tel.value)});
   $$('.prof button',el).forEach(function(b){b.onclick=function(){prof=b.getAttribute('data-p');$$('.prof button',el).forEach(function(x){x.classList.toggle('sel',x===b)});$('#outra',el).style.display=prof==='outra'?'':'none';$('#f-prof',el).classList.remove('bad');if(prof==='outra')$('#outra',el).focus()}});
@@ -1192,7 +1198,11 @@ if(location.hash==='#resultado'){
   /* quem já concluiu e volta à página recomeça do início (nome e WhatsApp ficam preenchidos no cadastro) */
   S={i:0, ans:{}, perfil:{}, started:false, lead:S.lead||null}; save(); go(0);
 }
-else { if(S.i>0&&S.i<STEPS.length){S.resumeAt=STEPS[S.i].tipo==='loader'?S.i-1:S.i;} go(0); }
+else {
+  /* quem saiu no meio e volta recomeça do zero (nome e WhatsApp, se já informados, ficam preenchidos) */
+  if(S.i>0||S.started){S={i:0, ans:{}, perfil:{}, started:false, lead:S.lead||null}; save();}
+  go(0);
+}
 var yr=$('#yr'); if(yr)yr.textContent=new Date().getFullYear();
 })();
 </script>

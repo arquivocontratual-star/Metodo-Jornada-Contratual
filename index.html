@@ -490,6 +490,40 @@ body.res #resultado{display:block}
   .btn{font-size:16px;padding:1em 1.1em}
   .etapas{grid-template-columns:1fr}
 }
+
+/* ===== ajuste visual: mesmo ambiente dos vídeos (papel, pontinhos, cores mais quentes) ===== */
+body{background:var(--cream) url(assets/img/papel.webp)}
+.lt{background:var(--cream) url(assets/img/papel.webp)}
+.pp{background:#fbf5e8 url(assets/img/papel.webp)}
+.az{background:#cfdcf0 url(assets/img/papel.webp)}
+.mint{background:url(assets/img/papel.webp),repeating-linear-gradient(135deg,#e2f2ea 0 70px,#d3ebe0 70px 140px)}
+.dk{background-color:var(--navy);background-image:radial-gradient(rgba(255,255,255,.06) 1.3px,transparent 1.9px),radial-gradient(1000px 500px at 85% -10%,#2c3358 0,transparent 60%),radial-gradient(800px 500px at -10% 110%,#272d4d 0,transparent 60%);background-size:26px 26px,auto,auto}
+.lt .chip,.pp .chip,.az .chip,.mint .chip{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn-p{box-shadow:0 5px 0 #7a3a30,0 16px 26px -12px rgba(164,87,74,.8)}
+.btn-p:active{transform:translateY(3px);box-shadow:0 2px 0 #7a3a30}
+.opt{box-shadow:0 3px 0 rgba(27,31,51,.07)}
+.stack,.guar,.hubla,.foco,.faq details,.case,.why{box-shadow:0 14px 28px -18px rgba(27,31,51,.45)}
+.az .cols li{border-color:transparent}
+/* virada: daqui pra baixo é o curso */
+.vir{background:var(--rose) url(assets/img/papel.webp);color:#fff;overflow:hidden}
+.vir .chip{background:var(--note);color:var(--navy);border:0}
+.vir .h2{color:#fff}
+.vir mark{background:none;color:var(--note)}
+.vir .lead{color:#fff6f2}
+.vir .lead b{color:#fff}
+.vir-steps{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-bottom:24px}
+.vir-steps span{font:800 13px/1 var(--sans);padding:.75em 1.05em;border-radius:99px;background:rgba(255,255,255,.22);color:#fff}
+.vir-steps .now{background:var(--navy);box-shadow:0 0 0 4px rgba(246,237,196,.75)}
+.vir-steps i{font-style:normal;font-weight:800;color:var(--note)}
+.vir-g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:28px 0 6px}
+.vir-g div{background:var(--paper);border-radius:16px;padding:16px 8px;box-shadow:0 18px 30px -16px rgba(0,0,0,.45);transform:rotate(-1.5deg)}
+.vir-g div:nth-child(2){transform:rotate(1.2deg)}
+.vir-g b{display:block;font-family:var(--hand);font-size:clamp(36px,4.4vw,48px);line-height:1;color:var(--rose-d)}
+.vir-g span{display:block;font-size:12.5px;font-weight:700;color:var(--ink2);line-height:1.3;margin-top:5px}
+.vir-down{font-family:var(--hand);font-weight:700;font-size:30px;line-height:1.1;color:var(--note);margin:22px 0 8px}
+.vir-down span{display:inline-block;animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(7px)}}
+.vir-skip{font-size:14.5px;font-weight:700;color:#fff;opacity:.92;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -545,10 +579,27 @@ body.res #resultado{display:block}
     </div>
   </section>
 
+  <!-- R2b · Virada: daqui pra baixo é o curso -->
+  <section class="sec vir">
+    <div class="wrap narrow center">
+      <div class="vir-steps rv"><span>✓ Diagnóstico</span><i>→</i><span>✓ Mapa e Guia de Bolso</span><i>→</i><span class="now">O curso</span></div>
+      <span class="chip rv">A partir daqui: o curso</span>
+      <h2 class="h2 rv"><span data-v="nome1"></span>, as 10 situações foram só uma amostra. <mark>Agora eu te apresento o curso.</mark></h2>
+      <p class="lead rv">No diagnóstico você viu 10 decisões. No dia a dia de quem atua com contratos, são centenas, e cada tipo de contrato traz as suas. O <b>Método Jornada Contratual</b> é o curso completo da Arquivo Contratual para você tomar essas decisões com segurança: o que perguntar, o que investigar e o que não pode faltar, do primeiro atendimento à assinatura.</p>
+      <div class="vir-g rv">
+        <div><b>8</b><span>módulos, um por etapa do trabalho</span></div>
+        <div><b>14</b><span>coleções de contratos com manual e modelo</span></div>
+        <div><b>+1.900</b><span>alunos estudam pelo método</span></div>
+      </div>
+      <p class="vir-down rv">Veja como o curso funciona <span>↓</span></p>
+      <a class="vir-skip" href="#oferta">Já quer ver o investimento? Ir direto para a oferta →</a>
+    </div>
+  </section>
+
   <!-- R3 · O padrão (explicação do método, igual à página atual) -->
   <section class="sec dk">
     <div class="wrap">
-      <span class="chip">Você percebeu o padrão?</span>
+      <span class="chip">O que o curso ensina primeiro</span>
       <h2 class="h2" style="color:#fff">Em todas as 10 situações, a resposta certa <mark>estava antes do documento.</mark></h2>
       <p class="lead" style="max-width:62ch">A primeira competência de quem atua com contratos não é escrever. É compreender. Todo negócio exige uma leitura da realidade antes que suas decisões sejam traduzidas em cláusulas. A Jornada Contratual ensina a distinguir três dimensões da contratação:</p>
       <div class="pyr rv" role="img" aria-label="Três dimensões da contratação: operação econômica na base, relação jurídica no meio, instrumento contratual no topo">
@@ -585,10 +636,10 @@ body.res #resultado{display:block}
   </section>
 
   <!-- R4 · O que você recebe -->
-  <section class="sec pp">
+  <section class="sec az">
     <div class="wrap">
       <div class="center rv">
-        <span class="chip">O que vem no método</span>
+        <span class="chip">O que vem no curso</span>
         <h2 class="h2">8 módulos. <mark>Um para cada etapa do trabalho.</mark></h2>
         <p class="lead" style="max-width:60ch;margin-inline:auto">Dos fundamentos do Direito Contratual a cada etapa: atendimento e honorários, diligências, parecer, estruturação e redação, revisão e entrega.</p>
       </div>
@@ -667,7 +718,7 @@ body.res #resultado{display:block}
   </section>
 
   <!-- R6 · Oferta -->
-  <section class="sec lt" id="oferta">
+  <section class="sec lt mint" id="oferta">
     <div class="wrap">
       <div class="rv">
         <span class="chip">Oferta e investimento</span>
@@ -952,6 +1003,21 @@ var TRAVA = {
  clientes:{t:'conseguir clientes de contratos', foco:`Nenhum curso sério garante clientes. O que o método entrega é o que faz o cliente confiar, voltar e indicar: <b>segurança técnica e um processo de trabalho</b> que ele percebe desde o primeiro atendimento.`, c:'base'}
 };
 
+
+/* ------------------ ABERTURA CONFORME O ANÚNCIO ------------------
+   Cada anúncio usa um link com ?ang=... para a abertura do quiz repetir
+   a mesma ideia do anúncio. Sem ?ang, aparece a abertura padrão.        */
+var ANGULOS = {
+ etapas:  {h:'Existem 6 etapas para fazer um contrato. <mark>Em qual você trava?</mark>', s:'Responda 10 situações rápidas. No final você recebe o seu mapa das 6 etapas.'},
+ padrao:  {h:'10 situações reais com contratos. <mark>Quantas você resolveria hoje?</mark>', s:'Descubra seus pontos cegos antes que o seu cliente descubra.'},
+ joinha:  {h:'Contrato de R$&nbsp;600&nbsp;mil fechado com um&nbsp;👍. <mark>Vale ou não vale?</mark>', s:'Responda esta e mais 9 situações reais. Quantas você resolveria hoje?'},
+ agro:    {h:'Arrendamento de 1&nbsp;ano pra plantar soja. <mark>Combinado, né?</mark>', s:'A lei combinou outra coisa. Teste o seu critério em 10 situações reais.'},
+ metodo:  {h:'Quer atuar com contratos? <mark>Tem método pra isso.</mark>', s:'Mas primeiro, vamos ver o quanto você sabe (ou não sabe): 10 situações reais, 4 minutos.'},
+ copia:   {h:'Ainda copiando contrato da internet? <mark>Vamos testar.</mark>', s:'10 situações reais que nenhum modelo pronto resolve. Quantas você resolveria hoje?'},
+ corajoso:{h:'Atuar com contratos sem saber resolver estas 10 situações? <mark>Corajoso. 😏</mark>', s:'Vamos ver quantas você resolve. Cada resposta vem explicada.'}
+};
+var ANG = ANGULOS[(new URLSearchParams(location.search).get('ang')||'').toLowerCase()] || ANGULOS.padrao;
+
 /* ============================ MOTOR ============================ */
 (function(){
 var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
@@ -998,15 +1064,15 @@ var R={
  intro:function(st,el){
   var resume = S.started && S.i===0 && Object.keys(S.ans).length>0;
   el.innerHTML='<div class="intro">'+
-   '<div><span class="chip">Diagnóstico gratuito · 4 min</span>'+
-   '<h1 class="h1">10 situações reais com contratos. <mark>Quantas você resolveria hoje?</mark></h1>'+
-   '<p class="sub">Descubra seus pontos cegos antes que o seu cliente descubra.</p>'+
+   '<div><span class="chip">Teste grátis · 4 min</span>'+
+   '<h1 class="h1">'+ANG.h+'</h1>'+
+   '<p class="sub">'+ANG.s+'</p>'+
    '<ul class="gets">'+
     '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Resposta comentada</b> de cada situação, com o que acontece na prática com o seu cliente</span></li>'+
     '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Seu mapa de pontos cegos</b> nas 6 etapas do trabalho com contratos</span></li>'+
     '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Guia de Bolso com 10 regras</b> para usar no próximo contrato</span></li>'+
    '</ul>'+
-   '<button class="btn btn-p btn-full" id="go">'+(resume?'Continuar de onde parei':'Começar o diagnóstico')+' <span class="arr">→</span></button>'+
+   '<button class="btn btn-p btn-full" id="go">'+(resume?'Continuar de onde parei':'Começar o teste')+' <span class="arr">→</span></button>'+
    (resume?'<button class="btn btn-g btn-full" id="reset" style="margin-top:10px;color:#cfd3e4">Recomeçar do zero</button>':'')+
    '<div class="micro"><span>⏱ cerca de 4 minutos</span><span>🔒 sem cadastro para começar</span><span>★ criado pela Arquivo Contratual · +1.900 alunos</span></div></div>'+
    '<div class="intro-v" aria-hidden="true"><span class="note n1">qual lei se aplica?</span><span class="note n2">o que eu investigo?</span><span class="note n3">o que não pode faltar?</span><span class="note n4">quanto eu cobro?</span><span class="note n5">será que a IA fez certo?</span><img src="assets/img/lupa.webp" alt="" width="576" height="758"></div>'+

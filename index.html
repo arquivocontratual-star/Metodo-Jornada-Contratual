@@ -170,6 +170,16 @@ mark{color:inherit;background:linear-gradient(transparent 52%,var(--hl) 52%,var(
 .why{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:16px;color:var(--ink2)}
 .why h4,.prat h4{margin:0 0 6px;font:800 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
 .why p:last-child,.prat p:last-child{margin:0}
+.doc.ct::before{content:"contrato"}.doc.dst::before{content:"distrato"}
+.fala{position:relative;background:#eef1fa;border-radius:18px 18px 18px 4px;padding:14px 16px}
+.fala small{display:block;font:800 11.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#46598a;margin-bottom:8px}
+.fala p{margin:0;font-size:18px;line-height:1.45;font-weight:600;color:var(--ink)}
+.wa+.fala{margin-top:12px}.case .doc{margin-top:18px}
+.dec{margin-top:12px;padding-top:12px;border-top:1px solid #c9d7ef}.dec>b{display:block;margin-bottom:4px}.dec b{color:var(--ink)}.juris p b{color:var(--ink)}
+.lei{margin:0 0 10px;padding:14px 18px;border:1.5px dashed #c9cfdf;border-radius:14px;font-size:16px;color:var(--ink2)}
+.lei h4{margin:0 0 6px;font:800 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.lei p{margin:0}
+.mom{display:inline-block;margin:0 0 12px;vertical-align:top;padding:8px 10px;border-radius:6px;background:#e8ecf7;color:#33456f;font:800 11.5px/1 var(--sans);letter-spacing:.04em}
 .prat{margin-top:10px;background:#fff6f3;border:1px solid #f0cfc7;border-left:5px solid var(--rose-d);border-radius:12px 16px 16px 12px;padding:16px 18px;font-size:16px;color:#5a3a33}
 .prat h4{color:var(--rose-d)}
 .regra{position:relative;margin:18px 4px 0;background:var(--note);border-radius:8px;padding:18px 18px 16px;box-shadow:var(--sh);transform:rotate(-1deg)}
@@ -524,6 +534,155 @@ body{background:var(--cream) url(assets/img/papel.webp)}
 .vir-down span{display:inline-block;animation:bob 1.4s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(7px)}}
 .vir-skip{font-size:14.5px;font-weight:700;color:#fff;opacity:.92;text-underline-offset:3px}
+
+/* ===== v3: decisões dos tribunais + prática ===== */
+.juris{margin-top:10px;background:#eef3fc;border:1px solid #c9d7ef;border-left:5px solid #46598a;border-radius:12px 16px 16px 12px;padding:16px 18px;font-size:16px;color:#2b3350}
+.juris h4{display:flex;align-items:center;gap:8px;margin:0 0 8px;font:800 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#46598a}
+.juris h4 svg{width:18px;height:18px;flex:none}
+.juris p{margin:0}
+.juris .jt{font-weight:800;color:var(--ink);margin-bottom:4px}
+.juris .jp{margin-top:8px;font-size:13px;color:#56607f}
+.juris .jp span{display:inline-block;margin-left:4px;background:#46598a;color:#fff;font-weight:800;font-size:11.5px;border-radius:99px;padding:3px 9px}
+.am{background:#f4d774 url(assets/img/papel.webp)}
+.am .chip{background:var(--navy);color:#fff;border-color:var(--navy)}
+.am mark{background:linear-gradient(transparent 58%,rgba(255,253,247,.85) 58%)}
+.am .lead,.am .lead b{color:var(--ink)}
+.faz{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px}
+.faz li{position:relative;background:var(--paper);border-radius:18px;padding:18px 18px 18px 72px;box-shadow:0 18px 30px -18px rgba(27,31,51,.55)}
+.faz .dot{position:absolute;left:16px;top:18px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-weight:800;font-size:16px}
+.faz li.end .dot{background:var(--rose-d)}
+.faz em{display:block;font-style:normal;font-family:var(--hand);font-size:25px;line-height:1;color:var(--rose-d)}
+.faz b{display:block;font-size:17px;line-height:1.3;margin:2px 0 6px}
+.faz p{margin:0;font-size:15.5px;line-height:1.45;color:var(--ink2)}
+.faz .sai{margin-top:12px;background:var(--ok-bg);border-radius:12px;padding:10px 12px;font-size:15px;font-weight:700;line-height:1.35;color:#1f5a40}
+.faz .sai small{display:block;font:800 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ok);margin-bottom:5px}
+.gc{display:grid;gap:20px;margin-top:26px;background:var(--paper);border-radius:22px;padding:24px 20px;box-shadow:0 24px 40px -22px rgba(27,31,51,.6)}
+.gc mark{background:linear-gradient(transparent 58%,var(--hl) 58%)}
+.gc-l{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.gc-l li{background:#fff;border:1px solid var(--line);border-left:5px solid var(--bad);border-radius:12px;padding:12px 14px}
+.gc-l b{display:block;font-size:15.5px;line-height:1.3}
+.gc-l span{display:block;font-size:14.5px;color:var(--ink2);margin-top:2px}
+.trib{display:grid;gap:14px;margin-top:26px}
+.tb{background:#fff;border-radius:18px;border-top:6px solid #46598a;padding:18px;box-shadow:0 16px 30px -18px rgba(27,31,51,.5)}
+.tb small{display:block;font:800 12px/1.3 var(--sans);letter-spacing:.04em;color:#46598a}
+.tb b{display:block;font-size:17.5px;line-height:1.3;margin:8px 0 10px}
+.tb p{margin:0;font-size:15.5px;line-height:1.45;color:var(--ink2);background:var(--note);border-radius:12px;padding:10px 12px}
+.tb i{font-style:normal;font-weight:800;color:var(--rose-d)}
+.vir-nt{margin:18px auto 0;font-size:18px;line-height:1.45;color:#fff;max-width:56ch}
+.vir-nt b{color:var(--note)}
+.ia-p{margin-top:12px;background:var(--note);border-radius:14px;padding:12px 14px;font-size:15.5px;color:var(--ink)}
+@media (min-width:760px){.faz{grid-template-columns:1fr 1fr}.gc{grid-template-columns:1fr 1fr;gap:34px;padding:32px;align-items:center}.trib{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.faz{grid-template-columns:repeat(3,1fr)}}
+
+/* ===== v4: caso real ===== */
+.selo{display:inline-flex;align-items:center;font:800 11.5px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;background:var(--navy);color:var(--note);border-radius:99px;padding:8px 12px;margin:0 8px 8px 0}
+.case .cn{margin:12px 0 0;font-size:16px;color:var(--ink2)}
+.cam{list-style:none;margin:0;padding:0}
+.cam li{position:relative;padding:0 0 12px 26px}
+.cam li::before{content:"";position:absolute;left:3px;top:6px;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid #46598a}
+.cam li:not(.fim)::after{content:"";position:absolute;left:10.5px;top:22px;bottom:-4px;width:2px;background:#b9c8e4}
+.cam li.fim::before{background:#46598a}
+.cam b{display:block;font-size:15px;color:var(--ink)}
+.cam span{display:block;font-size:15.5px;line-height:1.4}
+.cam li.fim span{font-weight:700;color:var(--ink)}
+
+/* ===== v4: página ===== */
+.ml{width:min(78%,380px);height:auto;margin:6px auto 26px}
+.nos{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:26px 0 10px}
+.nos i{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:800 clamp(13px,3.6vw,19px)/1 var(--sans);font-style:normal;color:#fff;background:var(--ok)}
+.nos i.r{background:var(--bad)}
+.nos-l{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;font-weight:700;color:var(--ink2);margin:0 0 20px}
+.nos-l span{display:inline-flex;align-items:center;gap:7px}.nos-l i{width:13px;height:13px;border-radius:50%;background:var(--ok)}.nos-l i.r{background:var(--bad)}
+.riscos{display:grid;gap:12px}
+.rk{display:grid;grid-template-columns:40px 1fr;gap:12px 14px;background:#fff;border-radius:16px;border-left:6px solid var(--bad);padding:16px;box-shadow:0 14px 28px -18px rgba(27,31,51,.45);margin-bottom:0}
+.riscos details .rk{margin-top:12px}
+.rk-n{width:40px;height:40px;border-radius:50%;background:var(--bad);color:#fff;display:grid;place-items:center;font-weight:800}
+.rk small{display:block;font:700 12.5px/1.3 var(--sans);color:var(--ink3)}
+.rk p{margin:4px 0 0;font-size:16px;font-weight:600;line-height:1.4}
+.rk-v{grid-column:2;background:var(--bad-bg);border-radius:10px;padding:9px 12px}
+.rk-v b{font-size:18px;line-height:1.2;color:var(--bad)}
+.riscos summary{cursor:pointer;font-weight:800;font-size:16px;color:var(--bad);padding:8px 2px}
+.rk-f{font-family:var(--hand);font-weight:700;font-size:clamp(28px,5vw,36px);line-height:1.08;margin:12px 0 0;color:var(--bad)}
+.ad{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:16px}
+.ad li{background:var(--paper);border-radius:20px;padding:18px;box-shadow:0 20px 34px -20px rgba(27,31,51,.6)}
+.ad .q{font-family:var(--hand);font-weight:700;font-size:30px;line-height:1;margin:0 0 12px}
+.ad2{display:grid;gap:10px}
+.ad2>div{border-radius:14px;padding:13px 15px;font-size:16.5px;line-height:1.4;font-weight:600}
+.ad2 small{display:block;font:800 11.5px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-bottom:7px}
+.de{background:#f1efe9;color:#5d6072}.de small{color:#6a6d80}
+.pa{background:var(--ok-bg);color:#184b35}.pa small{color:var(--ok)}
+.ad .pr{margin:12px 0 0;font-size:15px;line-height:1.45;color:var(--ink2)}.ad .pr b{color:var(--rose-d)}
+.fase{margin-top:22px;background:var(--paper);color:var(--ink);border-radius:22px;padding:16px;box-shadow:0 24px 44px -24px rgba(0,0,0,.8)}
+.ft{display:flex;flex-wrap:wrap;gap:8px}
+.ft button{border:2px solid var(--line);background:#fff;border-radius:99px;padding:12px 16px;font-weight:700;font-size:15px;cursor:pointer;text-align:left}
+.ft button[aria-selected=true]{background:var(--rose-d);border-color:var(--rose-d);color:#fff}
+.fp{padding:18px 4px 4px}.fp .ent{font-size:17px;margin:0 0 12px}.fp .ent b{color:var(--rose-d)}
+.f3{display:grid;gap:10px}.f3>div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+.f3 small{display:block;font:800 13px/1.2 var(--sans);color:var(--hl-d);margin-bottom:6px}.f3 p{margin:0;font-size:16px;font-weight:600;line-height:1.4}
+.art{background:var(--navy);color:#fff;border-radius:18px;padding:18px 20px;margin-top:24px}
+.art small{font:800 12.5px/1 var(--sans);color:var(--note)}.art p{margin:8px 0 0;font-size:18px;font-weight:600;line-height:1.4}
+.duo{display:grid;gap:14px;margin-top:14px}
+.cs{background:#fff;border-radius:18px;padding:18px;box-shadow:0 16px 30px -18px rgba(27,31,51,.5)}
+.cs small{display:block;font:700 12.5px/1.35 var(--sans);color:var(--ink3);overflow-wrap:anywhere}
+.cs>b{display:block;font-family:var(--hand);font-size:32px;line-height:1.05;margin:6px 0 8px}
+.cs p{margin:0 0 14px;font-size:16px;color:var(--ink2)}.cs p b{color:var(--ink)}
+.vd{display:inline-block;border-radius:99px;padding:10px 15px;font-weight:800;font-size:14.5px;line-height:1.2}
+.vd.ok{background:var(--ok);color:#fff}.vd.no{background:var(--bad);color:#fff}
+.pq{margin-top:18px;background:var(--note);border-radius:18px;padding:20px;box-shadow:var(--sh)}
+.lj{margin-top:26px}.lj ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.lj li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:14.5px;line-height:1.3;color:var(--ink2)}.lj li b{color:var(--hl-d);margin-right:4px}
+.mtd{display:grid;gap:18px;align-items:center;background:var(--navy);color:#fff;border-radius:24px;padding:26px 22px;box-shadow:0 26px 44px -24px rgba(27,31,51,.9)}
+.mtd img{width:min(100%,320px);margin:0 auto}.mtd p{margin:0;font-size:17.5px;line-height:1.5}.mtd b{color:var(--note)}
+.ap{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
+.ap li{position:relative;background:var(--paper);border-radius:18px;padding:16px 16px 16px 74px;box-shadow:0 16px 28px -18px rgba(27,31,51,.5)}
+.ap i{position:absolute;left:16px;top:16px;width:44px;height:44px;border-radius:50%;background:var(--rose-d);color:#fff;display:grid;place-items:center;font:800 18px/1 var(--sans);font-style:normal}
+.ap b{font-family:var(--hand);font-size:29px;line-height:1}.ap p{margin:4px 0 0;font-size:16px;line-height:1.45;color:var(--ink2)}.ap strong{color:var(--ink)}
+.mods{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}
+.mods li{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;background:var(--paper);border-radius:16px;padding:12px;box-shadow:0 16px 28px -18px rgba(27,31,51,.5)}
+.mods li.hl{outline:4px solid var(--rose-d);outline-offset:2px}
+.mods img{border-radius:5px;width:100%;box-shadow:0 8px 14px -6px rgba(27,31,51,.6)}
+.mods small,.tls small{display:block;font:800 12.5px/1.2 var(--sans);color:var(--rose-d)}
+.mods b,.tls b{display:block;font-size:17px;line-height:1.25;margin:4px 0}
+.mods span,.tls span{display:block;font-size:15px;line-height:1.4;color:var(--ink2)}
+.lab-l{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px}
+.lab-l li{position:relative;background:var(--paper);border-radius:12px;padding:12px 14px 12px 44px;font-weight:700;font-size:16px;line-height:1.35}
+.lab-l li::before{content:"✓";position:absolute;left:14px;top:11px;width:20px;height:20px;border-radius:50%;background:var(--ok);color:#fff;font:800 12px/20px var(--sans);text-align:center}
+.ds{margin-top:30px;background:var(--navy);color:#fff;border-radius:22px;padding:22px}
+.ds3{display:grid;gap:12px}.ds3>div{background:rgba(255,255,255,.08);border-radius:14px;padding:14px}
+.ds3 b{display:block;font-family:var(--hand);font-size:29px;line-height:1;color:var(--note);margin-bottom:6px}.ds3 span{font-size:16px;line-height:1.4;display:block;color:#e4e7f2}
+.am .cols{margin-top:24px}
+.n138{display:flex;align-items:center;gap:18px;background:var(--rose-d);color:#fff;border-radius:20px;padding:18px 20px;margin:24px 0 0;box-shadow:var(--sh)}
+.n138 b{font-family:var(--hand);font-size:clamp(62px,11vw,92px);line-height:.85}.n138 span{font-size:17px;font-weight:600;line-height:1.4}
+.tls{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:14px}
+.tls li{display:grid;grid-template-columns:118px 1fr;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 16px 30px -18px rgba(27,31,51,.5)}
+.tls img{width:100%;height:100%;object-fit:cover;background:#111}.tls li>div{padding:14px 14px 14px 16px}
+.ia{background:#2f4a93 url(assets/img/papel.webp);color:#fff}
+.ia .chip{background:var(--note);color:var(--navy);border:0}
+.ia mark{background:none;color:var(--note)}
+.ia .lead{color:#e9eefb}.ia .lead b{color:#fff}
+.ia .chat{background:var(--navy);box-shadow:0 30px 50px -24px rgba(0,0,0,.8)}
+.ia2{display:grid;gap:12px;margin-top:26px}
+.ia2>div{border-radius:16px;padding:16px 18px;background:rgba(255,255,255,.12)}
+.ia2 small{display:block;font:800 13px/1 var(--sans);margin-bottom:7px;color:#d5defa}.ia2 p{margin:0;font-size:17px;font-weight:600;line-height:1.4}
+.ia2 .on{background:var(--note);color:var(--navy)}.ia2 .on small{color:var(--rose-d)}
+@media (min-width:760px){
+ .rk{grid-template-columns:40px 1fr 190px;align-items:center}.rk-v{grid-column:auto}
+ .ad li{display:grid;grid-template-columns:210px 1fr;gap:0 24px;padding:22px 26px;align-items:start}.ad .q{margin:4px 0 0;grid-row:span 2}.ad2{grid-template-columns:1fr 1fr}
+ .fase{padding:24px}.f3{grid-template-columns:repeat(3,1fr)}
+ .duo,.ia2,.tls{grid-template-columns:1fr 1fr}.ds3{grid-template-columns:repeat(3,1fr)}
+ .mtd{grid-template-columns:300px 1fr;padding:30px 36px;gap:36px}
+ .ap{grid-template-columns:1fr 1fr}.mods{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1000px){.ap{grid-template-columns:repeat(4,1fr)}.ap li{padding:76px 18px 20px}.ap i{left:18px;top:18px}.tls li{grid-template-columns:170px 1fr}}
+
+.n138 b{flex:none}
+.case p.cn{margin:12px 0 0!important}
+.gb summary{cursor:pointer;list-style:none;position:relative;padding-right:44px}
+.gb summary::-webkit-details-marker{display:none}
+.gb summary .h3,.gb summary .small{display:block}.gb summary .small{margin-top:6px}
+.gb summary::after{content:"+";position:absolute;right:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:700 22px/1 var(--sans)}
+.gb[open] summary::after{content:"–"}
+@media (max-width:759px){.sug .big{font-size:42px}.sug{align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -562,20 +721,19 @@ body{background:var(--cream) url(assets/img/papel.webp)}
     </div>
   </section>
 
-  <!-- R2 · Mapa + Guia de Bolso -->
+  <!-- R2 · Mapa: onde o cliente ficaria em risco -->
   <section class="sec lt">
     <div class="wrap narrow">
       <span class="chip">Seu mapa de pontos cegos</span>
-      <h2 class="h2">Onde você acertou e onde <mark>o cliente corre risco</mark></h2>
-      <p class="lead">Cada situação do diagnóstico corresponde a uma etapa do trabalho com contratos. Este é o seu mapa:</p>
-      <ul class="mapa" id="mapa"></ul>
-      <p class="small" style="margin-top:14px">Lembre: são 10 situações, uma amostra. No dia a dia, cada etapa tem dezenas de decisões como essas, e cada tipo de contrato traz as suas.</p>
-
-      <div class="gb" id="guia-bolso">
-        <div class="gb-h"><p class="h3" style="margin:0">Seu Guia de Bolso: <mark>10 regras</mark></p></div>
-        <p class="small" style="margin:0">Para consultar antes do próximo contrato. Elas valem para qualquer tipo de operação.</p>
+      <h2 class="h2">Situações como estas aconteceram na vida real. <mark data-v="mapaTit"></mark></h2>
+      <p class="lead" data-v="mapaTxt"></p>
+      <div class="nos" id="nos" role="img"></div>
+      <p class="nos-l"><span><i class="g"></i>você protegeu o cliente</span><span><i class="r"></i>o cliente ficaria em risco</span></p>
+      <div class="riscos" id="riscos"></div>
+      <details class="gb" id="guia-bolso">
+        <summary><span class="h3">Seu Guia de Bolso: <mark>10 regras</mark></span><span class="small">Uma regra tirada de cada caso. Toque para abrir e tire um print.</span></summary>
         <ol id="regras"></ol>
-      </div>
+      </details>
     </div>
   </section>
 
@@ -583,25 +741,37 @@ body{background:var(--cream) url(assets/img/papel.webp)}
   <section class="sec vir">
     <div class="wrap narrow center">
       <div class="vir-steps rv"><span>✓ Diagnóstico</span><i>→</i><span>✓ Mapa e Guia de Bolso</span><i>→</i><span class="now">O curso</span></div>
+      <img class="ml rv" src="assets/img/metodo-logo.webp" alt="Método Jornada Contratual" width="852" height="282">
       <span class="chip rv">A partir daqui: o curso</span>
-      <h2 class="h2 rv"><span data-v="nome1"></span>, as 10 situações foram só uma amostra. <mark>Agora eu te apresento o curso.</mark></h2>
-      <p class="lead rv">No diagnóstico você viu 10 decisões. No dia a dia de quem atua com contratos, são centenas, e cada tipo de contrato traz as suas. O <b>Método Jornada Contratual</b> é o curso completo da Arquivo Contratual para você tomar essas decisões com segurança: o que perguntar, o que investigar e o que não pode faltar, do primeiro atendimento à assinatura.</p>
+      <h2 class="h2 rv"><span data-v="nome1"></span>, foram só 10 situações. <mark>No escritório, elas chegam com frequência, e diferentes uma da outra.</mark></h2>
+      <p class="lead rv">Cada uma pede outra análise, outra regra e outra decisão. Não dá para decorar todas. Dá para aprender <b>como resolver qualquer uma</b>.</p>
+      <p class="vir-nt rv">É isso que o <b>Método Jornada Contratual</b> ensina: um jeito de trabalhar que dá autonomia e segurança para agir, seja qual for o caso na sua frente.</p>
       <div class="vir-g rv">
-        <div><b>8</b><span>módulos, um por etapa do trabalho</span></div>
+        <div><b>8</b><span>módulos, na ordem do trabalho</span></div>
         <div><b>14</b><span>coleções de contratos com manual e modelo</span></div>
         <div><b>+1.900</b><span>alunos estudam pelo método</span></div>
       </div>
-      <p class="vir-down rv">Veja como o curso funciona <span>↓</span></p>
+      <p class="vir-down rv">Veja o que muda no seu trabalho <span>↓</span></p>
       <a class="vir-skip" href="#oferta">Já quer ver o investimento? Ir direto para a oferta →</a>
     </div>
   </section>
 
-  <!-- R3 · O padrão (explicação do método, igual à página atual) -->
+  <!-- R2c · Antes e depois, provado pelas respostas do quiz -->
+  <section class="sec am">
+    <div class="wrap">
+      <span class="chip">O que muda na segunda-feira</span>
+      <h2 class="h2">Chegou um contrato na sua mesa. <mark>Por onde você começa?</mark></h2>
+      <p class="lead" style="max-width:60ch" data-v="antesTxt"></p>
+      <ol class="ad"><li class="rv"><p class="q">Chega o pedido</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Passa o preço e procura um modelo parecido.</div><div class="pa"><small>com o método</small>Entende o negócio, explica as etapas e só então diz o preço.</div></div><p class="pr"><b>Situação 2.</b> O contrato citava o corretor e não dizia quanto ele receberia. Custou R$ 3,24 milhões.</p></li><li class="rv"><p class="q">Chegam as partes e os documentos</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Confia no que mandaram: está assinado, está limpo.</div><div class="pa"><small>com o método</small>Confere quem pode assinar, a começar pelo próprio cliente, e pesquisa CPF e CNPJ.</div></div><p class="pr"><b>Situações 4 e 5.</b> Um pai sem poderes para assinar e uma dívida no CNPJ. Dava para descobrir os dois antes.</p></li><li class="rv"><p class="q">O cliente diz como quer</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Escreve do jeito que ele pediu.</div><div class="pa"><small>com o método</small>Confere se a lei permite, explica o risco e mostra outro caminho.</div></div><p class="pr"><b>Situações 3 e 6.</b> Preço em sacas e lote sem registro. O cliente queria, e a lei não deixava.</p></li><li class="rv"><p class="q">Hora de escrever</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Mantém a multa que veio no modelo.</div><div class="pa"><small>com o método</small>Lista o que pode dar errado e escreve uma consequência para cada falha.</div></div><p class="pr"><b>Situação 8.</b> A multa só falava em atraso. A compradora desistiu, e R$ 974 mil caíram no STJ.</p></li><li class="rv"><p class="q">Hora de revisar e assinar</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Corrige a redação e entrega.</div><div class="pa"><small>com o método</small>Simula o contrato funcionando e confere se tudo ficou provado.</div></div><p class="pr"><b>Situações 9 e 10.</b> Um índice que disparou e um 👍 sem quantidade nem preço.</p></li><li class="rv"><p class="q">O contrato já existe e deu problema</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Acha o artigo e entra com a ação.</div><div class="pa"><small>com o método</small>Confere a cláusula, a prova e as decisões. Só então escolhe entre negociar, notificar ou processar.</div></div><p class="pr"><b>Situação 7.</b> O franqueado assinou a quitação primeiro e quis cobrar o prejuízo depois.</p></li></ol>
+    </div>
+  </section>
+
+  <!-- R3 · O raciocínio + qualquer ponto de entrada -->
   <section class="sec dk">
     <div class="wrap">
-      <span class="chip">O que o curso ensina primeiro</span>
-      <h2 class="h2" style="color:#fff">Em todas as 10 situações, a resposta certa <mark>estava antes do documento.</mark></h2>
-      <p class="lead" style="max-width:62ch">A primeira competência de quem atua com contratos não é escrever. É compreender. Todo negócio exige uma leitura da realidade antes que suas decisões sejam traduzidas em cláusulas. A Jornada Contratual ensina a distinguir três dimensões da contratação:</p>
+      <span class="chip">O raciocínio por trás do método</span>
+      <h2 class="h2" style="color:#fff">Em quase todos os casos, o problema <mark>começou antes do documento.</mark></h2>
+      <p class="lead" style="max-width:60ch">Faltou perguntar, conferir ou entender o negócio. Por isso o método começa embaixo, no que as partes querem fazer, e só chega ao contrato no fim:</p>
       <div class="pyr rv" role="img" aria-label="Três dimensões da contratação: operação econômica na base, relação jurídica no meio, instrumento contratual no topo">
         <div class="ly l3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><div><small>03 · o fim</small><b>Instrumento contratual</b><p>Como documentar as decisões, organizar a execução e estabelecer disposições coerentes com o negócio?</p></div></div>
         <div class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><span>documenta</span></div>
@@ -611,81 +781,115 @@ body{background:var(--cream) url(assets/img/papel.webp)}
       </div>
       <p class="pyr-cap rv">o instrumento documenta a relação jurídica, que organiza a operação econômica.<br><mark>Quem começa pelo documento, começa pelo fim.</mark></p>
 
-      <div class="rv" style="margin-top:58px">
-        <p class="kick">— A Jornada Contratual</p>
-        <p class="h3" style="color:#fff">Um método de atuação, organizado <mark>na ordem do trabalho real.</mark></p>
-        <p class="lead" style="margin-top:10px;max-width:64ch">De uma demanda simples a uma operação mais complexa, as seis etapas oferecem uma estrutura para investigar, decidir e executar o trabalho, adaptando sua profundidade às particularidades do caso.</p>
+      <div class="rv" style="margin-top:60px">
+        <p class="h3" style="color:#fff;font-size:clamp(32px,4.4vw,48px)">O cliente nem sempre chega no começo. <mark>E agora?</mark></p>
+        <p class="lead" style="margin-top:10px;max-width:60ch">As 6 etapas não são uma fila. Você entra pela etapa em que o caso está e volta quando faltar informação. Escolha uma situação:</p>
       </div>
-      <ol class="tl6 rv">
-        <li><span class="dot">1</span><em>compreender</em><b>Atendimento inicial</b><span>Compreender a operação, seus objetivos e os limites da demanda.</span></li>
-        <li><span class="dot">2</span><em>verificar</em><b>Diligências pré-contratuais</b><span>Verificar fatos, documentos, poderes, titularidade e condições relevantes.</span></li>
-        <li><span class="dot">3</span><em>orientar</em><b>Diagnóstico ou parecer</b><span>Avaliar alternativas, riscos e orientar decisões.</span></li>
-        <li><span class="dot">4</span><em>estruturar</em><b>Estruturação e redação</b><span>Organizar obrigações e traduzir decisões em disposições contratuais.</span></li>
-        <li><span class="dot">5</span><em>testar</em><b>Revisão do instrumento</b><span>Testar coerência jurídica, econômica e operacional e cenários de execução.</span></li>
-        <li class="end"><span class="dot">6</span><em>implementar</em><b>Apresentação e formalização</b><span>Conduzir ajustes, assinaturas, anexos e orientações finais.</span></li>
-      </ol>
-      <p class="loop rv"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0115.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 01-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg></span>A investigação não é linear: novas informações podem exigir o retorno a etapas anteriores.</p>
-
-      <div class="princ2">
-        <div class="rv"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/></svg></span><div><b>Fundamentação jurídica aplicada</b><p>Legislação geral e especial, natureza da relação, regras imperativas, espaço de negociação, jurisprudência e formalidades.</p></div></div>
-        <div class="rv"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span><div><b>Raciocínio orientado por fatos</b><p>O nome dado pelo cliente não substitui a investigação e o enquadramento jurídico.</p></div></div>
-        <div class="rv"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="8" width="20" height="8" rx="1.5"/><path d="M6 8v3M10 8v4M14 8v3M18 8v4"/></svg></span><div><b>Proporcionalidade</b><p>A profundidade do trabalho deve ser compatível com a complexidade, o valor e os riscos da operação.</p><div class="regua"><i>baixa</i><i>média</i><i>alta</i></div></div></div>
-      </div>
-      <p class="lead rv" style="margin-top:30px">Da primeira conversa à entrega do instrumento, você aprende a identificar o que precisa ser feito, por que deve ser feito e como organizar o trabalho. <b style="color:#fff">Esse é o Método Jornada Contratual.</b></p>
+      <div class="fase rv" id="fase"><div class="ft" role="tablist" aria-label="Em que ponto o caso chegou"><button type="button" role="tab" id="ft-assinar" aria-controls="fp-assinar" aria-selected="true">Ainda vai assinar</button><button type="button" role="tab" id="ft-minuta" aria-controls="fp-minuta" aria-selected="false" tabindex="-1">Recebeu a minuta da outra parte</button><button type="button" role="tab" id="ft-execucao" aria-controls="fp-execucao" aria-selected="false" tabindex="-1">O contrato já está em execução</button><button type="button" role="tab" id="ft-quebrou" aria-controls="fp-quebrou" aria-selected="false" tabindex="-1">Uma das partes descumpriu</button><button type="button" role="tab" id="ft-processo" aria-controls="fp-processo" aria-selected="false" tabindex="-1">Já virou processo</button></div><div class="fp" role="tabpanel" id="fp-assinar" aria-labelledby="ft-assinar"><p class="ent">Você entra pela <b>Etapa 1 · Atendimento</b></p><div class="f3"><div><small>O que procurar de errado</small><p>O que ninguém perguntou: poderes, garantias, saída, quem paga o quê.</p></div><div><small>Dá para corrigir?</small><p>Quase tudo. É o momento mais barato para corrigir.</p></div><div><small>Próximo passo</small><p>Perguntar, conferir e só depois escrever.</p></div></div></div><div class="fp" role="tabpanel" id="fp-minuta" aria-labelledby="ft-minuta" hidden><p class="ent">Você entra pela <b>Etapa 5 · Revisão</b></p><div class="f3"><div><small>O que procurar de errado</small><p>O que está escrito diferente do combinado, e o que o texto não diz.</p></div><div><small>Dá para corrigir?</small><p>Sim, enquanto não assinar. Depois, só se a outra parte aceitar.</p></div><div><small>Próximo passo</small><p>Mapa de achados, contraproposta e o que é inegociável.</p></div></div></div><div class="fp" role="tabpanel" id="fp-execucao" aria-labelledby="ft-execucao" hidden><p class="ent">Você entra pela <b>Etapa 3 · Diagnóstico</b></p><div class="f3"><div><small>O que procurar de errado</small><p>O que as partes fazem na prática e não está no papel.</p></div><div><small>Dá para corrigir?</small><p>Muitas vezes, com aditivo e registro do que mudou.</p></div><div><small>Próximo passo</small><p>Notificar, documentar a mudança e renegociar o ponto fraco.</p></div></div></div><div class="fp" role="tabpanel" id="fp-quebrou" aria-labelledby="ft-quebrou" hidden><p class="ent">Você entra pela <b>Etapa 2 · Diligências</b></p><div class="f3"><div><small>O que procurar de errado</small><p>Que cláusula cobre essa falha, e que prova existe dela.</p></div><div><small>Dá para corrigir?</small><p>O texto, não. A estratégia, sim.</p></div><div><small>Próximo passo</small><p>Preservar provas, notificar e calcular o que dá para pedir.</p></div></div></div><div class="fp" role="tabpanel" id="fp-processo" aria-labelledby="ft-processo" hidden><p class="ent">Você entra pela <b>Etapa 3 · Diagnóstico</b></p><div class="f3"><div><small>O que procurar de errado</small><p>O que o contrato permite defender e como o tribunal vem decidindo.</p></div><div><small>Dá para corrigir?</small><p>O contrato, não. Ainda dá para escolher a tese e a hora do acordo.</p></div><div><small>Próximo passo</small><p>Parecer com chances, riscos e o custo de cada caminho.</p></div></div></div></div>
+      <p class="lead rv" style="margin-top:26px">O curso ensina a entrar em qualquer ponto: ver o que foi feito de errado, o que ainda dá para corrigir e qual é o próximo passo.</p>
     </div>
   </section>
 
-  <!-- R4 · O que você recebe -->
+  <!-- R3b · Lei, operação e tribunal -->
+  <section class="sec lt">
+    <div class="wrap">
+      <span class="chip">Lei, operação e tribunal</span>
+      <h2 class="h2">Mesmo artigo de lei. <mark>Dois resultados diferentes.</mark></h2>
+      <p class="lead" style="max-width:62ch">Muita gente lê a lei, adapta ao negócio e para por aí. Veja o que o art. 413 do Código Civil diz e o que aconteceu com ele em 2026:</p>
+      <div class="art rv"><small>Art. 413, em resumo</small><p>O juiz deve reduzir a multa quando parte do contrato foi cumprida ou quando o valor é excessivo.</p></div>
+      <div class="duo">
+        <div class="cs rv"><small>STJ · REsp 2.209.685/SP</small><b>Palmeiras e Samsung</b><p>O clube encerrou o patrocínio antes do fim. O STJ mandou <b>recalcular a redução</b> da multa: não basta uma conta proporcional ao tempo.</p><span class="vd ok">Reduz, mas não por regra de três</span></div>
+        <div class="cs rv"><small>Apelação 0801596-60.2025.8.12.0014</small><b>A soja que faltou entregar</b><p>A produtora entregou 8 mil de 10 mil sacas. O juiz reduziu a multa de 50% para 20%. O tribunal, por maioria, <b>voltou aos 50%</b>: ela só alcançava as sacas que faltaram.</p><span class="vd no">Não reduz</span></div>
+      </div>
+      <div class="pq rv"><p class="h3" style="margin:0 0 8px">O que pesou no caso da soja? <mark>A forma como a multa foi escrita.</mark></p><p style="margin:0">Reduzir de novo seria descontar duas vezes a parte entregue. Só com o texto da lei, a produtora não veria esse risco. Quem acompanha as decisões escreve a cláusula já pensando nelas. Essa é a <b>inteligência contratual</b> que o curso desenvolve: ler a lei, entender o negócio e antecipar o tribunal.</p></div>
+      <div class="lj rv">
+        <p class="small" style="margin:0 0 10px;font-weight:700;color:var(--ink2)">Nos módulos você também estuda, com o efeito no contrato:</p>
+        <ul><li><b>REsp 2.013.493</b> multa por atraso não cobre desistência</li><li><b>REsp 2.173.311</b> dívida ativa e fraude à execução</li><li><b>REsp 2.197.156</b> assinatura fora da ICP-Brasil</li><li><b>REsp 2.155.304</b> hipoteca em imóvel comercial</li><li><b>REsp 2.084.975</b> honorários quando o cliente sai antes</li></ul>
+        <p class="small" style="margin:12px 0 0">E aprende a ler um acórdão: fatos, questão decidida, fundamento e limites. Jurisprudência dos módulos conferida em setembro de 2026.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- R4a · Como você aprende + módulos -->
   <section class="sec az">
     <div class="wrap">
-      <div class="center rv">
-        <span class="chip">O que vem no curso</span>
-        <h2 class="h2">8 módulos. <mark>Um para cada etapa do trabalho.</mark></h2>
-        <p class="lead" style="max-width:60ch;margin-inline:auto">Dos fundamentos do Direito Contratual a cada etapa: atendimento e honorários, diligências, parecer, estruturação e redação, revisão e entrega.</p>
+      <div class="mtd rv"><img src="assets/img/metodo-logo.webp" alt="Método Jornada Contratual" width="852" height="282" loading="lazy"><p><b>O que é:</b> um curso de atuação com contratos, em 8 módulos, que segue a ordem do trabalho do advogado. Da primeira conversa com o cliente à assinatura, e ao que vem depois dela.</p></div>
+      <span class="chip" style="margin-top:44px">Como você aprende</span>
+      <h2 class="h2">“E se eu comprar <mark>e não conseguir aplicar?”</mark></h2>
+      <p class="lead" style="max-width:60ch">É o medo de quem já comprou curso cheio de teoria solta. Aqui, cada assunto passa por quatro passos antes do próximo:</p>
+      <ol class="ap">
+        <li class="rv"><i>1</i><b>Entende</b><p>Explicação direta, com figuras e quadros. Um assunto prepara o seguinte.</p></li>
+        <li class="rv"><i>2</i><b>Vê acontecer</b><p>Exemplos e julgados mostram a regra funcionando, e falhando.</p></li>
+        <li class="rv"><i>3</i><b>Treina</b><p><strong>44 exercícios</strong> com situações do dia a dia, para decidir antes de conferir.</p></li>
+        <li class="rv"><i>4</i><b>Aplica</b><p>A ferramenta da etapa fica pronta para usar com o seu cliente.</p></li>
+      </ol>
+      <div class="gc rv">
+        <div class="gc-t"><span class="chip">Simulação completa</span>
+          <p class="h3" style="margin:12px 0 10px">Um fornecimento, um adiantamento de <mark>R$ 2 milhões</mark> e 60 dias até a safra.</p>
+          <p style="margin:0;color:var(--ink2)">Quatro módulos trabalham o <b>mesmo caso</b>, criado para o curso. O problema que você acha na diligência vira parecer, depois cláusula, depois teste, até a assinatura.</p></div>
+        <ul class="gc-l">
+          <li><b>O estatuto exige duas assinaturas.</b><span>Quem pode obrigar a empresa?</span></li>
+          <li><b>O imóvel da garantia já tem hipoteca.</b><span>O adiantamento pode sair antes da liberação?</span></li>
+          <li><b>A máquina ainda não foi comprada.</b><span>O prazo de 90 dias cabe em uma safra que começa em 60?</span></li>
+          <li><b>A multa não garante a embalagem.</b><span>Que cláusula permite comprar de outro fornecedor?</span></li>
+        </ul>
       </div>
-      <div class="covers rv" id="covers" aria-hidden="true">
-        <img src="assets/img/capa-01.webp" alt="" width="400" height="563" loading="lazy" data-c="base"><img src="assets/img/capa-02.webp" alt="" width="400" height="563" loading="lazy" data-c="base"><img src="assets/img/capa-03.webp" alt="" width="400" height="563" loading="lazy" data-c="cobrar"><img src="assets/img/capa-04.webp" alt="" width="400" height="563" loading="lazy" data-c="investigar lei"><img src="assets/img/capa-05.webp" alt="" width="400" height="563" loading="lazy" data-c="x"><img src="assets/img/capa-06.webp" alt="" width="400" height="563" loading="lazy" data-c="estruturar"><img src="assets/img/capa-07.webp" alt="" width="400" height="563" loading="lazy" data-c="revisar"><img src="assets/img/capa-08.webp" alt="" width="400" height="563" loading="lazy" data-c="x">
-      </div>
+      <p class="h3 rv" style="margin:52px 0 6px;font-size:clamp(34px,4.6vw,50px)">Os 8 módulos, <mark>na ordem do trabalho</mark></p>
       <div class="foco rv" id="foco"></div>
+      <ol class="mods" id="covers"><li class="rv" data-c="base lei"><img src="assets/img/capa-01.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 1</small><b>Fundamentos do Direito Contratual</b><span>Você aprende toda a base do direito contratual, mesmo que nunca tenha feito um contrato.</span></div></li><li class="rv" data-c="base"><img src="assets/img/capa-02.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 2</small><b>Método de atuação contratual</b><span>Você aprende a ligar as 6 etapas e saber quando voltar.</span></div></li><li class="rv" data-c="cobrar"><img src="assets/img/capa-03.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 3</small><b>Atendimento, escopo e honorários</b><span>Você aprende a conduzir a reunião e apresentar o preço com critério.</span></div></li><li class="rv" data-c="investigar"><img src="assets/img/capa-04.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 4</small><b>Diligências pré-contratuais</b><span>Você aprende a saber o que conferir, onde e quando parar.</span></div></li><li class="rv" data-c="x"><img src="assets/img/capa-05.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 5</small><b>Parecer e orientação jurídica</b><span>Você aprende a mostrar opções e riscos de um jeito que o cliente entende.</span></div></li><li class="rv" data-c="estruturar"><img src="assets/img/capa-06.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 6</small><b>Estruturação e redação</b><span>Você aprende a transformar decisões em cláusulas.</span></div></li><li class="rv" data-c="revisar"><img src="assets/img/capa-07.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 7</small><b>Revisão contratual</b><span>Você aprende a achar o problema na minuta antes da assinatura.</span></div></li><li class="rv" data-c="x"><img src="assets/img/capa-08.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 8</small><b>Entrega e formalização</b><span>Você aprende a assinar, provar e orientar o que vem depois.</span></div></li></ol>
+    </div>
+  </section>
 
-      <div class="blk">
-        <img class="big rv" src="assets/img/laboratorio.webp" alt="Laboratório de Contratos: manuais de utilização e modelos editáveis" width="652" height="736" loading="lazy">
+  <!-- R4b · Laboratório -->
+  <section class="sec am">
+    <div class="wrap">
+      <div class="blk" style="margin-top:0">
         <div class="rv">
-          <span class="chip">Você não começa do zero</span>
-          <p class="h3" style="margin:12px 0 10px">Laboratório de Contratos: <mark>14 coleções disponíveis.</mark></p>
-          <p style="color:var(--ink2)">Cada coleção reúne o manual prático da operação e o modelo editável para adaptar ao caso: como o negócio funciona, quais regras incidem, quais riscos existem e por que cada cláusula está ali.</p>
-          <ul class="cols"><li>Promessa de compra e venda</li><li>Corretagem imobiliária</li><li>Locação comercial</li><li>Locação residencial</li><li>Sublocação</li><li>Arrendamento rural</li><li>Parceria pecuária</li><li>Empreitada civil</li><li>Facilities</li><li>Design de interiores</li><li>Cessão de uso de imagem</li><li>Cessão de direitos autorais</li><li>Cessão de crédito</li><li>Representação comercial</li></ul>
-          <div class="sug"><span class="big">+10</span><div><b>Mais 10 modelos de contratos para os alunos sugerirem.</b><span>O Laboratório tem 24 coleções previstas. Além das 14 já disponíveis, as próximas dez serão produzidas a partir das sugestões dos alunos durante o período de acesso, sem custo adicional. Você também pode indicar o contrato que quer ver lá.</span></div></div>
+          <span class="chip">Laboratório de Contratos</span>
+          <h2 class="h2">Não é um pacote de modelos. <mark>É o setor inteiro explicado.</mark></h2>
+          <p class="lead">São <b>14 coleções</b>. Cada contrato editável vem com um manual de <b>cerca de 50 páginas</b> sobre aquela operação:</p>
+          <ul class="lab-l"><li>como o negócio funciona e quem ganha com ele</li><li>qual lei se aplica e o que ela não deixa combinar</li><li>quais cuidados tomar antes de assinar</li><li>quais cláusulas são essenciais, e o porquê de cada uma</li></ul>
         </div>
+        <img class="big rv" src="assets/img/laboratorio.webp" alt="Laboratório de Contratos: manuais e modelos editáveis" width="652" height="736" loading="lazy">
       </div>
+      <div class="ds rv"><p class="h3" style="margin:0 0 12px">O que você faz com isso:</p><div class="ds3">
+        <div><b>Atende</b><span>Chega à reunião sabendo o que perguntar, mesmo sem nunca ter feito aquele contrato.</span></div>
+        <div><b>Produz conteúdo</b><span>Tem assunto e fundamento para escrever e gravar sobre o setor.</span></div>
+        <div><b>Se posiciona</b><span>Passa a ser lembrado por quem precisa daquele contrato.</span></div></div></div>
+      <ul class="cols"><li>Promessa de compra e venda</li><li>Corretagem imobiliária</li><li>Locação comercial</li><li>Locação residencial</li><li>Sublocação</li><li>Arrendamento rural</li><li>Parceria pecuária</li><li>Empreitada civil</li><li>Facilities</li><li>Design de interiores</li><li>Cessão de uso de imagem</li><li>Cessão de direitos autorais</li><li>Cessão de crédito</li><li>Representação comercial</li></ul>
+      <div class="sug"><span class="big">+10</span><div><b>Mais 10 modelos de contratos para os alunos sugerirem.</b><span>O Laboratório tem 24 coleções previstas. Além das 14 já disponíveis, as próximas dez serão produzidas a partir das sugestões dos alunos durante o período de acesso, sem custo adicional. Você também pode indicar o contrato que quer ver lá.</span></div></div>
+    </div>
+  </section>
 
-      <div class="rv" style="margin-top:56px">
-        <span class="chip">Ferramentas profissionais</span>
-        <p class="h3" style="margin:12px 0 6px">Não apenas conhecimento. <mark>Ferramentas para colocá-lo em prática.</mark></p>
-        <p style="color:var(--ink2);max-width:64ch">Cada etapa da Jornada é acompanhada de instrumentos que auxiliam a execução e o registro do trabalho. Em vez de construir um processo do zero a cada demanda, você terá referências para adaptar à operação.</p>
-      </div>
-      <div class="pastas">
-        <figure><img src="assets/img/pasta-1.webp" alt="" width="620" height="612" loading="lazy"><figcaption>Ficha estratégica de atendimento<span>Objetivos, participantes, informações e pendências.</span></figcaption></figure>
-        <figure><img src="assets/img/pasta-2.webp" alt="" width="620" height="612" loading="lazy"><figcaption>Checklist de diligências pré-contratuais<span>Planeje verificações e organize evidências.</span></figcaption></figure>
-        <figure><img src="assets/img/pasta-3.webp" alt="" width="620" height="612" loading="lazy"><figcaption>Modelo de parecer jurídico<span>Premissas, alternativas, riscos e recomendações.</span></figcaption></figure>
-        <figure><img src="assets/img/pasta-4.webp" alt="" width="620" height="612" loading="lazy"><figcaption>Checklist de estruturação e redação<span>As decisões que viram cláusulas.</span></figcaption></figure>
-        <figure><img src="assets/img/pasta-5.webp" alt="" width="620" height="612" loading="lazy"><figcaption>Checklist de revisão<span>Coerência entre texto, documentos e operação.</span></figcaption></figure>
-        <figure><img src="assets/img/pasta-6.webp" alt="" width="620" height="612" loading="lazy"><figcaption>Checklist de entrega e formalização<span>Assinaturas, anexos e orientações finais.</span></figcaption></figure>
-      </div>
+  <!-- R4c · Ferramentas -->
+  <section class="sec lt">
+    <div class="wrap">
+      <span class="chip">Ferramentas profissionais</span>
+      <h2 class="h2">“Certo, e o que eu faço primeiro?” <mark>Está escrito. Passo a passo.</mark></h2>
+      <p class="lead" style="max-width:62ch">O curso traz documentos que ajudam você a conduzir a atuação contratual, um para cada etapa. Você usa com o seu cliente e sabe sempre qual é o próximo passo.</p>
+      <ol class="tls"><li class="rv"><img src="assets/img/pasta-1.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 1 · Primeira reunião</small><b>Ficha de atendimento</b><span>Para conduzir a conversa e registrar o que o cliente precisa.</span></div></li><li class="rv"><img src="assets/img/pasta-2.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 2 · Antes de aconselhar</small><b>Checklist de diligências</b><span>Para conferir pessoas, poderes, certidões, bens e riscos.</span></div></li><li class="rv"><img src="assets/img/pasta-3.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 3 · Para o cliente decidir</small><b>Modelo de parecer</b><span>Para mostrar as opções, os riscos e a sua recomendação.</span></div></li><li class="rv"><img src="assets/img/pasta-4.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 4 · Antes e durante a redação</small><b>Checklist de estruturação</b><span>Para organizar o contrato antes de escrever as cláusulas.</span></div></li><li class="rv"><img src="assets/img/pasta-5.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 5 · Antes de liberar</small><b>Checklist de revisão</b><span>Para achar o problema antes da assinatura.</span></div></li><li class="rv"><img src="assets/img/pasta-6.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 6 · No dia da assinatura</small><b>Checklist de entrega</b><span>Para formalizar, guardar a prova e orientar o cliente.</span></div></li></ol>
+    </div>
+  </section>
 
-      <div class="blk">
+  <!-- R4d · IA -->
+  <section class="sec ia">
+    <div class="wrap">
+      <div class="blk" style="margin-top:0">
         <div class="rv">
-          <span class="chip">Inteligência artificial</span>
-          <p class="h3" style="margin:12px 0 10px">Um assistente preparado com o método, <mark>24 horas por dia.</mark></p>
-          <p style="color:var(--ink2)">Quando surgir uma demanda pouco familiar, use o assistente como ponto de apoio para estudar a operação e identificar o que merece investigação. As respostas devem ser conferidas por você: a IA amplia a capacidade de quem tem critério, e o método ensina o critério.</p>
+          <span class="chip">Inteligência artificial do método</span>
+          <h2 class="h2">Uma IA que só pensa <mark>em contratos.</mark></h2>
+          <p class="lead">Ela foi preparada com o conteúdo do curso. Por isso responde seguindo as etapas do método, e não com um texto genérico que serve para qualquer assunto. <b>Disponível 24 horas.</b></p>
+          <p class="ia-p" data-v="iaTxt"></p>
         </div>
-        <div class="chat rv" role="img" aria-label="Exemplo ilustrativo de consulta ao assistente" style="background:var(--navy)">
-          <div class="top"><span class="av"><img src="assets/img/logo-ac-branco.png" alt="" style="filter:invert(1);width:26px" loading="lazy"></span><div><b>Assistente da formação</b><span>preparado com os materiais do método</span></div></div>
-          <div class="msg u">Quais diligências eu preciso fazer antes de redigir uma promessa de compra e venda de imóvel rural?</div>
-          <div class="msg b">Antes da minuta, confirme:<ul><li>matrícula atualizada e cadeia dominial</li><li>CAR, ITR e certidões do imóvel</li><li>certidões pessoais dos vendedores</li><li>ônus, penhoras e ações em curso</li></ul></div>
-          <p class="disc">Exemplo ilustrativo de consulta. Não representa uma conversa real.</p>
+        <div class="chat rv" role="img" aria-label="Exemplo ilustrativo de consulta ao assistente">
+          <div class="top"><span class="av"><img src="assets/img/logo-ac-branco.png" alt="" style="filter:invert(1);width:26px" loading="lazy"></span><div><b>Assistente do Método</b><span>base de conhecimento: contratos</span></div></div>
+          <div class="msg u">O comprador desistiu e não retirou a soja. Cobro a multa por atraso?</div>
+          <div class="msg b">Antes de cobrar, responda:<ul><li><b>O que a cláusula pune?</b> Atraso e desistência são falhas diferentes.</li><li><b>Há multa para desistência?</b> Se não há, o caminho é a rescisão com prova do prejuízo.</li><li><b>O que provar?</b> Preço combinado, preço de mercado e custo de armazenagem.</li></ul></div>
+          <p class="disc">Exemplo ilustrativo. As respostas devem ser conferidas por você.</p>
         </div>
       </div>
+      <div class="ia2 rv"><div><small>IA comum</small><p>Entrega um texto bonito e não avisa o que faltou perguntar.</p></div><div class="on"><small>IA do método</small><p>Pergunta, organiza por etapa e aponta o que você precisa conferir.</p></div></div>
+      <p class="center rv" style="margin:30px 0 0"><a class="btn btn-p" href="#oferta">Ver tudo o que está incluído <span class="arr" aria-hidden="true">→</span></a></p>
     </div>
   </section>
 
@@ -700,7 +904,7 @@ body{background:var(--cream) url(assets/img/papel.webp)}
           <p>Sou fundador da Arquivo Contratual e desenvolvedor do Método Jornada Contratual.</p>
           <p>Durante a minha formação, enfrentei uma dificuldade que muitos profissionais do Direito conhecem: <b style="color:#fff">compreender o conteúdo teórico não significava saber aplicá-lo a situações concretas.</b> Por onde começar, o que investigar, quais regras incidem, como transformar tudo isso em um instrumento contratual.</p>
           <p>Foi dessa busca que nasceu o método: uma formação que parte das situações reais e dos problemas que o profissional precisa resolver, e não da exposição isolada de conceitos e normas.</p>
-          <div class="stats"><div><b>+1.900</b><span>alunos estudam pelo método</span></div><div><b>8</b><span>módulos, um por etapa</span></div><div><b>14</b><span>coleções de contratos</span></div></div>
+          <div class="stats"><div><b>+1.900</b><span>alunos estudam pelo método</span></div><div><b>8</b><span>módulos, na ordem do trabalho</span></div><div><b>14</b><span>coleções de contratos</span></div></div>
         </div>
       </div>
       <div class="rv" style="margin-top:50px">
@@ -728,7 +932,7 @@ body{background:var(--cream) url(assets/img/papel.webp)}
         <div class="stack rv">
           <div class="it"><div><b>Oito módulos de formação jurídica prática</b><span>Dos fundamentos do Direito Contratual a cada etapa do trabalho: atendimento e honorários, diligências, parecer, estruturação e redação, revisão e entrega.</span></div></div>
           <div class="it"><div><b>Metodologia de atuação em seis etapas</b><span>Uma estrutura para investigar, decidir e executar, adaptando a profundidade do trabalho a cada operação.</span></div></div>
-          <div class="it"><div><b>Laboratório: 14 coleções disponíveis, 24 previstas</b><span>Manual prático da operação + modelo editável. As próximas dez entram no seu acesso, sem custo adicional.</span></div></div>
+          <div class="it"><div><b>Laboratório: 14 coleções disponíveis, 24 previstas</b><span>Manual de cerca de 50 páginas + contrato editável. As próximas dez entram no seu acesso, sem custo adicional.</span></div></div>
           <div class="it"><div><b>Ferramentas profissionais</b><span>Ficha de atendimento, checklist de diligências, modelo de parecer, estrutura-base de redação e checklists de revisão e entrega.</span></div></div>
           <div class="it"><div><b>Assistente de inteligência artificial, 24 horas</b><span>Preparado com os conteúdos do método, com respostas a conferir pelo profissional.</span></div></div>
           <div class="it"><div><b>Atualizações incluídas durante o acesso</b><span>Sem custo adicional, conforme a oferta vigente.</span></div></div>
@@ -803,7 +1007,7 @@ body{background:var(--cream) url(assets/img/papel.webp)}
   <footer class="ftr"><div class="wrap">
     <img src="assets/img/logo-ac-branco.png" alt="Arquivo Contratual" width="109" height="26" loading="lazy" style="height:26px;width:auto;opacity:.85">
     <p style="margin:0">© <span id="yr">2026</span> Arquivo Contratual · CNPJ 46.197.574/0001-00 · <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener">@arquivocontratual</a></p>
-    <p style="margin:0">As situações do diagnóstico têm finalidade educativa e não substituem a análise do caso concreto. O Método Jornada Contratual é uma formação com materiais e ferramentas de apoio; não há promessa de faturamento, de captação de clientes ou de resultado. Pagamento, acesso e reembolso são processados pela Hubla.</p>
+    <p style="margin:0">As situações do diagnóstico foram criadas para fins educativos. Os casos reais citados nas respostas foram resumidos em linguagem simples. Nada disso substitui a leitura das decisões nem a análise do caso concreto. O Método Jornada Contratual é uma formação com materiais e ferramentas de apoio; não há promessa de faturamento, de captação de clientes ou de resultado. Pagamento, acesso e reembolso são processados pela Hubla.</p>
   </div></footer>
 </div>
 
@@ -826,61 +1030,77 @@ var STEPS = [
 
  {id:'situacao', tipo:'perfil', campo:'situacao', titulo:`Pra começar, rapidinho: qual frase mais parece com você hoje?`,
   ops:[
-   {v:'comecando', t:`Ainda não fiz contratos e quero começar`, ack:`Ótimo ponto de partida. As situações a seguir são exatamente as que aparecem primeiro.`},
+   {v:'comecando', t:`Ainda não fiz contratos e quero começar`, ack:`Ótimo ponto de partida. Imagine o cliente na sua frente e vá pelo raciocínio, não pela decoreba.`},
    {v:'sufoco', t:`Já fiz alguns, mas cada um é um sufoco`, ack:`Normal. Vamos ver de onde vem esse sufoco.`},
    {v:'frequente', t:`Faço com frequência e quero mais segurança`, ack:`Então vamos testar seu critério nos pontos em que o cliente mais perde dinheiro.`},
-   {v:'empresa', t:`Cuido dos contratos de uma empresa`, ack:`Perfeito. Várias situações daqui chegam toda semana num jurídico de empresa.`}
+   {v:'empresa', t:`Cuido dos contratos de uma empresa`, ack:`Perfeito. Várias situações daqui chegam com frequência em um jurídico de empresa.`}
   ]},
 
- {id:'s1', tipo:'situacao', etapa:'e6', tag:`Formação e prova do contrato`,
-  caso:`<div class="wa"><div class="who">WhatsApp · seu cliente e o comprador</div><div class="bub me">5 mil sacas de soja, R$ 120 a saca, entrega em março. Fechado?<small>09:12 ✓✓</small></div><div class="bub they emoji">👍<small>09:14</small></div></div>`,
-  pergunta:`Dias depois, o comprador diz que “não fechou nada”. Existe contrato?`,
-  ops:[`Não. Compra e venda só vale se for escrita e assinada pelas partes.`,`Pode existir: proposta completa e aceite claro já formam o contrato.`,`Só existe se houver sinal pago ou testemunhas da conversa.`], certa:1,
-  ok:`Exato.`, bad:`Esse é um ponto cego clássico.`,
-  porque:`A regra é a liberdade de forma: a lei só exige forma especial quando diz isso expressamente (art. 107 do Código Civil). E a proposta completa obriga quem a fez (art. 427). Se o 👍 respondeu de forma clara a uma oferta com objeto, preço e prazo, ele pode valer como aceitação.`,
-  pratica:`Se você diz ao cliente que “sem papel assinado não há contrato”, ele desiste de cobrar um negócio que era dele. O contrário também acontece: ele acha que não se obrigou e acaba cobrado por perdas e danos. Em conversa de WhatsApp, a briga quase nunca é sobre validade. É sobre <b>prova</b>.`,
-  regra:`Contrato nasce do acordo, não do papel. O papel (e a formalização) serve para provar o que foi acordado.`,
-  teaser:`A próxima começa com a frase que todo cliente diz: <b>“é só um modelinho”</b>.`},
+ {id:"s1", tipo:'situacao', etapa:"base", tag:"Fundamentos do contrato",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Meu pai faleceu e minha mãe é a inventariante. Ela já acertou a venda do sítio com um comprador. Só falta você fazer o contrato.”</p></div>",
+  pergunta:"O inventário ainda não terminou. O que você faz?",
+  ops:["Faço o contrato em nome da mãe, porque a inventariante representa o espólio.", "Explico que, antes, faltam o acordo dos herdeiros e a autorização do juiz.", "Faço o contrato e coloco uma cláusula: os outros herdeiros assinam depois."], certa:1,
+  ok:"Você seguiu o caminho certo.", bad:"Aqui o seu cliente sairia prejudicado.",
+  porque:"Com a morte, a herança passa a <b>todos os herdeiros</b> (art. 1.784 do Código Civil). A inventariante administra os bens, mas não pode vender sozinha: precisa ouvir os interessados e ter autorização do juiz (art. 619 do CPC). Antes de escrever, a pergunta é: quem pode vender isto?",
+  dano:"O contrato ficaria pronto, o comprador pagaria, e a venda poderia ser desfeita anos depois.",
+  real:{f:"Uma viúva, como inventariante, vendeu ao neto os direitos sobre um imóvel rural da herança. Os outros herdeiros não concordaram e não havia autorização do juiz.",
+   d:"O STJ manteve a venda <b>nula</b>. E deixou claro que esse defeito não se conserta com o tempo: a venda era de 2016, a ação só começou em 2021, e mesmo assim o negócio caiu."},
+  ref:"REsp 2.195.594/AC · STJ, 3ª Turma · abril de 2026", curso:false,
+  regra:"Antes da cláusula, a pergunta: quem é o dono e quem pode vender?",
+  risco:{v:"O sítio da família", t:"Você faria a venda de um bem que a sua cliente não podia vender sozinha."},
+  teaser:"Na próxima, o cliente quer saber o preço. <b>E você ainda não sabe o que ele precisa.</b>"},
 
- {id:'s2', tipo:'situacao', etapa:'e1', tag:`Atendimento e honorários`,
-  caso:`<div class="wa"><div class="who">WhatsApp · cliente novo</div><div class="bub they">Doutor, é só um modelinho de contrato de prestação de serviços. Consegue até sexta? Uns R$ 300?<small>18:47</small></div></div>`,
-  pergunta:`Qual é a melhor resposta?`,
-  ops:[`“Fechado. Adapto um bom modelo e te envio até sexta.”`,`“Antes de prazo e preço, preciso entender o serviço e o negócio.”`,`“Não faço por menos de R$ 1.500. Contrato é coisa séria.”`], certa:1,
-  ok:`Isso. Critério antes do preço.`, bad:`Cuidado: aqui começa o prejuízo.`,
-  porque:`O nome que o cliente dá ao contrato é só uma hipótese. Prestação de qual serviço? Quem assina? Quanto vale? O que acontece se não entregar? Qual risco tira o sono dele? Sem essas respostas, você não sabe o tamanho do trabalho e não tem como precificar.`,
-  pratica:`Com o modelo genérico, o contrato não prevê o problema que realmente vai acontecer. Quando ele acontece, o cliente culpa o contrato, e o contrato tem o seu nome. Além disso, você cobrou R$ 300 por um trabalho que talvez valesse muito mais.`,
-  regra:`Antes de prazo e preço, entenda a operação: o quê, quem, quanto, quando e o que pode dar errado.`,
-  teaser:`A próxima é sobre a pergunta que mais trava quem começa: <b>qual lei se aplica?</b>`},
+ {id:"s2", tipo:'situacao', etapa:"e1", tag:"Atendimento e honorários",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“É só um contratinho de venda da minha fazenda. Já está tudo combinado, o corretor ajudou em tudo. Quanto você cobra?”</p></div>",
+  pergunta:"O que você responde?",
+  ops:["Passo o preço na hora. Contrato de compra e venda é quase sempre igual.", "Marco uma conversa para entender o negócio e só depois passo o preço.", "Peço os dados das partes e mando o preço junto com a primeira minuta."], certa:1,
+  ok:"Isso. Primeiro o negócio, depois o preço.", bad:"Assim, o seu cliente sairia prejudicado.",
+  porque:"“Contratinho” é o resumo do cliente, não é o negócio. Sem saber quem participa, quem paga o quê e o que ficou sem combinar, você não sabe o tamanho do trabalho. Então <b>não sabe quanto cobrar nem o que precisa estar no contrato</b>. Entenda primeiro, explique as etapas e só então diga o preço.",
+  dano:"O que você não perguntou não entra no contrato. O cliente só descobre quando alguém cobra.",
+  real:{f:"Na venda de uma fazenda de R$ 54 milhões, o contrato citava o corretor como único profissional do negócio. Só não dizia quanto ele receberia.",
+   d:"O corretor foi à Justiça. O tribunal fixou 6%, com base na tabela do CRECI: <b>R$ 3,24 milhões</b>. O STJ manteve."},
+  ref:"AgInt no AREsp 3.283.980/SP · STJ, 4ª Turma · outubro de 2026", curso:false,
+  regra:"Primeiro entenda o negócio. Depois diga como vai ser o trabalho e quanto custa.",
+  risco:{v:"R$ 3,24 milhões", t:"Você faria o contrato sem perguntar o que as partes esqueceram de combinar."},
+  teaser:"A próxima acontece todo ano no campo. <b>E quase todo mundo escreve do jeito errado.</b>"},
 
  {id:'trava', tipo:'perfil', campo:'trava', titulo:`Pergunta rápida: o que mais te trava hoje com contratos?`,
   ops:[
-   {v:'lei', t:`Saber qual lei se aplica`, ack:`Anotado. As próximas duas situações são exatamente sobre isso.`},
-   {v:'investigar', t:`Saber o que investigar antes de escrever`, ack:`Anotado. Logo, logo vem uma parte só sobre investigação.`},
-   {v:'estruturar', t:`Estruturar e redigir sem copiar modelo`, ack:`Anotado. Mais adiante tem duas situações só de estruturação e redação.`},
-   {v:'revisar', t:`Revisar minuta da outra parte`, ack:`Anotado. A última situação é justamente uma minuta enorme.`},
-   {v:'cobrar', t:`Saber quanto cobrar`, ack:`Anotado. Você acabou de ver por que o preço vem depois das perguntas.`},
+   {v:'lei', t:`Saber qual lei se aplica`, ack:`Anotado. A próxima situação é exatamente sobre isso.`},
+   {v:'investigar', t:`Saber o que investigar antes de escrever`, ack:`Anotado. Logo vêm três situações só sobre investigação.`},
+   {v:'estruturar', t:`Estruturar e redigir sem copiar modelo`, ack:`Anotado. A situação 8 é só sobre isso.`},
+   {v:'revisar', t:`Revisar minuta da outra parte`, ack:`Anotado. A situação 9 é exatamente isso: uma minuta que veio da outra parte.`},
+   {v:'cobrar', t:`Saber quanto cobrar`, ack:`Anotado. É por isso que a situação anterior começa pela conversa, e não pelo preço.`},
    {v:'clientes', t:`Conseguir clientes de contratos`, ack:`Anotado. Segurança técnica é o que faz o cliente voltar e indicar.`}
   ]},
 
- {id:'s3', tipo:'situacao', etapa:'base', tag:`Quais regras incidem?`,
-  caso:`<p>Você redige uma promessa de compra e venda de apartamento na planta entre uma <b>incorporadora</b> e um <b>comprador pessoa física</b>. A incorporadora pede esta cláusula:</p><div class="doc">Este contrato rege-se exclusivamente pelo Código Civil, <u>afastada a aplicação do Código de Defesa do Consumidor</u>.</div>`,
-  pergunta:`Essa cláusula afasta o CDC?`,
-  ops:[`Sim. Se as duas partes assinaram, vale o que foi combinado.`,`Não. Se a relação é de consumo, o CDC se aplica de qualquer forma.`,`Sim, desde que o comprador rubrique a cláusula em destaque.`], certa:1,
-  ok:`Perfeito.`, bad:`Essa pega muita gente.`,
-  porque:`O CDC é norma de ordem pública e interesse social (art. 1º). Ele incide pela natureza da relação (fornecedor de um lado, destinatário final do outro), e não pela escolha das partes. Cláusulas que coloquem o consumidor em desvantagem exagerada são nulas (art. 51). E a incorporação ainda tem lei própria (Lei 4.591/64).`,
-  pratica:`Você monta multas, retenções e prazos confiando no “só Código Civil”. Na primeira briga, o juiz aplica o CDC, afasta as cláusulas mais duras, e a incorporadora, que é o seu cliente, descobre que o contrato que pagou não a protege.`,
-  regra:`A primeira pergunta de qualquer contrato é: quais regras incidem? Quem decide é a natureza da relação, não o rótulo.`,
-  teaser:`Na próxima, um acordo entre as partes que a lei simplesmente não aceita.`},
+ {id:"s3", tipo:'situacao', etapa:"base", tag:"Quais regras incidem?",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou arrendar minha terra por 12 sacas de soja por hectare, por ano. Aqui todo mundo faz assim. Coloca desse jeito no contrato.”</p></div>",
+  pergunta:"Como você escreve o preço?",
+  ops:["Em sacas, como o cliente pediu. As partes são livres para combinar o preço.", "Em reais, com a opção de pagar em soja pela cotação do dia do vencimento.", "Em sacas, com o valor equivalente em reais ao lado, para ficar mais seguro."], certa:1,
+  ok:"Caminho certo. O cliente pede, a lei limita.", bad:"Fazer o que o cliente pediu prejudicaria o cliente.",
+  porque:"Arrendamento rural tem regra própria. O art. 18 do Decreto 59.566/66 manda fixar o preço <b>em dinheiro</b> e proíbe quantidade fixa de produto, ou o equivalente dela em dinheiro. O que pode ser em soja é o pagamento, pela cotação da época. Costume da região não muda essa regra.",
+  dano:"Se o arrendatário não pagar, a cláusula que o seu cliente pediu vira a defesa de quem deve.",
+  real:{f:"Um contrato de arrendamento fixava o preço em sacas de soja. O valor foi cobrado por execução, e o devedor contestou a cláusula.",
+   d:"O STJ considerou a cláusula nula e <b>encerrou a execução</b>: sem um valor certo em dinheiro, o contrato não servia para esse tipo de cobrança. A dívida só poderia ser buscada por outro caminho."},
+  ref:"AgInt nos EDcl no REsp 2.082.503/MT · STJ, 3ª Turma · outubro de 2025", curso:false,
+  regra:"O cliente diz como quer. Você confere se a lei deixa, antes de escrever.",
+  risco:{v:"O aluguel da terra", t:"Você escreveria o preço de um jeito que a lei proíbe, e a cobrança poderia cair."},
+  teaser:"Na próxima, o risco está <b>do seu lado da mesa</b>."},
 
- {id:'s4', tipo:'situacao', etapa:'base', tag:`Quais regras incidem?`,
-  caso:`<p>Um produtor quer arrendar <b>300 hectares</b> da fazenda do seu cliente para plantar <b>soja</b>. Os dois já combinaram tudo:</p><div class="doc">Prazo de <u>1 (um) ano</u>. Preço: <u>10 sacas de soja por hectare</u>, pagas na colheita.</div>`,
-  pergunta:`Como você orienta seu cliente?`,
-  ops:[`Pode redigir assim: as partes são livres para combinar prazo e preço.`,`Atenção: o Estatuto da Terra tem regras próprias de prazo e de preço.`,`Pode, desde que o contrato seja registrado no cartório de imóveis.`], certa:1,
-  ok:`Exatamente.`, bad:`Aqui a lei manda mais do que o combinado.`,
-  porque:`Contratos agrários seguem o Estatuto da Terra e seu regulamento (Decreto 59.566/66). Para lavoura temporária, como a soja, o prazo mínimo é de 3 anos (art. 13, II, “a”), e o STJ tem tratado esse prazo como norma cogente. O preço deve ser fixado em dinheiro: o STJ considera nula a cláusula que o fixa em quantidade de produtos (o pagamento pode ser feito em frutos, pelo valor equivalente).`,
-  pratica:`Seu cliente espera a terra de volta em 12 meses. O arrendatário pode ficar 3 anos com base na lei. E a cláusula das 10 sacas por hectare pode ser declarada nula. Tudo porque o contrato foi pensado pelo Código Civil, quando a lei aplicável era outra.`,
-  regra:`Antes de escrever, descubra se existe lei especial para aquele tipo de contrato. Ela pode mandar mais do que o combinado.`,
-  teaser:`Antes da próxima, uma pergunta rápida para você.`},
+ {id:"s4", tipo:'situacao', etapa:"e2", tag:"Quem pode assinar",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Estou comprando uma fazenda pela empresa da minha filha. Eu cuido de tudo e assino por ela. Pode preparar o contrato.”</p></div>",
+  pergunta:"Você já pesquisou o vendedor. E agora?",
+  ops:["Preparo o contrato. Ele negociou tudo, é da família e é o meu cliente.", "Peço o contrato social e confirmo quem pode assinar pela empresa.", "Ele assina agora como interessado, e a filha assina quando puder."], certa:1,
+  ok:"Isso. Você conferiu o seu próprio cliente.", bad:"Você investigou a outra parte e esqueceu do seu cliente.",
+  porque:"Quem compra é a <b>empresa</b>, e não o pai. Só assina por ela quem o contrato social indica, ou quem tem procuração válida para aquela compra. Muita gente pesquisa a outra parte e não confere quem está sentado na própria sala.",
+  dano:"Você entregaria um contrato que não obriga a empresa. Para a outra parte, a venda pareceria fechada. Não estaria.",
+  real:{f:"Uma fazenda de <b>R$ 17 milhões</b> foi negociada pelo pai da administradora da empresa compradora. Ele não era sócio, e a procuração que tinha não valia para aquela compra. A filha, única que podia assinar, nunca assinou.",
+   d:"A Justiça decidiu que o contrato <b>não chegou a existir</b>. O vendedor, que confiou na negociação, ficou sem a venda, não recebeu a multa de R$ 850 mil e ainda foi condenado a pagar honorários."},
+  ref:"Apelação 0801593-37.2022.8.12.0006 · Tribunal de Justiça · abril de 2025", curso:false,
+  regra:"Confira os poderes dos dois lados. Comece pelo seu próprio cliente.",
+  risco:{v:"R$ 17 milhões", t:"Você prepararia o contrato com quem não podia assinar pela empresa."},
+  teaser:"Antes da próxima, uma pergunta rápida para você."},
 
  {id:'ese-lab', tipo:'ese', img:'lab',
   q:`você tivesse <u>contratos prontos</u>, como o de arrendamento rural, com <u>o porquê de cada cláusula</u> e as regras que incidem explicadas?`,
@@ -889,79 +1109,103 @@ var STEPS = [
  {id:'areas', tipo:'perfil', multi:true, campo:'areas', titulo:`Com que tipos de contrato você mais trabalha (ou quer trabalhar)?`, hint:`Pode marcar mais de um.`,
   ops:[{v:'imobiliario',t:`Imobiliário`},{v:'agro',t:`Agronegócio`},{v:'empresarial',t:`Empresarial e societário`},{v:'servicos',t:`Prestação de serviços`},{v:'consumidor',t:`Consumidor`},{v:'familia',t:`Família e sucessões`},{v:'naosei',t:`Ainda não sei`}]},
 
- {id:'s5', tipo:'situacao', etapa:'e2', tag:`Diligências pré-contratuais`,
-  caso:`<p>Seu cliente vai fechar um fornecimento de <b>R$ 800 mil</b> com uma empresa limitada. Quem vai assinar pela empresa é o “diretor comercial”, que tem cartão de visita, e-mail corporativo e conduziu toda a negociação.</p>`,
-  pergunta:`O que você confere antes da assinatura?`,
-  ops:[`Nada. Cargo, e-mail e negociação já mostram que ele representa a empresa.`,`Contrato social e alterações (ou procuração): quem pode assinar e até que valor.`,`Só se o CNPJ está ativo e regular na Receita Federal.`], certa:1,
-  ok:`Isso. Cargo no cartão não é poder.`, bad:`Esse erro custa caro.`,
-  porque:`A pessoa jurídica se obriga pelos atos dos administradores praticados nos limites dos poderes definidos no ato constitutivo (art. 47 do Código Civil). Se quem assinou não tinha poderes, abre-se uma discussão sobre se o contrato vincula ou não a empresa, e seu cliente passa a depender de convencer um juiz de que confiou na aparência.`,
-  pratica:`Seu cliente entrega a mercadoria, não recebe, e a empresa alega que o diretor não podia assinar. Agora a briga não é sobre o pagamento: é sobre se existe obrigação. E a primeira pergunta do cliente será: “o senhor não conferiu?”`,
-  regra:`Confira quem assina e se pode assinar: contrato social, alterações, procuração e limites de valor.`,
-  teaser:`A próxima é a compra de uma casa com uma escritura “perfeita”.`},
+ {id:"s5", tipo:'situacao', etapa:"e2", tag:"Diligências pré-contratuais",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou assinar a escritura na sexta. O vendedor me mandou a matrícula e está tudo limpo. Ele tem uma lojinha no nome dele, mas isso não tem nada a ver com o imóvel.”</p></div>",
+  pergunta:"Você libera a assinatura?",
+  ops:["Libero. Com a matrícula limpa e a escritura assinada, o imóvel já é dele.", "Ainda não. Pesquiso dívidas no CPF e no CNPJ e oriento sobre o registro.", "Libero, desde que o vendedor declare na escritura que não tem dívidas."], certa:1,
+  ok:"Caminho certo. Você protegeu o cliente.", bad:"Aqui o seu cliente poderia perder o imóvel.",
+  porque:"A matrícula mostra a situação do imóvel, não todas as dívidas do dono. No caso do empresário individual, a dívida da loja <b>também é dele</b>. E escritura assinada ainda não transfere o imóvel: o comprador só vira dono com o registro (art. 1.245 do Código Civil).",
+  dano:"Seu cliente pagaria pelo imóvel e poderia perdê-lo por uma dívida que ninguém pesquisou.",
+  real:{f:"Uma empresa comprou um imóvel com a matrícula sem penhora e certidões negativas do CPF do vendedor. A dívida estava no CNPJ dele, inscrita quase seis meses antes da compra.",
+   d:"O STJ tratou a venda como <b>fraude à execução</b>, sem precisar provar má-fé da compradora. Na cobrança da Fazenda, o que conta é a data em que a dívida foi inscrita."},
+  ref:"REsp 2.173.311/PE · STJ, 2ª Turma · maio de 2026", curso:true,
+  regra:"Não pare no “está tudo limpo”. Pesquise o imóvel e o dono, no CPF e no CNPJ.",
+  risco:{v:"O imóvel já pago", t:"Você confiaria na matrícula, e a dívida estava no CNPJ do vendedor."},
+  teaser:"Na próxima, o cliente já tem 20 compradores. <b>Mas o negócio pode acontecer?</b>"},
 
- {id:'s6', tipo:'situacao', etapa:'e2', tag:`Diligências pré-contratuais`,
-  caso:`<p>Seu cliente vai comprar uma casa. O vendedor apresenta a <b>escritura pública de compra, lavrada em 2015</b> no nome dele, e garante: “está tudo certo, é só fazer a nova escritura”.</p>`,
-  pergunta:`Isso basta para seguir com a compra?`,
-  ops:[`Basta: escritura pública lavrada em cartório comprova a propriedade.`,`Não. Confiro a matrícula atualizada e as certidões de quem vende.`,`Basta, se o IPTU estiver no nome dele e sem débitos.`], certa:1,
-  ok:`Exatamente.`, bad:`Esse é um dos pontos cegos mais perigosos.`,
-  porque:`Escritura não transfere a propriedade: dono é quem consta no registro do imóvel (art. 1.245 do Código Civil). A matrícula atualizada mostra se a escritura de 2015 foi registrada e se há hipoteca, penhora ou indisponibilidade. As certidões do vendedor revelam dívidas e ações que podem tornar a venda ineficaz por fraude à execução.`,
-  pratica:`Se a escritura nunca foi registrada, o imóvel pode nem ser dele. Se há penhora, seu cliente paga e herda o problema. Numa fraude à execução, ele pode perder o imóvel e ficar com uma ação contra um vendedor que já gastou o dinheiro.`,
-  regra:`Imóvel: confie na matrícula atualizada, não na palavra nem na escritura. E puxe as certidões de quem vende.`,
-  teaser:`Você chegou à metade. Tem uma coisa para te mostrar.`},
+ {id:"s6", tipo:'situacao', etapa:"e2", tag:"O negócio é viável?",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou dividir meu terreno em 20 lotes e vender. A prefeitura ainda não aprovou, mas todos os compradores sabem disso. Faz um contrato para eu usar com todos?”</p></div>",
+  pergunta:"O que você faz?",
+  ops:["Faço o contrato e deixo escrito que o comprador conhece a situação do lote.", "Não faço ainda. Primeiro, o loteamento precisa ser aprovado e registrado.", "Faço só uma promessa de venda. A venda mesmo fica para depois da aprovação."], certa:1,
+  ok:"Isso. Às vezes, orientar é dizer “ainda não”.", bad:"O contrato ficaria ótimo. E não valeria nada.",
+  porque:"Existe negócio que não pode ser feito daquele jeito, por melhor que seja o contrato. O art. 37 da Lei 6.766/79 proíbe <b>vender e também prometer vender</b> lote de loteamento sem registro. Nenhuma cláusula resolve isso. O seu trabalho é mostrar o que precisa acontecer antes.",
+  dano:"Seu cliente sairia com 20 contratos nulos e teria que devolver o dinheiro dos compradores.",
+  real:{f:"Um lote foi vendido em um loteamento sem registro. O próprio contrato avisava que a situação era irregular, e o comprador aceitou.",
+   d:"Para o STJ, a venda era <b>nula mesmo assim</b>. O comprador saber do problema não torna o negócio válido: cada parte devolve o que recebeu."},
+  ref:"REsp 2.166.273/SP · STJ, 3ª Turma · outubro de 2024", curso:false,
+  regra:"Antes de perguntar como escrever, pergunte se o negócio pode acontecer.",
+  risco:{v:"20 contratos nulos", t:"Você escreveria um contrato para um negócio que ainda não podia ser feito."},
+  teaser:"Mais da metade. Tem uma coisa para te mostrar."},
 
  {id:'ese-dil', tipo:'ese', img:'dil', marco:true,
   q:`antes de escrever uma linha, você tivesse um roteiro do <u>que investigar em cada caso</u> (pessoas, poderes, o bem, garantias) e de <u>quando parar</u>?`,
   existe:`Está no final do diagnóstico, junto com o seu resultado.`},
 
- {id:'s7', tipo:'situacao', etapa:'e4', tag:`Estruturação e redação`,
-  caso:`<p>Você já conversou com o cliente e entendeu o negócio: uma <b>parceria entre duas empresas</b>, com metas, pagamentos em etapas e exclusividade regional.</p>`,
-  pergunta:`Qual é o melhor primeiro passo para escrever esse contrato?`,
-  ops:[`Abrir um modelo de parceria parecido e ir adaptando cláusula por cláusula.`,`Mapear quem faz o quê, quando, quanto se paga e o que acontece se falhar.`,`Começar pela Cláusula 1ª, do objeto, e seguir a ordem do contrato.`], certa:1,
-  ok:`Isso. Arquitetura antes do texto.`, bad:`Quase todo mundo começa assim. E esse é o problema.`,
-  porque:`O contrato é a tradução de decisões. Antes do texto vem a arquitetura: as obrigações de cada parte, a linha do tempo, o fluxo de pagamentos e as consequências do descumprimento. Quem começa pelo documento, começa pelo fim.`,
-  pratica:`Começando pelo modelo, as obrigações aparecem soltas: uma meta sem consequência, um pagamento sem condição, uma exclusividade sem território definido. É aí que nasce o “mas não estava escrito que…”, no meio da briga do seu cliente.`,
-  regra:`Primeiro a arquitetura, depois as cláusulas: obrigações, prazos, pagamentos e consequências.`,
-  teaser:`Antes da próxima, uma pergunta rápida sobre o seu jeito de trabalhar.`},
+ {id:"s7", tipo:'situacao', etapa:"e3", tag:"Diagnóstico e orientação",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Quero sair da franquia, estou no prejuízo. Eles mandaram o distrato. Só quero assinar e me livrar disso.”</p></div><p class=\"cn\">Você lê o documento e encontra esta frase:</p><div class=\"doc dst\">O franqueado dá <u>ampla, geral e irrestrita quitação</u> do contrato e de todos os demais direitos e obrigações da relação.</div>",
+  pergunta:"Você achou um problema. O que diz ao cliente?",
+  ops:["Que ele pode assinar. Se quiser, cobra o prejuízo depois, em outra ação.", "Que, assinando assim, ele perde o direito de cobrar. E mostro as opções.", "Que há um “risco na cláusula de quitação” e que a decisão é dele."], certa:1,
+  ok:"Caminho certo. Ele vai decidir sabendo.", bad:"Seu cliente assinaria sem entender o que perdeu.",
+  porque:"Achar o problema é metade do trabalho. A outra metade é o cliente <b>entender a consequência antes de decidir</b>. Diga em uma frase o que ele perde e mostre os caminhos: acertar o prejuízo agora, colocar uma ressalva no texto ou não assinar.",
+  dano:"Ele assinaria para resolver logo e só depois descobriria que abriu mão da indenização.",
+  real:{f:"Um franqueado assinou um distrato com quitação ampla, geral e irrestrita. Depois, entrou na Justiça para cobrar os prejuízos que teve com a franquia.",
+   d:"A ação foi <b>encerrada sem analisar os prejuízos</b>, por causa da quitação. O TJSP manteve, e o STJ não aceitou reabrir a discussão."},
+  ref:"AREsp 3.062.416/SP · STJ, 4ª Turma · maio de 2026", curso:false,
+  regra:"O cliente precisa entender o que perde antes de decidir se assina.",
+  risco:{v:"Toda a indenização", t:"Seu cliente abriria mão de cobrar o prejuízo sem saber disso."},
+  teaser:"Antes da próxima, uma pergunta rápida sobre o seu jeito de trabalhar."},
 
  {id:'como', tipo:'perfil', campo:'como', titulo:`E hoje, como você costuma fazer um contrato?`,
   ops:[{v:'internet',t:`Pego um modelo na internet e adapto`,ack:`Muita gente começa assim. A próxima situação mostra o risco escondido nisso.`},{v:'antigos',t:`Uso modelos antigos meus ou do escritório`,ack:`Faz sentido. A próxima situação mostra o que costuma vir junto com modelos antigos.`},{v:'ia',t:`Peço para a IA e depois reviso`,ack:`A IA ajuda muito, desde que você saiba o que conferir. Teste isso na próxima.`},{v:'zero',t:`Escrevo do zero`,ack:`Ótimo. Então a próxima é um teste de redação.`},{v:'naofaco',t:`Ainda não faço contratos`,ack:`Sem problema. A próxima mostra um erro que você vai evitar desde o início.`}]},
 
- {id:'s8', tipo:'situacao', etapa:'e4', tag:`Estruturação e redação`,
-  caso:`<div class="doc"><b>Cláusula 4ª.</b> A CONTRATADA entregará o sistema em <u>prazo razoável</u> e com a <u>qualidade adequada</u> ao uso pretendido pela CONTRATANTE.</div>`,
-  pergunta:`Qual é o problema dessa cláusula?`,
-  ops:[`Nenhum. É linguagem usual e o juiz sabe interpretar “razoável”.`,`Sem data e sem critério de qualidade, o descumprimento vira opinião.`,`Falta escrever “obrigatoriamente” e “sob pena de multa”.`], certa:1,
-  ok:`Isso. O que não se mede não se prova.`, bad:`Essa palavra custa processos.`,
-  porque:`Prazo bom é prazo que se conta: uma data ou um número de dias a partir de um marco. Qualidade boa é qualidade que se verifica: especificações, testes de aceite e quem aprova. Termos vagos transferem a decisão para um perito e um juiz, anos depois.`,
-  pratica:`O sistema atrasa quatro meses. Seu cliente quer multa e rescisão, mas não consegue provar que houve atraso, porque nunca houve prazo. “Razoável” vira perícia, processo e despesa. Por causa de uma palavra.`,
-  regra:`Escreva o que se pode medir: datas, números, critérios de aceite e quem decide.`,
-  teaser:`Faltam só duas situações. Mas antes, olhe isto.`},
+ {id:"s8", tipo:'situacao', etapa:"e4", tag:"Estruturação e redação",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou vender 9 mil toneladas de soja para uma empresa. Preço e data já combinamos. Se eles atrasarem o pagamento, pagam 10% de multa. Pode escrever.”</p></div>",
+  pergunta:"Você vai escrever a multa. O que faz?",
+  ops:["Escrevo como ele pediu: multa de 10% se a compradora atrasar o pagamento.", "Pergunto o que mais pode dar errado e escrevo a consequência de cada falha.", "Escrevo a multa por atraso. Se for outro problema, o juiz aplica a mesma."], certa:1,
+  ok:"Isso. Você pensou no que ele não pensou.", bad:"A multa ficaria escrita para o problema errado.",
+  porque:"O cliente pensa no problema que já conhece. Quem redige precisa pensar nos outros: e se a compradora <b>desistir</b>? E se não retirar a soja, ou retirar só uma parte? O que não está escrito vira discussão, e a multa do atraso não se estica para cobrir o resto.",
+  dano:"Se a compradora desistisse, o seu cliente não teria multa nenhuma para cobrar.",
+  real:{f:"Uma empresa vendeu 9 mil toneladas de soja. A compradora desistiu: não retirou e não pagou. O contrato só tinha multa para <b>atraso no pagamento</b>.",
+   d:"O juiz e o TJSP deram à vendedora R$ 974 mil de multa. O STJ <b>derrubou</b>: multa por atraso não vale para desistência, e o juiz não pode ampliar o que as empresas escreveram."},
+  ref:"REsp 2.013.493/SP · STJ, 4ª Turma · maio de 2026", curso:true,
+  regra:"Para cada falha possível, uma consequência escrita: atraso, desistência, entrega errada.",
+  risco:{v:"R$ 974 mil", t:"Você escreveria só a multa que o cliente pediu e deixaria a desistência de fora."},
+  teaser:"Faltam só duas situações. Mas antes, olhe isto."},
 
  {id:'ese-est', tipo:'ese', img:'est',
   q:`você soubesse transformar a conversa com o cliente em um contrato <u>estruturado e completo</u>, sem copiar e colar?`,
   existe:`Você vai ver no final, junto com o seu mapa.`},
 
- {id:'s9', tipo:'situacao', etapa:'e3', tag:`Diagnóstico e orientação`,
-  caso:`<div class="wa"><div class="who">WhatsApp · seu cliente</div><div class="bub they">Doutor, o fornecedor entregou 90% do pedido e atrasou 2 dias. O contrato tem multa de 100% do valor por descumprimento. Quero cobrar tudo!<small>08:03</small></div></div>`,
-  pergunta:`Como você orienta seu cliente?`,
-  ops:[`Pode cobrar os 100%: está no contrato e contrato faz lei entre as partes.`,`A multa tende a ser reduzida: houve cumprimento parcial e o valor é excessivo.`,`Não pode cobrar nada: multa acima de 10% é sempre nula.`], certa:1,
-  ok:`Isso. Orientar bem é dizer “não é bem assim”.`, bad:`Aqui o cliente perde dinheiro e confiança.`,
-  porque:`A cláusula penal não pode passar do valor da obrigação principal (art. 412 do Código Civil). E o juiz deve reduzi-la se a obrigação foi cumprida em parte ou se o valor for manifestamente excessivo, considerando a natureza e a finalidade do negócio (art. 413). Os “10%” são um mito; no CDC, o limite de 2% vale para a multa de mora em certas relações de consumo (art. 52, §1º).`,
-  pratica:`Seu cliente entra cobrando 100%, recebe uma fração e ainda pode ser condenado a pagar honorários sobre a parte em que perdeu. Depois de uma orientação errada, é difícil recuperar a confiança dele.`,
-  regra:`Antes de cobrar, compare o que o contrato diz com o que a lei permite. Orientar também é frear o cliente.`,
-  teaser:`Última situação: uma minuta de 42 páginas chegando às 17h.`},
+ {id:"s9", tipo:'situacao', etapa:"e5", tag:"Revisão do contrato",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“O shopping mandou o contrato da minha loja. São cinco anos, com reajuste todo ano pelo IGP-DI. Já li e gostei. Só confere se está tudo certinho?”</p></div>",
+  pergunta:"Como você revisa?",
+  ops:["Confiro os dados, corrijo o texto e libero. Esse índice é permitido e comum.", "Simulo os cinco anos: se o índice disparar, o que o contrato prevê?", "Libero. Se o índice disparar, depois o juiz troca por um mais justo."], certa:1,
+  ok:"Caminho certo. Revisar é simular.", bad:"O texto estaria certo. O seu cliente, em risco.",
+  porque:"Revisar não é corrigir português. É <b>imaginar o contrato funcionando</b>: e se o índice disparar, a loja vender menos ou alguém quiser sair? Se o contrato não mostra a saída, a hora de negociar é antes de assinar. Um teto para o reajuste ou um índice substituto, por exemplo.",
+  dano:"Seu cliente ficaria preso a um reajuste que não consegue pagar e que o juiz pode não mudar.",
+  real:{f:"Uma loja de shopping tinha o aluguel corrigido pelo IGP-DI, que subiu cerca de 17% na pandemia. Ela pediu à Justiça para trocar o índice pelo IPCA.",
+   d:"<b>Perdeu em todas as instâncias.</b> Para o STJ, não basta o índice subir. É preciso provar um desequilíbrio grave, e isso não ficou provado. O shopping também já tinha dado descontos."},
+  ref:"AgInt no AREsp 2.811.836/SP · STJ, 4ª Turma · março de 2026", curso:false,
+  regra:"Revisar é simular: se der errado, o contrato mostra a saída?",
+  risco:{v:"Cinco anos de aluguel", t:"Você liberaria um contrato sem saída para o dia em que o índice disparasse."},
+  teaser:"A última cabe em um emoji."},
 
  {id:'tempo', tipo:'perfil', campo:'tempo', titulo:`Pergunta rápida: há quanto tempo você se formou ou atua?`,
   ops:[{v:'faculdade',t:`Ainda estou na faculdade`},{v:'semoab',t:`Sou formado(a), ainda sem OAB`},{v:'ate3',t:`Até 3 anos de OAB`},{v:'3a10',t:`De 3 a 10 anos`},{v:'mais10',t:`Mais de 10 anos`},{v:'outra',t:`Não sou da área jurídica`}]},
 
- {id:'s10', tipo:'situacao', etapa:'e5', tag:`Revisão do instrumento`,
-  caso:`<p>A outra parte mandou uma <b>minuta de 42 páginas</b> às 17h. Seu cliente precisa da sua posição até amanhã de manhã.</p>`,
-  pergunta:`Por onde você começa?`,
-  ops:[`Pela cláusula 1, lendo até a 42 e ajustando redação e vírgulas.`,`Pelo que foi negociado: preço, prazos, garantias, saídas e responsabilidade.`,`Devolvo “de acordo”: empresa grande não aceita mudar a minuta.`], certa:1,
-  ok:`Exato. Risco primeiro, vírgula depois.`, bad:`É assim que a cláusula perigosa passa.`,
-  porque:`Revisar é testar o texto contra a operação. Primeiro, confirme com o cliente o que foi negociado e o que mais o preocupa. Depois, veja se a minuta reflete isso nos pontos que decidem o jogo: preço e reajuste, prazos, garantias, hipóteses de saída, multas e limitação de responsabilidade. A redação vem depois.`,
-  pratica:`Quem passa a noite revisando vírgula deixa passar, na página 31, a cláusula que limita a responsabilidade da outra parte ao valor de um mês de contrato. Quando o prejuízo aparece, o cliente pergunta: “mas o senhor não leu?”`,
-  regra:`Revise na ordem do risco, não na ordem das páginas: primeiro o negócio, depois a redação.`,
-  teaser:`Pronto: 10 de 10. Só mais três perguntas rápidas para montar seu resultado.`},
+ {id:"s10", tipo:'situacao', etapa:"e6", tag:"Formalização e prova",
+  caso:"<div class=\"wa\"><div class=\"who\">Seu cliente e o vendedor</div><div class=\"bub me\">Então fechamos a soja da próxima safra? Depois te mando o contrato com a quantidade e o preço.<small>09:12 ✓✓</small></div><div class=\"bub they emoji\">👍<small>09:14</small></div></div><div class=\"fala\"><small>Seu cliente diz</small><p>“Olha aí, ele mandou o joinha. Está fechado, né? Já posso contar com essa soja?”</p></div>",
+  pergunta:"O que você orienta?",
+  ops:["Que está fechado. Soja não exige contrato escrito, e o 👍 vale como aceite.", "Que confirme por escrito quem vende, quanto, o preço e o prazo, e assine.", "Que faça uma ata notarial da conversa. Com ela, o negócio está garantido."], certa:1,
+  ok:"Isso. Agora dá para provar.", bad:"O 👍 está lá. O contrato, não.",
+  porque:"WhatsApp pode provar um contrato, mas <b>só prova o que está na conversa</b>. Esse 👍 responde a uma mensagem sem quantidade, preço ou prazo. A ata notarial guarda a conversa, mas não coloca nela o que faltou. Formalizar é deixar claro quem aceitou e o que aceitou.",
+  dano:"Seu cliente contaria com uma soja que não conseguiria cobrar.",
+  real:{f:"Uma cooperativa dizia ter fechado pelo WhatsApp a compra de 130 mil sacas de soja. A outra parte não assinou o contrato e não cumpriu.",
+   d:"A cooperativa pediu <b>R$ 9,65 milhões e perdeu</b>. As mensagens não mostravam com segurança quem aceitou, nem a quantidade, o preço e o prazo."},
+  ref:"AREsp 3.217.736/GO · STJ, decisão da relatora · setembro de 2026", curso:false,
+  regra:"Negócio fechado é o que você consegue provar: quem, o quê, quanto e até quando.",
+  risco:{v:"R$ 9,65 milhões", t:"Seu cliente contaria com um negócio que não conseguiria provar."},
+  teaser:"Pronto: 10 de 10. Só mais três perguntas rápidas para montar seu resultado."},
 
  {id:'ia', tipo:'perfil', campo:'ia', titulo:`Você usa inteligência artificial no trabalho?`,
   ops:[{v:'diario',t:`Uso todo dia`},{v:'asvezes',t:`Uso às vezes`},{v:'naoconfio',t:`Testei e não confio nas respostas`},{v:'naouso',t:`Ainda não uso`}]},
@@ -995,7 +1239,7 @@ var ETAPAS = [
 ];
 
 var TRAVA = {
- lei:{t:'saber qual lei se aplica', foco:`O método começa exatamente pela pergunta das situações 3 e 4: <b>quais regras incidem?</b> O Ponto Zero organiza os fundamentos (natureza da relação, regras imperativas, espaço de negociação) e o Manual de Diligências Pré-Contratuais mostra o que verificar em cada caso.`, c:'lei'},
+ lei:{t:'saber qual lei se aplica', foco:`O método começa pela pergunta da situação 3: <b>quais regras incidem?</b> O Ponto Zero organiza os fundamentos (natureza da relação, regras imperativas, espaço de negociação) e o Manual de Diligências Pré-Contratuais mostra o que verificar em cada caso.`, c:'lei'},
  investigar:{t:'saber o que investigar antes de escrever', foco:`O <b>Manual de Diligências Pré-Contratuais</b> e o checklist de diligências mostram o que verificar em cada caso (pessoas, poderes, titularidade, garantias, condições relevantes) e quando parar de investigar.`, c:'investigar'},
  estruturar:{t:'estruturar e redigir sem copiar modelo', foco:`O módulo de <b>Estruturação e Redação Contratual</b> ensina a transformar todo o entendimento da operação em um contrato estruturado e completo: primeiro a arquitetura (obrigações, prazos, pagamentos, consequências), depois as cláusulas.`, c:'estruturar'},
  revisar:{t:'revisar minuta da outra parte', foco:`O módulo de <b>Revisão Contratual</b> e o checklist de revisão ensinam a testar o texto contra a operação, na ordem do risco, com coerência jurídica, econômica e operacional.`, c:'revisar'},
@@ -1068,7 +1312,7 @@ var R={
    '<h1 class="h1">'+ANG.h+'</h1>'+
    '<p class="sub">'+ANG.s+'</p>'+
    '<ul class="gets">'+
-    '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Resposta comentada</b> de cada situação, com o que acontece na prática com o seu cliente</span></li>'+
+    '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Resposta comentada</b> de cada situação, com um caso real e além do óbvio do que a lei diz</span></li>'+
     '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Seu mapa de pontos cegos</b> nas 6 etapas do trabalho com contratos</span></li>'+
     '<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Guia de Bolso com 10 regras</b> para usar no próximo contrato</span></li>'+
    '</ul>'+
@@ -1115,8 +1359,9 @@ var R={
     var ok=j===st.certa, last=n===10;
     var f='<div class="fb">'+
      '<div class="verd"><img src="assets/img/'+(ok?'joinha':'ops')+'-busto.webp" alt="" width="130" height="'+(ok?150:130)+'"><div class="t '+(ok?'ok':'bad')+'">'+(ok?st.ok:st.bad)+'<small>'+(ok?'Você acertou.':'A resposta certa é a '+String.fromCharCode(65+st.certa)+'.')+'</small></div></div>'+
-     '<div class="why"><h4>Por quê</h4><p>'+st.porque+'</p></div>'+
-     '<div class="prat"><h4>'+(ok?'Na prática: o que acontece com quem erra isso':'Na prática, com o seu cliente')+'</h4><p>'+st.pratica+'</p></div>'+
+     '<div class="why"><h4>'+(ok?'Por que esse é o caminho':'O que fazer, e por quê')+'</h4><p>'+st.porque+'</p></div>'+
+     (ok?'':'<div class="prat"><h4>O prejuízo do cliente</h4><p>'+st.dano+'</p></div>')+
+     '<div class="juris"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/></svg>'+(ok?'Já aconteceu de verdade':'Isso já foi parar na Justiça')+'</h4><p>'+st.real.f+'</p><div class="dec"><b>O que o tribunal decidiu</b><p>'+st.real.d+'</p></div><p class="jp">'+st.ref+(st.curso?' <span>decisão estudada no curso</span>':'')+'</p></div>'+
      '<div class="regra"><div class="lab"><span>Guia de Bolso · regra '+n+'</span><span>+1 regra</span></div><p>'+st.regra+'</p></div>'+
      '<div class="next"><button class="btn btn-p btn-full" id="nx">'+(last?'Ver meu resultado':'Próxima situação')+' <span class="arr">→</span></button><p class="tease">'+st.teaser+'</p></div></div>';
     $('#fb',el).innerHTML=f;
@@ -1197,7 +1442,7 @@ function sendLead(){
   var data={data:new Date().toLocaleString('pt-BR'),nome:S.lead.nome,whatsapp:S.lead.tel,uf:DDD_UF[d.slice(0,2)]||'',profissao:profLbl,acertos:score(),
     situacao:label('situacao',S.perfil.situacao),trava:label('trava',S.perfil.trava),areas:label('areas',S.perfil.areas),como_faz:label('como',S.perfil.como),
     tempo:label('tempo',S.perfil.tempo),ia:label('ia',S.perfil.ia),quando:label('quando',S.perfil.quando),objecao:label('objecao',S.perfil.objecao),
-    pontos_cegos:cegas().join(' | '),respostas:resp,utm_source:UTM.utm_source||'',utm_medium:UTM.utm_medium||'',utm_campaign:UTM.utm_campaign||'',utm_content:UTM.utm_content||'',utm_term:UTM.utm_term||'',pagina:location.href.split('#')[0]};
+    pontos_cegos:cegas().join(' | '),respostas:'v6 '+resp,utm_source:UTM.utm_source||'',utm_medium:UTM.utm_medium||'',utm_campaign:UTM.utm_campaign||'',utm_content:UTM.utm_content||'',utm_term:UTM.utm_term||'',pagina:location.href.split('#')[0]};
   if(CONFIG.LEAD_WEBHOOK){try{fetch(CONFIG.LEAD_WEBHOOK,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)})}catch(e){}}
   track('Lead',{content_name:'Diagnóstico Contratual',acertos:score(),profissao:S.lead.prof,quando:S.perfil.quando||''});
   try{gtag('event','generate_lead',{value:0,currency:'BRL'})}catch(e){}
@@ -1209,32 +1454,52 @@ function showResult(){
   var sc=score(), first=(S.lead&&S.lead.nome||'Você').split(' ')[0];
   first=first.charAt(0).toUpperCase()+first.slice(1).toLowerCase();
   var perfil, ptxt;
-  if(sc>=9){perfil='Você tem base. E se o contrato fosse outro?';ptxt='Você tem base, e isso é ótimo. Agora uma pergunta honesta: e se fossem outras 10 situações, com contratos e operações totalmente diferentes, como uma cessão de crédito, uma parceria pecuária ou uma representação comercial? Sua nota seria a mesma? Acertar o que é familiar é repertório. Acertar em qualquer operação, sempre na mesma ordem e sem depender da memória, é método.'}
-  else if(sc>=6){perfil='Boa intuição, pontos cegos perigosos.';ptxt='Você acertou a maior parte, mas os erros estão justamente onde o cliente mais perde dinheiro. E vale a pergunta: com outros contratos e operações que você não conhece, a nota seria a mesma? Não é falta de estudo: é falta de um roteiro que funcione em qualquer caso e não deixe nada passar.'}
-  else {perfil='Hora de construir a base do jeito certo.';ptxt='É o resultado comum de quem aprendeu contratos pela ordem do Código, e não pela ordem do trabalho. A boa notícia: cada erro aqui tem uma regra simples por trás, e as 10 já estão no seu Guia de Bolso.'}
+  var com='Muita gente aprende contratos copiando e colando: acha um modelo, troca os nomes e entrega. Nunca precisou decidir, então nunca desenvolveu esse raciocínio. ', fim='Para cada situação do teste, existe um caso parecido que já foi parar na Justiça. Atuar com contratos é mais complexo do que parece, e é por isso que vale tanto.';
+  if(sc>=9){perfil='Você raciocina bem. E em um contrato novo?';ptxt='Você foi muito bem. A pergunta agora é outra: você chegaria à resposta com a mesma segurança em um contrato que nunca viu? '+fim}
+  else if(sc>=6){perfil='Bom raciocínio, com falhas que custam caro.';ptxt='Você acertou a maior parte. '+com+fim}
+  else {perfil='Contrato é mais difícil do que te contaram.';ptxt=com+fim}
   var tv=TRAVA[S.perfil.trava]||null;
   setV('nome1',first); setV('score',sc+'/10'); setV('perfil',perfil); setV('perfilTxt',ptxt);
   $('#ring2').style.setProperty('--p',sc*10);
   var trv=$('[data-v="travaTxt"]'); if(tv){trv.innerHTML='Você contou que o que mais te trava é <b>'+tv.t+'</b>. Guarde isso: mais abaixo eu mostro onde isso é resolvido no método.'} else trv.style.display='none';
-  // mapa
-  var m='';ETAPAS.forEach(function(e){var ts=TESTS.filter(function(t){return t.etapa===e.k}); if(!ts.length)return; var ok=ts.filter(function(t){return S.ans[t.id]===t.certa}).length, st=ok===ts.length?['ok','Acertou']:ok===0?['bad','Ponto cego']:['mid','Atenção']; var sits=ts.map(function(t){return testNum(t)}).join(' e ');
-    m+='<li class="'+(e.k==='base'?'base ':'')+'s-'+st[0]+'"><span class="n">'+e.n+'</span><div><b>'+e.t+'</b><span>Situação '+sits+' · '+e.d+'</span></div><span class="st '+st[0]+'">'+st[1]+'</span></li>'});
-  $('#mapa').innerHTML=m;
+  // mapa: onde o cliente ficaria em risco
+  var err=TESTS.filter(function(t){return S.ans[t.id]!==t.certa}), nE=err.length;
+  setV('mapaTit', nE?('Em '+(nE===1?'1 delas, se fosse seu cliente, ele teria':nE+' delas, se fossem seus clientes, eles teriam')+' saído '+(nE===1?'prejudicado.':'prejudicados.')):'E você teria protegido o cliente em todas.');
+  setV('mapaTxt', nE?'Não são apenas exercícios. Nos casos reais, eram clientes de verdade, com dinheiro, terra, imóvel e reputação em jogo. Se fosse você no atendimento, com a resposta que deu:':'Dinheiro, terra, imóvel e reputação estavam em jogo, e você tomou a decisão certa. O próximo caso, porém, não vem com três alternativas.');
+  $('#nos').innerHTML=TESTS.map(function(t,k){return '<i class="'+(S.ans[t.id]===t.certa?'g':'r')+'">'+(k+1)+'</i>'}).join('');
+  $('#nos').setAttribute('aria-label','Você protegeu o cliente em '+sc+' de 10 situações');
+  var rc=function(t){return '<div class="rk"><div class="rk-n">'+testNum(t)+'</div><div><small>'+t.tag+'</small><p>'+t.risco.t+'</p></div><div class="rk-v"><small>em jogo</small><b>'+t.risco.v+'</b></div></div>'};
+  $('#riscos').innerHTML=err.slice(0,4).map(rc).join('')+(nE>4?'<details><summary>Ver os outros '+(nE-4)+(nE===5?' caso':' casos')+'</summary>'+err.slice(4).map(rc).join('')+'</details>':'')+(nE?'<p class="rk-f">Um cliente prejudicado não volta. E conta para os outros.</p>':'');
   $('#regras').innerHTML=TESTS.map(function(t){var ok=S.ans[t.id]===t.certa;return '<li><p>'+t.regra+'<small>'+(ok?'✓ você acertou':'✗ ponto cego')+' · '+t.tag+'</small></p></li>'}).join('');
   // foco personalizado
-  var foco=$('#foco'); if(tv){foco.innerHTML='<p class="h3">Para quem trava em “'+tv.t+'”</p><p>'+tv.foco+'</p>';$$('#covers img').forEach(function(im){if((im.getAttribute('data-c')||'').indexOf(tv.c)>-1)im.classList.add('hl')})} else foco.style.display='none';
+  var foco=$('#foco'); if(tv){foco.innerHTML='<p class="h3">Para quem trava em “'+tv.t+'”</p><p>'+tv.foco+'</p>';$$('#covers li').forEach(function(im){if((im.getAttribute('data-c')||'').indexOf(tv.c)>-1)im.classList.add('hl')})} else foco.style.display='none';
   // fechamento e P.S.
   var q=S.perfil.quando, fech={agora:'Você disse que tem um contrato na mesa agora. Ele pode ser o primeiro que você faz na ordem certa: compreender, verificar, orientar, estruturar, testar e implementar.',
     '30d':'Você disse que quer aplicar nos próximos 30 dias. Começando hoje, você chega lá com a base pronta e as ferramentas na mão.',
     preparar:'Você disse que quer se preparar antes de buscar clientes. Esse é exatamente o momento de construir a base, e não quando o cliente já estiver esperando.',
     curioso:'Você chegou até aqui por curiosidade. Agora você sabe onde estão os seus pontos cegos. A pergunta é o que fazer com eles.'}[q]||'Você pode atender no improviso. Ou pode chegar com um roteiro: o que perguntar, quais regras incidem, o que verificar, como estruturar e o que testar antes de assinar.';
   setV('fechTxt',fech);
-  var ps={teoria:'Você disse que tem medo de ser mais teoria que não se aplica. Repare no que você acabou de fazer: 10 situações reais, com a consequência no cliente. É assim que o método inteiro foi pensado. E você tem 7 dias para conferir com calma.',
+  var ps={teoria:'Você disse que tem medo de ser mais teoria que não se aplica. Então faça o teste mais honesto: abra a etapa do contrato que está na sua mesa, use a ferramenta dela e veja se ajudou. Você tem 7 dias para isso, com reembolso integral se não servir.',
     frustrado:'Você disse que já comprou curso que não ajudou. Por isso existe a garantia: você tem 7 dias para conhecer tudo e, se não for o que esperava, pede o reembolso integral sem justificar.',
-    preco:'Você disse que o valor pesa. Faça a conta pela situação 9: uma única orientação errada pode custar ao seu cliente, e à sua reputação, muito mais do que R$ 0,70 por dia. E você ainda tem 7 dias para pedir reembolso.',
+    preco:'Você disse que o valor pesa. Faça a conta pela situação 2: uma frase que faltou custou R$ 3,24 milhões. O curso custa menos de R$ 0,70 por dia. E você ainda tem 7 dias para pedir reembolso.',
     tempo:'Você disse que falta tempo. O método foi organizado para consulta: quando o contrato chegar, você vai direto à etapa de que precisa, com a ferramenta na mão.',
     nada:'Você disse que, se for bom, investe. Você tem 7 dias para conhecer os materiais e decidir com calma, com reembolso integral se não for o que espera.'}[S.perfil.objecao]||'Você tem 7 dias, contados da compra, para conhecer tudo e pedir reembolso integral se não for o que espera.';
   setV('psTxt',ps);
+  // antes e depois: parte do jeito como a pessoa disse que trabalha
+  var an={internet:'Você contou que <b>pega um modelo na internet e adapta</b>. Você acabou de ver onde isso quebra. Compare:',
+    antigos:'Você contou que <b>usa modelos antigos</b>. Eles resolvem o caso antigo. Compare com o que os casos do teste exigiam:',
+    ia:'Você contou que <b>pede para a IA e depois revisa</b>. Ela escreve rápido, mas parte do que você perguntou. Compare:',
+    zero:'Você contou que <b>escreve do zero</b>. Então o que decide é o que você pergunta antes. Compare:',
+    naofaco:'Você contou que <b>ainda não faz contratos</b>. Ótimo: dá para começar sem o vício de copiar modelo. Compare:'}[S.perfil.como]||'O caminho mais comum é buscar um modelo e trabalhar em cima dele. Você acabou de ver onde isso quebra. Compare:';
+  setV('antesTxt',an);
+  // em que ponto o caso chegou (abas)
+  var fb=$$('#fase [role=tab]');fb.forEach(function(b,k){b.onclick=function(){fb.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$('#'+x.getAttribute('aria-controls')).hidden=!on})};
+    b.onkeydown=function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();var n=fb[(k+d+fb.length)%fb.length];n.click();n.focus()}}});
+  var ia={ia:'Você contou que pede o contrato para a IA e depois revisa. O risco está no “depois”: uma IA comum escreve bem até o que está errado. O curso ensina <b>o que perguntar e o que conferir</b>.',
+    antigos:'Você contou que usa modelos antigos. O assistente ajuda a estudar a operação nova antes de adaptar o modelo velho.',
+    internet:'Você contou que parte de um modelo da internet. O assistente ajuda a descobrir o que aquele modelo não previu.'}[S.perfil.como]||
+    (S.perfil.ia==='diario'?'Você contou que usa IA todo dia. O curso ensina <b>o que perguntar e o que conferir</b> no que ela responde.':'');
+  setV('iaTxt',ia); if(!ia)$$('[data-v="iaTxt"]').forEach(function(e){e.style.display='none'});
   // links
   var pass=new URLSearchParams();Object.keys(UTM).forEach(function(k){pass.set(k,UTM[k])});
   var ck=CONFIG.CHECKOUT+(pass.toString()?'?'+pass.toString():'');

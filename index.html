@@ -193,6 +193,31 @@ mark{color:inherit;background:linear-gradient(transparent 52%,var(--hl) 52%,var(
 
 /* perfil */
 .pf .sobre{display:inline-flex;align-items:center;gap:8px;font:800 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ok);background:var(--ok-bg);padding:8px 12px;border-radius:99px}
+.cv .case{margin:14px 0 6px}.cv .fala p{font-size:20px}
+.cv-r{margin-top:22px;scroll-margin-top:84px}.cv-r[hidden]{display:none}
+.cv-l{margin:0 0 14px;padding:14px 16px;background:#eef1fa;border-left:5px solid var(--hl-d);border-radius:10px 14px 14px 10px;font-size:17.5px;line-height:1.4;font-weight:600}
+.cv-b{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 18px;box-shadow:0 16px 28px -20px rgba(27,31,51,.5)}
+.cv-b h3{margin:0 0 12px;font-family:var(--hand);font-weight:700;font-size:clamp(29px,5.6vw,36px);line-height:1.06}
+.cv-b p{margin:0 0 14px;font-size:16.5px;line-height:1.5;color:var(--ink2)}.cv-b p b{color:var(--ink)}.cv-b p:last-child{margin:0}
+.cv-n{display:grid;gap:4px;align-items:center;background:var(--navy);color:#fff;border-radius:14px;padding:14px 16px;margin:0 0 14px}
+.cv-n>b{font-family:var(--hand);font-size:34px;line-height:1;color:var(--note)}.cv-n span{font-size:15.5px;line-height:1.4;font-weight:600}.cv-n small{display:block;font-weight:500;font-size:12px;color:#b9bfd6;margin-top:5px}
+.cv-e{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:7px;counter-reset:ce}
+.cv-e li{counter-increment:ce;position:relative;padding:9px 12px 9px 50px;border-radius:12px;background:var(--cream);font-size:15.5px;line-height:1.35}
+.cv-e li::before{content:counter(ce);position:absolute;left:10px;top:9px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-weight:800;font-size:14px}
+.cv-e b{display:block}.cv-e span{color:var(--ink2)}.cv-e .on{background:var(--note);outline:2px solid var(--rose-d)}.cv-e .on::before{background:var(--rose-d)}
+.cv-d{position:relative;margin:16px 0 20px;background:var(--ok-bg);border-radius:18px 18px 4px 18px;padding:16px 18px}
+.cv-d small{display:block;font:800 11.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ok);margin-bottom:8px}.cv-d p{margin:0;font-size:17.5px;line-height:1.45;font-weight:600}
+.an .ld8 b{color:#fff}.an-t{color:#fff;font-size:clamp(28px,3.8vw,38px);line-height:1.12;margin:30px 0 0}.an-c{margin-top:16px}
+.an-c small{display:block;font-family:var(--hand);font-weight:700;font-size:29px;line-height:1;color:var(--rose-d);margin-bottom:5px}
+.an-n{margin:20px 0 0;background:var(--note);color:var(--ink);border-radius:16px;padding:18px 20px;font-size:18.5px;line-height:1.45;font-weight:600}
+.an-d{display:grid;gap:12px;margin-top:34px}.an-d>div{border-radius:20px;padding:22px 20px}.an-d .no{background:rgba(255,255,255,.07);border:1px solid var(--line-d);color:#d5d9e8}.an-d .ok{background:var(--paper);color:var(--ink)}
+.an-d .h3{margin:0 0 14px;font-size:clamp(26px,3.4vw,33px);line-height:1.1}.an-d .no .h3{color:var(--rose-l)}.an-d .ok .h3{color:var(--ok)}
+.an-d ol{list-style:none;margin:0;padding:0;display:grid;gap:20px}.an-d li{position:relative;font-size:16.5px;line-height:1.4;font-weight:600}.an-d li:not(:last-child)::after{content:"↓";position:absolute;left:0;bottom:-19px;font-size:14px;line-height:1;opacity:.65}
+.an-f{margin:28px 0 0;font-size:clamp(18.5px,2.2vw,22px);line-height:1.45;color:#fff;max-width:56ch}.an-f b{color:var(--note)}
+@media (min-width:760px){.cv-n{grid-template-columns:auto 1fr;gap:18px}.an-d{grid-template-columns:1fr 1fr}}
+.esc{margin-top:18px;scroll-margin-bottom:24px;display:grid;gap:14px}.esc[hidden]{display:none}.esc label small{font-weight:600;color:var(--ink3)}
+.esc textarea{width:100%;font:600 17px/1.4 var(--sans);padding:14px;border-radius:13px;border:1.5px solid var(--line);background:#fff;color:var(--ink);resize:vertical;min-height:84px}
+.esc textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 4px rgba(70,89,138,.15)}.esc textarea::placeholder{color:#8a8fa3;font-weight:500}
 .pf .hint{font-size:14.5px;color:var(--ink3);margin:-6px 0 6px}
 
 /* teaser "e se" */
@@ -587,6 +612,74 @@ body{background:var(--cream) url(assets/img/papel.webp)}
 .cam li.fim span{font-weight:700;color:var(--ink)}
 
 /* ===== v4: página ===== */
+.ic8{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;width:26px;height:26px;flex:none}
+.ld8{max-width:64ch}.ct8{margin:30px 0 0}
+.qt8{margin:22px 0;padding:20px 22px;background:var(--note);border-radius:18px;font-size:18px;line-height:1.55;font-weight:600;box-shadow:0 16px 28px -20px rgba(27,31,51,.6)}
+.cl8{font-family:var(--hand);font-weight:700;font-size:clamp(27px,3.6vw,38px);line-height:1.15;margin:34px 0 0;max-width:48ch}
+.c8{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
+.c8 li{display:grid;grid-template-columns:50px 1fr;gap:14px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 16px 28px -20px rgba(27,31,51,.5)}
+.c8 .ic8{width:50px;height:50px;padding:12px;border-radius:14px;background:var(--hl);color:var(--navy)}
+.c8 b{display:block;font-size:17px;line-height:1.3}.c8 p{margin:6px 0 0;font-size:15.5px;line-height:1.5;color:var(--ink2)}
+.c8.dk8 li{background:rgba(255,255,255,.06);border-color:var(--line-d);color:#fff;box-shadow:none}.c8.dk8 p{color:#c3c8dc}.c8.dk8 .ic8{background:rgba(255,255,255,.1);color:var(--rose-l)}
+.c4 li.hl{outline:3px solid var(--ok);outline-offset:1px}.c4 li.hl b::before{content:"seu momento hoje";display:table;margin-bottom:8px;font:800 11.5px/1 var(--sans);background:var(--ok);color:#fff;border-radius:99px;padding:5px 9px}
+.jo8{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:12px}
+.jo8 li{position:relative;display:grid;grid-template-columns:46px 1fr 28px;gap:14px;background:var(--paper);border-radius:18px;padding:18px;box-shadow:0 16px 28px -18px rgba(27,31,51,.55)}
+.jo8 li:not(:last-child)::after{content:"";position:absolute;left:39px;bottom:-13px;width:4px;height:14px;background:var(--navy)}
+.n8{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font:700 28px/1 var(--hand)}
+.jo8 small{display:block;font:800 12px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--rose-d);margin-bottom:6px}
+.jo8 b{display:block;font-size:17.5px;line-height:1.25}.jo8 p{margin:6px 0 0;font-size:15.5px;line-height:1.45;color:var(--ink2)}.jo8 .ic8{color:var(--hl-d)}
+.nt8{display:flex;gap:12px;align-items:center;margin:20px 0 14px;background:var(--navy);color:#fff;border-radius:16px;padding:15px 18px;font-weight:600;line-height:1.4}.nt8 .ic8{color:var(--note)}
+.m8 li{align-items:start}.np8{grid-column:1/-1;margin:0;background:var(--ok-bg);border-radius:12px;padding:11px 13px;font-size:15px;line-height:1.45;color:var(--ink)}
+.np8 strong{display:block;font:800 11.5px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ok);margin-bottom:6px}
+.tg8{display:grid;gap:30px;align-items:center}
+.st8{position:relative;aspect-ratio:620/660;border-radius:22px;overflow:hidden;background:#111;box-shadow:0 30px 50px -24px rgba(0,0,0,.8);border:1px solid var(--line-d)}
+.st8 figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .6s}.st8 figure.on{opacity:1}.st8 img{width:100%;height:100%;object-fit:cover}
+.st8 figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;font-weight:700;font-size:16.5px}
+.fm8{position:absolute;right:14px;top:14px;display:flex;gap:6px}.fm8 i{font:800 12px/1 var(--sans);background:var(--note);color:var(--navy);border-radius:8px;padding:7px 9px}
+.dt8{display:flex;justify-content:center;gap:4px;margin-top:10px}.dt8 button{width:30px;height:30px;border:0;background:none;padding:0;cursor:pointer}.dt8 button::before{content:"";display:block;width:10px;height:10px;margin:auto;border-radius:50%;background:rgba(255,255,255,.3)}.dt8 .on::before{background:var(--rose-l);width:22px;border-radius:9px}
+.tl8,.fx8{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:2px}
+.tl8 li{display:flex;gap:14px;padding:13px 0;border-top:1px solid var(--line-d)}.tl8 .ic8{color:var(--rose-l)}.tl8 b{display:block;color:#fff;font-size:16.5px;line-height:1.3}.tl8 span{display:block;font-size:15px;line-height:1.45;color:#c3c8dc;margin-top:3px}
+.fx8{gap:12px;margin:26px 0 22px}.fx8 li{display:flex;gap:14px;background:rgba(255,255,255,.1);border-radius:16px;padding:16px;font-size:15.5px;line-height:1.5;color:#fff}.fx8 .ic8{color:var(--note)}
+.bx8{margin-top:30px;background:#fff;border-radius:24px;padding:24px 18px;box-shadow:0 24px 40px -24px rgba(27,31,51,.55)}.bx8 .h3{font-size:clamp(30px,4vw,42px);margin:0 0 8px}.bx8 p{margin:0;line-height:1.5}
+.mt8{height:14px;border-radius:99px;background:#e3e7ee;margin:18px 0 8px;overflow:hidden}.mt8 i{display:block;height:100%;width:58.3%;background:var(--ok);border-radius:99px}
+.bx8 .ml8{display:flex;justify-content:space-between;font-size:14.5px;color:var(--ink2)}
+.fl8{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 14px}.fl8 button{font:700 14px/1 var(--sans);border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:99px;padding:12px 14px;cursor:pointer}.fl8 em{font-style:normal;opacity:.6;margin-left:6px}.fl8 [aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.bd8{list-style:none;margin:0;padding:0;display:grid;gap:8px}.bd8 li{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:11px 12px}.bd8 li[hidden]{display:none}
+.bd8 .ic8{width:40px;height:40px;padding:9px;border-radius:11px;background:var(--ok-bg);color:var(--ok)}.bd8 b{display:block;font-size:15.5px;line-height:1.3}.bd8 small{display:block;font-size:13px;color:var(--ink3);margin-top:2px}
+.bd8 li.hl{border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}.bd8 li.hl small::after{content:" · você marcou esta área";color:var(--ok);font-weight:700}
+.ec8{margin-top:28px;background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--rose-d);border-radius:14px 22px 22px 14px;padding:24px 20px;box-shadow:0 20px 34px -24px rgba(27,31,51,.6)}.ec8 .h3{margin:0 0 12px;font-size:clamp(29px,3.8vw,40px)}.ec8 p{margin:0 0 14px;line-height:1.55}
+.bx8 p.h3,.ec8 p.h3{line-height:1.12}.price .pay{text-align:center}.guar p.h3{color:var(--ink)}
+.sg-a{border-left:4px solid var(--rose);padding-left:16px}
+@media (min-width:760px){.c8{grid-template-columns:repeat(3,1fr)}.c8 li{grid-template-columns:1fr;align-content:start}.c8.c4{grid-template-columns:1fr 1fr}.c8.c4 li{grid-template-columns:50px 1fr}.jo8{grid-template-columns:1fr 1fr}.jo8 li::after{display:none}.bd8{grid-template-columns:1fr 1fr}.fx8{grid-template-columns:repeat(3,1fr)}.fx8 li{flex-direction:column}.bx8{padding:32px}.ec8{padding:30px 34px}}
+@media (min-width:1000px){.tg8{grid-template-columns:.85fr 1.15fr;gap:0 52px}.tg8 .car8{grid-column:1;grid-row:1/3}.tg8 .tg-h,.tg8 .tg-l{grid-column:2}.tg-h{align-self:end}.tg-l{align-self:start}.jo8,.bd8{grid-template-columns:repeat(3,1fr)}.m8 li{grid-template-columns:120px 1fr}}
+.oq{background:var(--navy);border-radius:24px;padding:26px 22px;margin:30px 0 0;box-shadow:0 26px 44px -22px rgba(27,31,51,.9)}
+.oq .ml{margin:0 auto 18px;display:block}
+.oq-t{font-size:clamp(20px,2.6vw,25px);line-height:1.35;font-weight:600;color:#fff;margin:0 auto;max-width:34ch}.oq-t b{color:var(--note)}
+.oq-f{font-size:16.5px;line-height:1.5;color:#dfe3f1;margin:16px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);max-width:46ch}.oq-f b{color:#fff}
+.mods em{display:inline-block;font:700 13px/1.3 var(--sans);color:#24533f;background:var(--ok-bg);border-radius:8px;padding:6px 9px;margin-top:9px}
+.kit{margin-top:44px}.kit .h3{font-size:clamp(30px,4vw,42px);margin:0 0 16px}
+.kit ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.kit li{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 16px 28px -18px rgba(27,31,51,.5);padding-bottom:12px}
+.kit img{width:100%;aspect-ratio:620/480;object-fit:cover;background:#111;display:block;margin-bottom:10px}
+.kit small,.kit b{display:block;padding:0 12px}.kit small{font:800 12px/1.2 var(--sans);color:var(--rose-d)}.kit b{font-size:15px;line-height:1.3;margin-top:3px}
+.cx{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px;counter-reset:cx}
+.cx li{counter-increment:cx;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 16px 28px -20px rgba(27,31,51,.5);display:flex;flex-direction:column}
+.cx li>b{font-family:var(--hand);font-size:31px;line-height:1;color:var(--rose-d)}.cx li>b::before{content:counter(cx) ". "}
+.cx p{margin:10px 0 14px;font-size:16.5px;line-height:1.45}
+.cx span{display:block;margin-top:auto;background:var(--ok-bg);border-radius:12px;padding:11px 13px;font-size:15px;font-weight:700;line-height:1.35;color:var(--ink)}
+.cx i{display:block;font:800 11.5px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ok);margin-bottom:6px}
+.cx-f{margin:24px 0 0;font-size:18px;line-height:1.5}
+.ars{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:12px}
+.ars li{background:#fff;border-radius:16px;padding:16px;border:1px solid var(--line)}.ars li.hl{outline:3px solid var(--ok);outline-offset:1px}
+.ars b{display:block;font-size:17px;margin-bottom:8px}.ars li.hl b::after{content:"você marcou esta área";margin-left:8px;font:800 11.5px/1 var(--sans);background:var(--ok);color:#fff;border-radius:99px;padding:4px 8px;white-space:nowrap;display:inline-block}
+.ars span{display:block;position:relative;padding:4px 0 4px 20px;font-size:16px;line-height:1.35;color:var(--ink2)}.ars span::before{content:"•";position:absolute;left:5px;color:var(--ok)}
+.ds1{margin:22px 0;font-size:18px;line-height:1.5;font-weight:600}
+.dep{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:dp}
+.dep li{counter-increment:dp;padding-left:48px!important;min-height:36px}.dep li::before{content:counter(dp)!important;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff!important;display:grid;place-items:center}
+.dep b{display:block;font-size:16.5px}.dep span{display:block;font-size:15.5px}
+.lb{background:var(--mint) url(assets/img/papel.webp)}
+@media (min-width:760px){.kit ul{grid-template-columns:repeat(3,1fr)}.cx,.ars{grid-template-columns:1fr 1fr}.dep{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:1000px){.kit ul{grid-template-columns:repeat(6,1fr)}.cx{grid-template-columns:repeat(6,1fr)}.cx li{grid-column:span 2}.cx li:nth-child(n+4){grid-column:span 3}.ars{grid-template-columns:repeat(3,1fr)}}
 .ml{width:min(78%,380px);height:auto;margin:6px auto 26px}
 .nos{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:26px 0 10px}
 .nos i{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:800 clamp(13px,3.6vw,19px)/1 var(--sans);font-style:normal;color:#fff;background:var(--ok)}
@@ -737,41 +830,53 @@ body{background:var(--cream) url(assets/img/papel.webp)}
     </div>
   </section>
 
-  <!-- R2b · Virada: daqui pra baixo é o curso -->
+  <!-- R2b · O curso: o que é, em uma frase -->
   <section class="sec vir">
     <div class="wrap narrow center">
-      <div class="vir-steps rv"><span>✓ Diagnóstico</span><i>→</i><span>✓ Mapa e Guia de Bolso</span><i>→</i><span class="now">O curso</span></div>
-      <img class="ml rv" src="assets/img/metodo-logo.webp" alt="Método Jornada Contratual" width="852" height="282">
-      <span class="chip rv">A partir daqui: o curso</span>
       <h2 class="h2 rv"><span data-v="nome1"></span>, foram só 10 situações. <mark>No escritório, elas chegam com frequência, e diferentes uma da outra.</mark></h2>
-      <p class="lead rv">Cada uma pede outra análise, outra regra e outra decisão. Não dá para decorar todas. Dá para aprender <b>como resolver qualquer uma</b>.</p>
-      <p class="vir-nt rv">É isso que o <b>Método Jornada Contratual</b> ensina: um jeito de trabalhar que dá autonomia e segurança para agir, seja qual for o caso na sua frente.</p>
+      <p class="lead rv">Não dá para decorar todas. Dá para ter um método que funciona em qualquer uma.</p>
+      <div class="oq rv">
+        <img class="ml" src="assets/img/metodo-logo.webp" alt="Método Jornada Contratual" width="852" height="282">
+        <p class="oq-t">O curso que ensina você a <b>conduzir contratos com segurança</b>, da primeira conversa com o cliente à assinatura.</p>
+        <p class="oq-f"><b>Manuais ilustrados e documentos editáveis.</b> Você abre na etapa em que está e usa no contrato que está na sua mesa.</p>
+      </div>
       <div class="vir-g rv">
         <div><b>8</b><span>módulos, na ordem do trabalho</span></div>
-        <div><b>14</b><span>coleções de contratos com manual e modelo</span></div>
+        <div><b>14</b><span>contratos com manual e modelo editável</span></div>
         <div><b>+1.900</b><span>alunos estudam pelo método</span></div>
       </div>
-      <p class="vir-down rv">Veja o que muda no seu trabalho <span>↓</span></p>
-      <a class="vir-skip" href="#oferta">Já quer ver o investimento? Ir direto para a oferta →</a>
+      <a class="vir-skip" href="#oferta">Ir direto para o investimento →</a>
     </div>
   </section>
 
-  <!-- R2c · Antes e depois, provado pelas respostas do quiz -->
-  <section class="sec am">
-    <div class="wrap">
-      <span class="chip">O que muda na segunda-feira</span>
-      <h2 class="h2">Chegou um contrato na sua mesa. <mark>Por onde você começa?</mark></h2>
-      <p class="lead" style="max-width:60ch" data-v="antesTxt"></p>
-      <ol class="ad"><li class="rv"><p class="q">Chega o pedido</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Passa o preço e procura um modelo parecido.</div><div class="pa"><small>com o método</small>Entende o negócio, explica as etapas e só então diz o preço.</div></div><p class="pr"><b>Situação 2.</b> O contrato citava o corretor e não dizia quanto ele receberia. Custou R$ 3,24 milhões.</p></li><li class="rv"><p class="q">Chegam as partes e os documentos</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Confia no que mandaram: está assinado, está limpo.</div><div class="pa"><small>com o método</small>Confere quem pode assinar, a começar pelo próprio cliente, e pesquisa CPF e CNPJ.</div></div><p class="pr"><b>Situações 4 e 5.</b> Um pai sem poderes para assinar e uma dívida no CNPJ. Dava para descobrir os dois antes.</p></li><li class="rv"><p class="q">O cliente diz como quer</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Escreve do jeito que ele pediu.</div><div class="pa"><small>com o método</small>Confere se a lei permite, explica o risco e mostra outro caminho.</div></div><p class="pr"><b>Situações 3 e 6.</b> Preço em sacas e lote sem registro. O cliente queria, e a lei não deixava.</p></li><li class="rv"><p class="q">Hora de escrever</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Mantém a multa que veio no modelo.</div><div class="pa"><small>com o método</small>Lista o que pode dar errado e escreve uma consequência para cada falha.</div></div><p class="pr"><b>Situação 8.</b> A multa só falava em atraso. A compradora desistiu, e R$ 974 mil caíram no STJ.</p></li><li class="rv"><p class="q">Hora de revisar e assinar</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Corrige a redação e entrega.</div><div class="pa"><small>com o método</small>Simula o contrato funcionando e confere se tudo ficou provado.</div></div><p class="pr"><b>Situações 9 e 10.</b> Um índice que disparou e um 👍 sem quantidade nem preço.</p></li><li class="rv"><p class="q">O contrato já existe e deu problema</p><div class="ad2"><div class="de"><small>como se faz por aí</small>Acha o artigo e entra com a ação.</div><div class="pa"><small>com o método</small>Confere a cláusula, a prova e as decisões. Só então escolhe entre negociar, notificar ou processar.</div></div><p class="pr"><b>Situação 7.</b> O franqueado assinou a quitação primeiro e quis cobrar o prejuízo depois.</p></li></ol>
-    </div>
-  </section>
+  <!-- P0 · O contrato não protege, a análise protege -->
+  <section class="sec dk an"><div class="wrap">
+      <div class="rv"><span class="chip">Antes do contrato</span>
+      <h2 class="h2" style="color:#fff">O contrato não protege o seu cliente. <mark>A sua análise protege.</mark></h2>
+      <p class="lead ld8">Seu cliente pode ter um contrato perfeito, ganhar na Justiça e não receber nada. Basta a outra parte <b>não ter com o que pagar</b>.</p></div>
+      <p class="h3 an-t rv">Antes de escrever, quatro perguntas precisam de resposta:</p>
+      <ul class="c8 c4 an-c"><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="7" r="4" /><path d="M10.3 15H7a4 4 0 0 0-4 4v2" /><circle cx="17" cy="17" r="3" /><path d="m21 21-1.9-1.9" /></svg><div><small>Quem?</small><b>A outra parte tem como responder se der errado?</b><p>Pesquise bens, dívidas, processos e a garantia oferecida.</p></div></li><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18" /><path d="m19 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" /><path d="m5 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M7 21h10" /></svg><div><small>Pode?</small><b>A lei permite esse negócio, desse jeito?</b><p>Pesquise a lei que se aplica, os registros, as licenças e os poderes de quem assina.</p></div></li><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2" /><line x1="8" x2="16" y1="6" y2="6" /><line x1="16" x2="16" y1="14" y2="18" /><path d="M16 10h.01" /><path d="M12 10h.01" /><path d="M8 10h.01" /><path d="M12 14h.01" /><path d="M8 14h.01" /><path d="M12 18h.01" /><path d="M8 18h.01" /></svg><div><small>Compensa?</small><b>A conta fecha para o cliente?</b><p>Compare o preço, os custos e o prejuízo se algo falhar.</p></div></li><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16h.01" /><path d="M16 16h.01" /><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z" /><path d="M8 16h.01" /></svg><div><small>Funciona?</small><b>A outra parte consegue entregar?</b><p>Verifique estrutura, equipe, equipamento e prazo.</p></div></li></ul>
+      <p class="an-n rv">Se uma resposta for “não”, o seu trabalho é dizer: <b>“não contrate”</b>, ou <b>“não contrate ainda”</b>.</p>
+      <div class="an-d rv"><div class="no"><p class="h3">Quando o advogado só entrega o documento</p><ol><li>O cliente compara com um modelo da internet.</li><li>O advogado precisa dar desconto.</li><li>Se dá errado, “contrato não serve para nada”.</li><li>O próximo colega já começa desacreditado.</li></ol></div><div class="ok"><p class="h3">Quando o advogado mostra a análise</p><ol><li>O cliente entende o que está pagando.</li><li>O preço faz sentido.</li><li>O negócio ruim é evitado antes da assinatura.</li><li>A profissão ganha respeito.</li></ol></div></div>
+      <p class="an-f rv">A maior parte do trabalho acontece antes do contrato. O <b>Método Jornada Contratual</b> ensina você a fazer essa parte e a explicá-la ao cliente.</p>
+  </div></section>
 
-  <!-- R3 · O raciocínio + qualquer ponto de entrada -->
-  <section class="sec dk">
-    <div class="wrap">
-      <span class="chip">O raciocínio por trás do método</span>
-      <h2 class="h2" style="color:#fff">Em quase todos os casos, o problema <mark>começou antes do documento.</mark></h2>
-      <p class="lead" style="max-width:60ch">Faltou perguntar, conferir ou entender o negócio. Por isso o método começa embaixo, no que as partes querem fazer, e só chega ao contrato no fim:</p>
+  <!-- P1 · Conhecimento e aplicação -->
+  <section class="sec lt"><div class="wrap">
+      <div class="rv"><span class="chip">Conhecimento e aplicação</span>
+      <h2 class="h2">Conhecer o Direito Contratual e saber atuar com contratos <mark>são competências diferentes.</mark></h2>
+      <p class="lead ld8">A formação jurídica ensina princípios, requisitos de validade, espécies contratuais e consequências do inadimplemento. Mas, diante de uma demanda concreta, é preciso transformar esse conhecimento em decisões.</p></div>
+      <p class="qt8 rv">O que investigar antes de elaborar um contrato? Quais informações e documentos solicitar? Quais regras incidem sobre aquela relação? Que riscos precisam ser considerados? O que deve ser negociado e como documentar as decisões?</p>
+      <p class="lead ld8 rv">Mesmo profissionais que já estudaram Direito Contratual podem encontrar dificuldades para responder a essas perguntas na prática.</p>
+      <ul class="c8"><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" /><circle cx="18" cy="19" r="3" /><circle cx="6" cy="5" r="3" /></svg><div><b>O conhecimento não vira um processo de trabalho.</b><p>Você conhece a legislação, mas ainda precisa organizar o caminho entre a demanda e a entrega.</p></div></li><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 14 4 4-4 4" /><path d="m18 2 4 4-4 4" /><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22" /><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2" /><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45" /></svg><div><b>Cada nova operação traz questões diferentes.</b><p>Um modelo pode servir de referência, mas não substitui a compreensão dos fatos e do funcionamento do negócio.</p></div></li><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49" /><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /><path d="m2 2 20 20" /></svg><div><b>O valor do trabalho nem sempre fica visível.</b><p>Investigar, orientar e estruturar decisões também são atividades jurídicas relevantes, mesmo quando o resultado final é um documento.</p></div></li></ul>
+      <p class="cl8 rv">É nesse espaço entre o conhecimento e a execução que o <mark>Método Jornada Contratual</mark> atua.</p>
+  </div></section>
+
+  <!-- P2 · O diferencial metodológico -->
+  <section class="sec dk"><div class="wrap">
+      <div class="rv"><span class="chip">O diferencial metodológico</span>
+      <h2 class="h2" style="color:#fff">A primeira competência do advogado contratual não é escrever. <mark>É compreender.</mark></h2>
+      <p class="lead ld8">Todo negócio exige uma leitura da realidade antes que suas decisões sejam traduzidas em cláusulas. A Jornada ensina a distinguir três dimensões da contratação:</p></div>
       <div class="pyr rv" role="img" aria-label="Três dimensões da contratação: operação econômica na base, relação jurídica no meio, instrumento contratual no topo">
         <div class="ly l3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><div><small>03 · o fim</small><b>Instrumento contratual</b><p>Como documentar as decisões, organizar a execução e estabelecer disposições coerentes com o negócio?</p></div></div>
         <div class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><span>documenta</span></div>
@@ -779,231 +884,185 @@ body{background:var(--cream) url(assets/img/papel.webp)}
         <div class="lk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><span>organiza</span></div>
         <div class="ly l1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></svg></span><div><small>01 · comece aqui</small><b>Operação econômica</b><p>O que as partes pretendem realizar? Como o negócio funciona, quais recursos são necessários e quais fatos precisam ser investigados?</p></div></div>
       </div>
-      <p class="pyr-cap rv">o instrumento documenta a relação jurídica, que organiza a operação econômica.<br><mark>Quem começa pelo documento, começa pelo fim.</mark></p>
+      <p class="pyr-cap rv">O instrumento documenta a relação jurídica, que organiza a operação econômica.<br><mark>Quem começa pelo documento, começa pelo fim.</mark></p>
+      <ul class="c8 dk8"><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18" /><path d="m19 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" /><path d="m5 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M7 21h10" /></svg><div><b>Fundamentação jurídica aplicada</b><p>Legislação geral e especial, natureza da relação, regras imperativas, espaço de negociação, jurisprudência e formalidades.</p></div></li><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 11 2 2 4-4" /><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg><div><b>Raciocínio orientado por fatos</b><p>O nome dado pelo cliente não substitui a investigação e o enquadramento jurídico.</p></div></li><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></svg><div><b>Proporcionalidade</b><p>A profundidade do trabalho deve ser compatível com a complexidade, o valor e os riscos da operação.</p></div></li></ul>
+  </div></section>
 
-      <div class="rv" style="margin-top:60px">
-        <p class="h3" style="color:#fff;font-size:clamp(32px,4.4vw,48px)">O cliente nem sempre chega no começo. <mark>E agora?</mark></p>
-        <p class="lead" style="margin-top:10px;max-width:60ch">As 6 etapas não são uma fila. Você entra pela etapa em que o caso está e volta quando faltar informação. Escolha uma situação:</p>
-      </div>
-      <div class="fase rv" id="fase"><div class="ft" role="tablist" aria-label="Em que ponto o caso chegou"><button type="button" role="tab" id="ft-assinar" aria-controls="fp-assinar" aria-selected="true">Ainda vai assinar</button><button type="button" role="tab" id="ft-minuta" aria-controls="fp-minuta" aria-selected="false" tabindex="-1">Recebeu a minuta da outra parte</button><button type="button" role="tab" id="ft-execucao" aria-controls="fp-execucao" aria-selected="false" tabindex="-1">O contrato já está em execução</button><button type="button" role="tab" id="ft-quebrou" aria-controls="fp-quebrou" aria-selected="false" tabindex="-1">Uma das partes descumpriu</button><button type="button" role="tab" id="ft-processo" aria-controls="fp-processo" aria-selected="false" tabindex="-1">Já virou processo</button></div><div class="fp" role="tabpanel" id="fp-assinar" aria-labelledby="ft-assinar"><p class="ent">Você entra pela <b>Etapa 1 · Atendimento</b></p><div class="f3"><div><small>O que procurar de errado</small><p>O que ninguém perguntou: poderes, garantias, saída, quem paga o quê.</p></div><div><small>Dá para corrigir?</small><p>Quase tudo. É o momento mais barato para corrigir.</p></div><div><small>Próximo passo</small><p>Perguntar, conferir e só depois escrever.</p></div></div></div><div class="fp" role="tabpanel" id="fp-minuta" aria-labelledby="ft-minuta" hidden><p class="ent">Você entra pela <b>Etapa 5 · Revisão</b></p><div class="f3"><div><small>O que procurar de errado</small><p>O que está escrito diferente do combinado, e o que o texto não diz.</p></div><div><small>Dá para corrigir?</small><p>Sim, enquanto não assinar. Depois, só se a outra parte aceitar.</p></div><div><small>Próximo passo</small><p>Mapa de achados, contraproposta e o que é inegociável.</p></div></div></div><div class="fp" role="tabpanel" id="fp-execucao" aria-labelledby="ft-execucao" hidden><p class="ent">Você entra pela <b>Etapa 3 · Diagnóstico</b></p><div class="f3"><div><small>O que procurar de errado</small><p>O que as partes fazem na prática e não está no papel.</p></div><div><small>Dá para corrigir?</small><p>Muitas vezes, com aditivo e registro do que mudou.</p></div><div><small>Próximo passo</small><p>Notificar, documentar a mudança e renegociar o ponto fraco.</p></div></div></div><div class="fp" role="tabpanel" id="fp-quebrou" aria-labelledby="ft-quebrou" hidden><p class="ent">Você entra pela <b>Etapa 2 · Diligências</b></p><div class="f3"><div><small>O que procurar de errado</small><p>Que cláusula cobre essa falha, e que prova existe dela.</p></div><div><small>Dá para corrigir?</small><p>O texto, não. A estratégia, sim.</p></div><div><small>Próximo passo</small><p>Preservar provas, notificar e calcular o que dá para pedir.</p></div></div></div><div class="fp" role="tabpanel" id="fp-processo" aria-labelledby="ft-processo" hidden><p class="ent">Você entra pela <b>Etapa 3 · Diagnóstico</b></p><div class="f3"><div><small>O que procurar de errado</small><p>O que o contrato permite defender e como o tribunal vem decidindo.</p></div><div><small>Dá para corrigir?</small><p>O contrato, não. Ainda dá para escolher a tese e a hora do acordo.</p></div><div><small>Próximo passo</small><p>Parecer com chances, riscos e o custo de cada caminho.</p></div></div></div></div>
-      <p class="lead rv" style="margin-top:26px">O curso ensina a entrar em qualquer ponto: ver o que foi feito de errado, o que ainda dá para corrigir e qual é o próximo passo.</p>
-    </div>
-  </section>
+  <!-- P3 · A Jornada em seis etapas -->
+  <section class="sec am"><div class="wrap">
+      <div class="rv"><span class="chip">A Jornada Contratual</span>
+      <h2 class="h2">Um método de atuação, <mark>organizado na ordem do trabalho real.</mark></h2>
+      <p class="lead ld8">De uma demanda simples a uma operação mais complexa, as seis etapas oferecem uma estrutura para investigar, decidir e executar o trabalho, adaptando sua profundidade às particularidades do caso.</p></div>
+      <ol class="jo8"><li class="rv"><span class="n8">1</span><div><small>compreender</small><b>Atendimento inicial</b><p>Compreender a operação, seus objetivos e os limites da demanda.</p></div><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg></li><li class="rv"><span class="n8">2</span><div><small>verificar</small><b>Diligências pré-contratuais</b><p>Verificar fatos, documentos, poderes, titularidade e condições relevantes.</p></div><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></svg></li><li class="rv"><span class="n8">3</span><div><small>orientar</small><b>Diagnóstico ou parecer</b><p>Avaliar alternativas, riscos e orientar decisões.</p></div><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /></svg></li><li class="rv"><span class="n8">4</span><div><small>estruturar</small><b>Estruturação e redação</b><p>Organizar obrigações e traduzir decisões em disposições contratuais.</p></div><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg></li><li class="rv"><span class="n8">5</span><div><small>testar</small><b>Revisão do instrumento</b><p>Testar coerência jurídica, econômica e operacional e cenários de execução.</p></div><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5h8" /><path d="M13 12h8" /><path d="M13 19h8" /><path d="m3 17 2 2 4-4" /><path d="m3 7 2 2 4-4" /></svg></li><li class="rv"><span class="n8">6</span><div><small>implementar</small><b>Apresentação e formalização</b><p>Conduzir ajustes, assinaturas, anexos e orientações finais.</p></div><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 17-2.156-1.868A.5.5 0 0 0 18 15.5v.5a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1c0-2.545-3.991-3.97-8.5-4a1 1 0 0 0 0 5c4.153 0 4.745-11.295 5.708-13.5a2.5 2.5 0 1 1 3.31 3.284" /><path d="M3 21h18" /></svg></li></ol>
+      <p class="nt8 rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg><span>A investigação não é linear: novas informações podem exigir o retorno a etapas anteriores.</span></p>
+      <p class="lead ld8 rv">Da primeira conversa à entrega do instrumento, você aprende a identificar <b>o que precisa ser feito, por que deve ser feito e como organizar o trabalho</b>.</p>
+  </div></section>
 
-  <!-- R3b · Lei, operação e tribunal -->
-  <section class="sec lt">
-    <div class="wrap">
-      <span class="chip">Lei, operação e tribunal</span>
-      <h2 class="h2">Mesmo artigo de lei. <mark>Dois resultados diferentes.</mark></h2>
-      <p class="lead" style="max-width:62ch">Muita gente lê a lei, adapta ao negócio e para por aí. Veja o que o art. 413 do Código Civil diz e o que aconteceu com ele em 2026:</p>
-      <div class="art rv"><small>Art. 413, em resumo</small><p>O juiz deve reduzir a multa quando parte do contrato foi cumprida ou quando o valor é excessivo.</p></div>
-      <div class="duo">
-        <div class="cs rv"><small>STJ · REsp 2.209.685/SP</small><b>Palmeiras e Samsung</b><p>O clube encerrou o patrocínio antes do fim. O STJ mandou <b>recalcular a redução</b> da multa: não basta uma conta proporcional ao tempo.</p><span class="vd ok">Reduz, mas não por regra de três</span></div>
-        <div class="cs rv"><small>Apelação 0801596-60.2025.8.12.0014</small><b>A soja que faltou entregar</b><p>A produtora entregou 8 mil de 10 mil sacas. O juiz reduziu a multa de 50% para 20%. O tribunal, por maioria, <b>voltou aos 50%</b>: ela só alcançava as sacas que faltaram.</p><span class="vd no">Não reduz</span></div>
-      </div>
-      <div class="pq rv"><p class="h3" style="margin:0 0 8px">O que pesou no caso da soja? <mark>A forma como a multa foi escrita.</mark></p><p style="margin:0">Reduzir de novo seria descontar duas vezes a parte entregue. Só com o texto da lei, a produtora não veria esse risco. Quem acompanha as decisões escreve a cláusula já pensando nelas. Essa é a <b>inteligência contratual</b> que o curso desenvolve: ler a lei, entender o negócio e antecipar o tribunal.</p></div>
-      <div class="lj rv">
-        <p class="small" style="margin:0 0 10px;font-weight:700;color:var(--ink2)">Nos módulos você também estuda, com o efeito no contrato:</p>
-        <ul><li><b>REsp 2.013.493</b> multa por atraso não cobre desistência</li><li><b>REsp 2.173.311</b> dívida ativa e fraude à execução</li><li><b>REsp 2.197.156</b> assinatura fora da ICP-Brasil</li><li><b>REsp 2.155.304</b> hipoteca em imóvel comercial</li><li><b>REsp 2.084.975</b> honorários quando o cliente sai antes</li></ul>
-        <p class="small" style="margin:12px 0 0">E aprende a ler um acórdão: fatos, questão decidida, fundamento e limites. Jurisprudência dos módulos conferida em setembro de 2026.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- R4a · Como você aprende + módulos -->
-  <section class="sec az">
-    <div class="wrap">
-      <div class="mtd rv"><img src="assets/img/metodo-logo.webp" alt="Método Jornada Contratual" width="852" height="282" loading="lazy"><p><b>O que é:</b> um curso de atuação com contratos, em 8 módulos, que segue a ordem do trabalho do advogado. Da primeira conversa com o cliente à assinatura, e ao que vem depois dela.</p></div>
-      <span class="chip" style="margin-top:44px">Como você aprende</span>
-      <h2 class="h2">“E se eu comprar <mark>e não conseguir aplicar?”</mark></h2>
-      <p class="lead" style="max-width:60ch">É o medo de quem já comprou curso cheio de teoria solta. Aqui, cada assunto passa por quatro passos antes do próximo:</p>
-      <ol class="ap">
-        <li class="rv"><i>1</i><b>Entende</b><p>Explicação direta, com figuras e quadros. Um assunto prepara o seguinte.</p></li>
-        <li class="rv"><i>2</i><b>Vê acontecer</b><p>Exemplos e julgados mostram a regra funcionando, e falhando.</p></li>
-        <li class="rv"><i>3</i><b>Treina</b><p><strong>44 exercícios</strong> com situações do dia a dia, para decidir antes de conferir.</p></li>
-        <li class="rv"><i>4</i><b>Aplica</b><p>A ferramenta da etapa fica pronta para usar com o seu cliente.</p></li>
-      </ol>
-      <div class="gc rv">
-        <div class="gc-t"><span class="chip">Simulação completa</span>
-          <p class="h3" style="margin:12px 0 10px">Um fornecimento, um adiantamento de <mark>R$ 2 milhões</mark> e 60 dias até a safra.</p>
-          <p style="margin:0;color:var(--ink2)">Quatro módulos trabalham o <b>mesmo caso</b>, criado para o curso. O problema que você acha na diligência vira parecer, depois cláusula, depois teste, até a assinatura.</p></div>
-        <ul class="gc-l">
-          <li><b>O estatuto exige duas assinaturas.</b><span>Quem pode obrigar a empresa?</span></li>
-          <li><b>O imóvel da garantia já tem hipoteca.</b><span>O adiantamento pode sair antes da liberação?</span></li>
-          <li><b>A máquina ainda não foi comprada.</b><span>O prazo de 90 dias cabe em uma safra que começa em 60?</span></li>
-          <li><b>A multa não garante a embalagem.</b><span>Que cláusula permite comprar de outro fornecedor?</span></li>
-        </ul>
-      </div>
-      <p class="h3 rv" style="margin:52px 0 6px;font-size:clamp(34px,4.6vw,50px)">Os 8 módulos, <mark>na ordem do trabalho</mark></p>
+  <!-- P4 · Os oito módulos -->
+  <section class="sec az"><div class="wrap">
+      <div class="rv"><span class="chip">O conteúdo da formação</span>
+      <h2 class="h2">8 módulos. <mark>Do raciocínio jurídico à execução do trabalho.</mark></h2>
+      <p class="lead ld8">A formação acompanha a ordem de uma demanda real. Cada módulo desenvolve competências que poderão ser consultadas e aplicadas sempre que surgirem novas situações profissionais.</p></div>
       <div class="foco rv" id="foco"></div>
-      <ol class="mods" id="covers"><li class="rv" data-c="base lei"><img src="assets/img/capa-01.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 1</small><b>Fundamentos do Direito Contratual</b><span>Você aprende toda a base do direito contratual, mesmo que nunca tenha feito um contrato.</span></div></li><li class="rv" data-c="base"><img src="assets/img/capa-02.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 2</small><b>Método de atuação contratual</b><span>Você aprende a ligar as 6 etapas e saber quando voltar.</span></div></li><li class="rv" data-c="cobrar"><img src="assets/img/capa-03.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 3</small><b>Atendimento, escopo e honorários</b><span>Você aprende a conduzir a reunião e apresentar o preço com critério.</span></div></li><li class="rv" data-c="investigar"><img src="assets/img/capa-04.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 4</small><b>Diligências pré-contratuais</b><span>Você aprende a saber o que conferir, onde e quando parar.</span></div></li><li class="rv" data-c="x"><img src="assets/img/capa-05.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 5</small><b>Parecer e orientação jurídica</b><span>Você aprende a mostrar opções e riscos de um jeito que o cliente entende.</span></div></li><li class="rv" data-c="estruturar"><img src="assets/img/capa-06.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 6</small><b>Estruturação e redação</b><span>Você aprende a transformar decisões em cláusulas.</span></div></li><li class="rv" data-c="revisar"><img src="assets/img/capa-07.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 7</small><b>Revisão contratual</b><span>Você aprende a achar o problema na minuta antes da assinatura.</span></div></li><li class="rv" data-c="x"><img src="assets/img/capa-08.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 8</small><b>Entrega e formalização</b><span>Você aprende a assinar, provar e orientar o que vem depois.</span></div></li></ol>
-    </div>
-  </section>
+      <ol class="mods m8" id="covers"><li class="rv" data-c="base lei"><img src="assets/img/capa-01.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 01</small><b>Ponto Zero: Fundamentos do Direito Contratual</b><span>Compreenda a operação econômica, a relação jurídica e o instrumento; identifique o regime jurídico, as partes, obrigações e riscos.</span></div><p class="np8"><strong>Na prática</strong>Saiba o que investigar antes de abrir um modelo, inclusive diante de operações pouco familiares.</p></li><li class="rv" data-c="base"><img src="assets/img/capa-02.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 02</small><b>Método de atuação contratual</b><span>Conecte as seis etapas, organize as entregas e aprenda a retomar a análise quando surgirem novos fatos.</span></div><p class="np8"><strong>Na prática</strong>Desenvolva um processo de trabalho adaptável à realidade da demanda.</p></li><li class="rv" data-c="cobrar"><img src="assets/img/capa-03.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 03</small><b>Atendimento, escopo e honorários</b><span>Conduza entrevistas, registre objetivos, delimite o serviço e dimensione a complexidade para apresentar propostas de honorários.</span></div><p class="np8"><strong>Na prática</strong>Organize as informações e os limites do trabalho, com critérios para definir e comunicar o escopo.</p></li><li class="rv" data-c="investigar"><img src="assets/img/capa-04.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 04</small><b>Diligências pré-contratuais</b><span>Investigue poderes, titularidade, documentos, garantias e condições de execução; diferencie informações de evidências.</span></div><p class="np8"><strong>Na prática</strong>Identifique pendências e riscos antes de assumir premissas ou avançar na contratação.</p></li><li class="rv" data-c="x"><img src="assets/img/capa-05.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 05</small><b>Parecer e orientação jurídica</b><span>Organize premissas, riscos, alternativas e recomendações.</span></div><p class="np8"><strong>Na prática</strong>Converta análise técnica em orientação compreensível para a tomada de decisões.</p></li><li class="rv" data-c="estruturar"><img src="assets/img/capa-06.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 06</small><b>Estruturação e redação contratual</b><span>Organize obrigações, pagamentos, prazos, garantias e encerramento antes de redigir.</span></div><p class="np8"><strong>Na prática</strong>Elabore disposições coerentes com os fatos, a legislação e a execução da operação.</p></li><li class="rv" data-c="revisar"><img src="assets/img/capa-07.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 07</small><b>Revisão contratual</b><span>Confira texto, anexos e condições econômicas; teste hipóteses de atraso, falha e encerramento.</span></div><p class="np8"><strong>Na prática</strong>Identifique inconsistências e pontos de atenção em contratos próprios ou recebidos de terceiros.</p></li><li class="rv" data-c="x"><img src="assets/img/capa-08.webp" alt="" width="400" height="563" loading="lazy"><div><small>Módulo 08</small><b>Entrega e formalização</b><span>Controle versões, organize assinaturas e formalidades e prepare orientações finais.</span></div><p class="np8"><strong>Na prática</strong>Conclua a demanda com clareza sobre o que foi decidido, formalizado e precisa ser observado.</p></li></ol>
+      <p class="cl8 rv">Seis etapas metodológicas organizam o trabalho. <mark>Oito módulos didáticos ensinam a executá-lo.</mark></p>
+      <p class="center rv ct8"><a class="btn btn-p" href="#oferta">Conhecer a formação completa <span class="arr" aria-hidden="true">→</span></a></p>
+  </div></section>
 
-  <!-- R4b · Laboratório -->
-  <section class="sec am">
-    <div class="wrap">
-      <div class="blk" style="margin-top:0">
-        <div class="rv">
-          <span class="chip">Laboratório de Contratos</span>
-          <h2 class="h2">Não é um pacote de modelos. <mark>É o setor inteiro explicado.</mark></h2>
-          <p class="lead">São <b>14 coleções</b>. Cada contrato editável vem com um manual de <b>cerca de 50 páginas</b> sobre aquela operação:</p>
-          <ul class="lab-l"><li>como o negócio funciona e quem ganha com ele</li><li>qual lei se aplica e o que ela não deixa combinar</li><li>quais cuidados tomar antes de assinar</li><li>quais cláusulas são essenciais, e o porquê de cada uma</li></ul>
+  <!-- P6 · Ferramentas -->
+  <section class="sec dk"><div class="wrap">
+      <div class="tg8">
+        <div class="tg-h">
+          <div class="rv"><span class="chip">Ferramentas profissionais</span>
+      <h2 class="h2" style="color:#fff">Não apenas conhecimento. <mark>Ferramentas para <span style="white-space:nowrap">colocá-lo</span> em prática.</mark></h2>
+      <p class="lead ld8">Cada etapa da Jornada é acompanhada de instrumentos que auxiliam a execução e o registro do trabalho jurídico. Em vez de construir um processo do zero a cada demanda, você terá referências que poderá adaptar à operação.</p></div>
         </div>
+        <div class="car8 rv" id="car8"><div class="st8"><figure class="on"><img src="assets/img/pasta-1.webp" alt="Ficha estratégica de atendimento" width="620" height="612" loading="lazy"><figcaption>Ficha estratégica de atendimento</figcaption></figure><figure><img src="assets/img/pasta-2.webp" alt="Checklist de diligências pré-contratuais" width="620" height="612" loading="lazy"><figcaption>Checklist de diligências pré-contratuais</figcaption></figure><figure><img src="assets/img/pasta-3.webp" alt="Modelo de parecer jurídico" width="620" height="612" loading="lazy"><figcaption>Modelo de parecer jurídico</figcaption></figure><figure><img src="assets/img/pasta-4.webp" alt="Guia de estruturação e redação" width="620" height="612" loading="lazy"><figcaption>Guia de estruturação e redação</figcaption></figure><figure><img src="assets/img/pasta-5.webp" alt="Checklist de revisão contratual" width="620" height="612" loading="lazy"><figcaption>Checklist de revisão contratual</figcaption></figure><figure><img src="assets/img/pasta-6.webp" alt="Checklist de entrega e formalização" width="620" height="612" loading="lazy"><figcaption>Checklist de entrega e formalização</figcaption></figure><span class="fm8"><i>PDF</i><i>DOCX</i></span></div><div class="dt8"><button type="button" class="on" aria-label="Ver Ficha estratégica de atendimento"></button><button type="button" aria-label="Ver Checklist de diligências pré-contratuais"></button><button type="button" aria-label="Ver Modelo de parecer jurídico"></button><button type="button" aria-label="Ver Guia de estruturação e redação"></button><button type="button" aria-label="Ver Checklist de revisão contratual"></button><button type="button" aria-label="Ver Checklist de entrega e formalização"></button></div></div>
+        <div class="tg-l"><ul class="tl8 rv"><li><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13v8" /><path d="M12 3v3" /><path d="M2.354 10.354a1.207 1.207 0 0 1 0-1.708l2.06-2.06A2 2 0 0 1 5.828 6h12.344a2 2 0 0 1 1.414.586l2.06 2.06a1.207 1.207 0 0 1 0 1.708l-2.06 2.06a2 2 0 0 1-1.414.586H5.828a2 2 0 0 1-1.414-.586z" /></svg><div><b>Roteiros e documentos de contratação</b><span>Organize escopo, entregas e condições do serviço.</span></div></li><li><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v2" /><path d="M21.34 15.664a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /><path d="M8 22H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><rect x="8" y="2" width="8" height="4" rx="1" /></svg><div><b>Ficha estratégica de atendimento</b><span>Registre objetivos, participantes, informações e pendências.</span></div></li><li><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 11 2 2 4-4" /><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg><div><b>Checklist de diligências pré-contratuais</b><span>Planeje verificações e organize evidências.</span></div></li><li><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18" /><path d="m19 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" /><path d="m5 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M7 21h10" /></svg><div><b>Modelo de parecer jurídico</b><span>Estruture premissas, alternativas, riscos e recomendações.</span></div></li><li><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg><div><b>Estrutura-base de redação</b><span>Organize as decisões que serão traduzidas em cláusulas.</span></div></li><li><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5h8" /><path d="M13 12h8" /><path d="M13 19h8" /><path d="m3 17 2 2 4-4" /><path d="m3 7 2 2 4-4" /></svg><div><b>Checklists de estruturação e revisão</b><span>Confira a coerência entre texto, documentos e operação.</span></div></li></ul></div>
+      </div>
+      <p class="lead ld8 rv" style="margin-top:26px"><b>Menos esforço operacional. Mais clareza sobre o trabalho que precisa ser realizado.</b> Use as ferramentas como apoio ao raciocínio, não como substituto da análise individual.</p>
+  </div></section>
+
+  <!-- P7 · Laboratório -->
+  <section class="sec mt lb"><div class="wrap">
+      <div class="blk" style="margin-top:0">
+        <div class="rv"><span class="chip">Laboratório de Contratos</span>
+      <h2 class="h2">Conheça os negócios que movimentam o mercado <mark>antes de receber uma demanda sobre eles.</mark></h2>
+      <p class="lead ld8">O Laboratório de Contratos reúne estudos de operações presentes na rotina de empresas, produtores rurais, profissionais autônomos e do mercado imobiliário. Cada coleção inclui <b>manual prático fundamentado, com cerca de 50 páginas, e modelo contratual editável</b>.</p>
+      <p class="lead ld8">Conheça como a operação funciona, quais regras incidem, quais decisões jurídicas precisam ser tomadas e como elas se refletem nas cláusulas.</p></div>
         <img class="big rv" src="assets/img/laboratorio.webp" alt="Laboratório de Contratos: manuais e modelos editáveis" width="652" height="736" loading="lazy">
       </div>
-      <div class="ds rv"><p class="h3" style="margin:0 0 12px">O que você faz com isso:</p><div class="ds3">
-        <div><b>Atende</b><span>Chega à reunião sabendo o que perguntar, mesmo sem nunca ter feito aquele contrato.</span></div>
-        <div><b>Produz conteúdo</b><span>Tem assunto e fundamento para escrever e gravar sobre o setor.</span></div>
-        <div><b>Se posiciona</b><span>Passa a ser lembrado por quem precisa daquele contrato.</span></div></div></div>
-      <ul class="cols"><li>Promessa de compra e venda</li><li>Corretagem imobiliária</li><li>Locação comercial</li><li>Locação residencial</li><li>Sublocação</li><li>Arrendamento rural</li><li>Parceria pecuária</li><li>Empreitada civil</li><li>Facilities</li><li>Design de interiores</li><li>Cessão de uso de imagem</li><li>Cessão de direitos autorais</li><li>Cessão de crédito</li><li>Representação comercial</li></ul>
-      <div class="sug"><span class="big">+10</span><div><b>Mais 10 modelos de contratos para os alunos sugerirem.</b><span>O Laboratório tem 24 coleções previstas. Além das 14 já disponíveis, as próximas dez serão produzidas a partir das sugestões dos alunos durante o período de acesso, sem custo adicional. Você também pode indicar o contrato que quer ver lá.</span></div></div>
-    </div>
-  </section>
+      <ul class="c8"><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12h4" /><path d="M10 8h4" /><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" /><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg><div><b>Compreensão das operações</b><p>Conheça práticas e particularidades de diferentes mercados.</p></div></li><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg><div><b>Repertório jurídico</b><p>Estude fundamentos, riscos e disposições contratuais.</p></div></li><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg><div><b>Possibilidades de atuação</b><p>Esteja mais preparado para analisar demandas da rotina empresarial ou ampliar os serviços do seu escritório.</p></div></li></ul>
+      <div class="bx8 rv">
+        <p class="h3">24 coleções previstas. <mark>14 já disponíveis.</mark></p>
+        <p>As próximas dez serão produzidas <b>com sugestões dos alunos</b>, durante o período de acesso, sem custo adicional. <b>Você indica os próximos contratos.</b></p>
+        <div class="mt8" role="img" aria-label="14 de 24 coleções liberadas"><i></i></div>
+        <p class="ml8"><span>Coleções liberadas</span><b>14 de 24</b></p>
+        <div class="fl8" id="fl8" role="group" aria-label="Filtrar coleções por setor"><button type="button" data-f="all" aria-pressed="true">Todas<em>14</em></button><button type="button" data-f="imob" aria-pressed="false">Imobiliário<em>5</em></button><button type="button" data-f="agro" aria-pressed="false">Agronegócio<em>2</em></button><button type="button" data-f="obra" aria-pressed="false">Construção civil<em>1</em></button><button type="button" data-f="serv" aria-pressed="false">Serviços<em>2</em></button><button type="button" data-f="pi" aria-pressed="false">Propriedade intelectual<em>2</em></button><button type="button" data-f="com" aria-pressed="false">Comercial<em>2</em></button></div>
+        <ul class="bd8" id="areas-l"><li data-s="imob" data-a="imobiliario"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg><div><b>Promessa de compra e venda</b><small>Imobiliário</small></div></li><li data-s="imob" data-a="imobiliario"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3" /><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" /><path d="m21 3 1 11h-2" /><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" /><path d="M3 4h8" /></svg><div><b>Corretagem imobiliária</b><small>Imobiliário</small></div></li><li data-s="agro" data-a="agro"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 22 16 8" /><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4" /><path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /><path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /><path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /></svg><div><b>Arrendamento rural</b><small>Agronegócio</small></div></li><li data-s="agro" data-a="agro"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 13.7A6.5 6.5 0 1 0 6.28 6.6c-1.1 3.13-.78 3.9-3.18 6.08A3 3 0 0 0 5 18c4 0 8.4-1.8 11.4-4.3" /><path d="m18.5 6 1.754 3.5a6.48 6.48 0 0 1-1.854 8.2C15.4 20.2 11 22 7 22a3 3 0 0 1-2.68-1.66L2.4 16.5" /><circle cx="12.5" cy="8.5" r="2.5" /></svg><div><b>Parceria pecuária</b><small>Agronegócio</small></div></li><li data-s="obra" data-a="obra"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5" /><path d="M14 6a6 6 0 0 1 6 6v3" /><path d="M4 15v-3a6 6 0 0 1 6-6" /><rect x="2" y="15" width="20" height="4" rx="1" /></svg><div><b>Empreitada civil</b><small>Construção civil</small></div></li><li data-s="imob" data-a="imobiliario"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" /><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" /><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" /></svg><div><b>Locação comercial</b><small>Imobiliário</small></div></li><li data-s="imob" data-a="imobiliario"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg><div><b>Locação residencial</b><small>Imobiliário</small></div></li><li data-s="imob" data-a="imobiliario"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="m17 2 4 4-4 4" /><path d="M3 11v-1a4 4 0 0 1 4-4h14" /><path d="m7 22-4-4 4-4" /><path d="M21 13v1a4 4 0 0 1-4 4H3" /></svg><div><b>Sublocação</b><small>Imobiliário</small></div></li><li data-s="serv" data-a="servicos"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /></svg><div><b>Facilities</b><small>Serviços</small></div></li><li data-s="pi" data-a="pi"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" /><circle cx="12" cy="13" r="3" /></svg><div><b>Cessão de uso de imagem</b><small>Propriedade intelectual</small></div></li><li data-s="serv" data-a="servicos"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3" /><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z" /><path d="M5 18v2" /><path d="M19 18v2" /></svg><div><b>Design de interiores</b><small>Serviços</small></div></li><li data-s="com" data-a="empresarial"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg><div><b>Cessão de crédito</b><small>Comercial</small></div></li><li data-s="pi" data-a="pi"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" /><path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" /><path d="m3 3 6.586 6.586" /><circle cx="11" cy="11" r="2" /></svg><div><b>Cessão de direitos autorais</b><small>Propriedade intelectual</small></div></li><li data-s="com" data-a="empresarial"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><path d="M16 3.128a4 4 0 0 1 0 7.744" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><circle cx="9" cy="7" r="4" /></svg><div><b>Representação comercial</b><small>Comercial</small></div></li></ul>
+        <p class="small" style="margin:16px 0 0"><b>As dez coleções seguintes estão previstas, não disponíveis hoje.</b> Dentro da plataforma, você indica operações que chegam ao seu escritório e contratos que gostaria de estudar. As indicações orientam a ordem de produção; não há garantia de que cada sugestão será atendida.</p>
+      </div>
+      <p class="lead ld8 rv" style="margin-top:26px"><b>O objetivo não é memorizar contratos. É compreender os negócios que eles regulam.</b> A estrutura de análise pode ser aplicada a operações que ainda não estão nas coleções, investigando as particularidades de cada caso.</p>
+  </div></section>
 
-  <!-- R4c · Ferramentas -->
-  <section class="sec lt">
-    <div class="wrap">
-      <span class="chip">Ferramentas profissionais</span>
-      <h2 class="h2">“Certo, e o que eu faço primeiro?” <mark>Está escrito. Passo a passo.</mark></h2>
-      <p class="lead" style="max-width:62ch">O curso traz documentos que ajudam você a conduzir a atuação contratual, um para cada etapa. Você usa com o seu cliente e sabe sempre qual é o próximo passo.</p>
-      <ol class="tls"><li class="rv"><img src="assets/img/pasta-1.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 1 · Primeira reunião</small><b>Ficha de atendimento</b><span>Para conduzir a conversa e registrar o que o cliente precisa.</span></div></li><li class="rv"><img src="assets/img/pasta-2.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 2 · Antes de aconselhar</small><b>Checklist de diligências</b><span>Para conferir pessoas, poderes, certidões, bens e riscos.</span></div></li><li class="rv"><img src="assets/img/pasta-3.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 3 · Para o cliente decidir</small><b>Modelo de parecer</b><span>Para mostrar as opções, os riscos e a sua recomendação.</span></div></li><li class="rv"><img src="assets/img/pasta-4.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 4 · Antes e durante a redação</small><b>Checklist de estruturação</b><span>Para organizar o contrato antes de escrever as cláusulas.</span></div></li><li class="rv"><img src="assets/img/pasta-5.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 5 · Antes de liberar</small><b>Checklist de revisão</b><span>Para achar o problema antes da assinatura.</span></div></li><li class="rv"><img src="assets/img/pasta-6.webp" alt="" width="620" height="612" loading="lazy"><div><small>Etapa 6 · No dia da assinatura</small><b>Checklist de entrega</b><span>Para formalizar, guardar a prova e orientar o cliente.</span></div></li></ol>
-    </div>
-  </section>
-
-  <!-- R4d · IA -->
-  <section class="sec ia">
-    <div class="wrap">
+  <!-- P8 · Assistente de IA -->
+  <section class="sec ia"><div class="wrap">
       <div class="blk" style="margin-top:0">
-        <div class="rv">
-          <span class="chip">Inteligência artificial do método</span>
-          <h2 class="h2">Uma IA que só pensa <mark>em contratos.</mark></h2>
-          <p class="lead">Ela foi preparada com o conteúdo do curso. Por isso responde seguindo as etapas do método, e não com um texto genérico que serve para qualquer assunto. <b>Disponível 24 horas.</b></p>
-          <p class="ia-p" data-v="iaTxt"></p>
+        <div>
+          <div class="rv"><span class="chip">Inteligência artificial</span>
+      <h2 class="h2">Um assistente para acompanhar <mark>seus estudos e sua rotina contratual.</mark></h2>
+      <p class="lead ld8">Você terá acesso a uma inteligência artificial preparada com os conteúdos e a metodologia da Arquivo Contratual para apoiar consultas, organizar questões relevantes e auxiliar a compreensão dos materiais.</p></div>
+          <p class="ia-p rv" data-v="iaTxt"></p>
         </div>
         <div class="chat rv" role="img" aria-label="Exemplo ilustrativo de consulta ao assistente">
-          <div class="top"><span class="av"><img src="assets/img/logo-ac-branco.png" alt="" style="filter:invert(1);width:26px" loading="lazy"></span><div><b>Assistente do Método</b><span>base de conhecimento: contratos</span></div></div>
-          <div class="msg u">O comprador desistiu e não retirou a soja. Cobro a multa por atraso?</div>
-          <div class="msg b">Antes de cobrar, responda:<ul><li><b>O que a cláusula pune?</b> Atraso e desistência são falhas diferentes.</li><li><b>Há multa para desistência?</b> Se não há, o caminho é a rescisão com prova do prejuízo.</li><li><b>O que provar?</b> Preço combinado, preço de mercado e custo de armazenagem.</li></ul></div>
-          <p class="disc">Exemplo ilustrativo. As respostas devem ser conferidas por você.</p>
+          <div class="top"><span class="av"><img src="assets/img/logo-ac-branco.png" alt="" style="filter:invert(1);width:26px" loading="lazy"></span><div><b>Assistente da formação</b><span>Preparado com os materiais do método</span></div></div>
+          <div class="msg u">Quais diligências eu preciso fazer antes de redigir uma promessa de compra e venda de imóvel rural?</div>
+          <div class="msg b">Antes da minuta, confirme:<ul><li>matrícula atualizada e cadeia dominial</li><li>CAR, ITR e certidões do imóvel</li><li>certidões pessoais dos vendedores</li><li>ônus, penhoras e ações em curso</li></ul><p style="margin:10px 0 0;font-size:13px;color:var(--ink3)">Conteúdo do Manual de Diligências Pré-Contratuais</p></div>
+          <p class="disc">Exemplo ilustrativo de consulta. Não representa uma conversa real nem garantia de precisão das respostas.</p>
         </div>
       </div>
-      <div class="ia2 rv"><div><small>IA comum</small><p>Entrega um texto bonito e não avisa o que faltou perguntar.</p></div><div class="on"><small>IA do método</small><p>Pergunta, organiza por etapa e aponta o que você precisa conferir.</p></div></div>
-      <p class="center rv" style="margin:30px 0 0"><a class="btn btn-p" href="#oferta">Ver tudo o que está incluído <span class="arr" aria-hidden="true">→</span></a></p>
-    </div>
-  </section>
+      <ul class="fx8 rv"><li><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></svg><span>Quando surgir uma demanda pouco familiar, utilize o assistente como ponto de apoio para estudar a operação e identificar aspectos que merecem investigação.</span></li><li><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg><span>Disponível 24 horas por dia. As respostas devem ser conferidas pelo profissional, responsável por analisar os fatos, verificar as fontes e tomar as decisões jurídicas.</span></li><li><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg><span>O atendimento humano pelo WhatsApp auxilia em dúvidas sobre acesso, materiais e utilização da plataforma.</span></li></ul>
+      <p class="lead ld8 rv">A inteligência artificial amplia a capacidade de execução de quem possui critérios para utilizá-la. Ela não substitui a análise jurídica do profissional responsável pela demanda.</p>
+  </div></section>
 
-  <!-- R5 · Gabriel + prova -->
-  <section class="sec dk">
-    <div class="wrap">
+  <!-- P9 · Para quem é -->
+  <section class="sec lt"><div class="wrap">
+      <div class="rv"><span class="chip">Para quem é</span>
+      <h2 class="h2">Uma formação para diferentes momentos <mark>da carreira jurídica.</mark></h2></div>
+      <ul class="c8 c4" id="sg8"><li class="rv" data-t="faculdade semoab ate3"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /><path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /><path d="M5 21h14" /></svg><div><b>Para quem deseja começar a atuar com contratos</b><p>Conheça o processo de trabalho e desenvolva critérios para conduzir suas primeiras demandas.</p></div></li><li class="rv" data-t="3a10 mais10"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg><div><b>Para quem já atua com contratos</b><p>Aprimore sua análise, investigação, redação e revisão; desenvolva repertório diante de operações diferentes das habituais.</p></div></li><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12h4" /><path d="M10 8h4" /><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" /><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg><div><b>Para quem trabalha em departamentos jurídicos</b><p>Tenha uma estrutura de consulta para organizar análises, elaborar ou revisar instrumentos e apoiar decisões empresariais.</p></div></li><li class="rv"><svg class="ic8" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7h6v6" /><path d="m22 7-8.5 8.5-5-5L2 17" /></svg><div><b>Para quem deseja ampliar a atuação do escritório</b><p>Compreenda negócios de diferentes setores e identifique possibilidades de serviços contratuais e consultivos.</p></div></li></ul>
+      <p class="lead ld8 rv" style="margin-top:24px">A Jornada é indicada para quem pretende estudar e aplicar o conhecimento. <b>Não se destina a quem busca apenas copiar modelos sem análise ou espera garantias de faturamento.</b></p>
+      <div class="ec8 rv">
+        <p class="h3">Uma competência que amplia <mark>suas possibilidades profissionais.</mark></p>
+        <p>Empresas, produtores rurais, profissionais autônomos e particulares realizam operações contratuais continuamente. Cada operação pode exigir investigação, orientação, negociação, elaboração ou revisão de documentos.</p>
+        <p>Quem compreende essas demandas pode prestar serviços que vão além da redação, participar das decisões e atuar preventivamente. No escritório, isso permite ampliar o repertório de serviços e demonstrar o valor técnico do trabalho; no jurídico empresarial, auxilia a organizar análises e contribuir com a tomada de decisões.</p>
+        <p class="small" style="margin:0">Não há promessa de faturamento, captação ou resultado: os benefícios dependem da aplicação do conteúdo, da realidade profissional e das contratações realizadas.</p>
+      </div>
+      <p class="center rv ct8"><a class="btn btn-p" href="#oferta">Conhecer a formação completa <span class="arr" aria-hidden="true">→</span></a></p>
+  </div></section>
+
+  <!-- P10 · Autor -->
+  <section class="sec dk"><div class="wrap">
       <div class="gab-g">
         <div class="gab-ph rv"><div class="ph"><img src="assets/img/gabriel.webp" alt="Gabriel, fundador da Arquivo Contratual" width="427" height="547" loading="lazy"></div><img class="mini" src="assets/img/joinha.webp" alt="" width="505" height="753" loading="lazy" aria-hidden="true"><span class="cap" aria-hidden="true">o de verdade ↑<br>e o do Instagram →</span></div>
         <div class="gab-t rv">
           <span class="chip">Quem desenvolveu a Jornada Contratual</span>
           <h2 class="h2" style="color:#fff">Meu nome é <mark>Gabriel.</mark></h2>
-          <p>Sou fundador da Arquivo Contratual e desenvolvedor do Método Jornada Contratual.</p>
-          <p>Durante a minha formação, enfrentei uma dificuldade que muitos profissionais do Direito conhecem: <b style="color:#fff">compreender o conteúdo teórico não significava saber aplicá-lo a situações concretas.</b> Por onde começar, o que investigar, quais regras incidem, como transformar tudo isso em um instrumento contratual.</p>
-          <p>Foi dessa busca que nasceu o método: uma formação que parte das situações reais e dos problemas que o profissional precisa resolver, e não da exposição isolada de conceitos e normas.</p>
-          <div class="stats"><div><b>+1.900</b><span>alunos estudam pelo método</span></div><div><b>8</b><span>módulos, na ordem do trabalho</span></div><div><b>14</b><span>coleções de contratos</span></div></div>
+          <p>Sou fundador da <b style="color:#fff">Arquivo Contratual</b> e desenvolvedor do <b style="color:#fff">Método Jornada Contratual</b>.</p>
+          <p>Durante a minha própria formação e os meus estudos, enfrentei uma dificuldade que muitos profissionais do Direito também conhecem: compreender o conteúdo teórico não significava, necessariamente, saber aplicá-lo a situações concretas.</p>
+          <p>Sempre senti necessidade de entender como o conhecimento jurídico se transforma em decisões e providências no dia a dia. Diante de operações de diferentes nichos, surgiam perguntas que nem sempre encontravam respostas organizadas nos materiais de estudo: por onde começar, o que investigar, quais regras incidem, o que considerar na construção de uma solução e como transformar tudo isso em um instrumento contratual.</p>
+          <p>Essa dificuldade me levou a desenvolver uma forma de estudar que partisse das situações reais, da compreensão dos negócios e dos problemas que o profissional precisa resolver, em vez de se limitar à exposição isolada de conceitos e normas.</p>
+          <p>Foi dessa busca que nasceu o Método Jornada Contratual: uma formação que reúne <b style="color:#fff">fundamentação jurídica, metodologia de análise e ferramentas profissionais</b> para aproximar o conhecimento da realidade das demandas contratuais.</p>
+          <p class="sg-a">Meu propósito com a Arquivo Contratual é tornar esse caminho mais claro, organizado e acessível, tanto para quem está começando quanto para quem já atua e deseja aprimorar suas competências.</p>
         </div>
       </div>
-      <div class="rv" style="margin-top:50px">
-        <p class="h3" style="color:#fff">É assim que a gente explica todo dia no <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener" style="color:var(--rose-l)">@arquivocontratual</a></p>
-        <div class="ig-row">
-          <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-joinha.webp" alt="Post: Um joinha no WhatsApp fecha contrato?" width="600" height="800" loading="lazy"></a>
-          <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-relaxa.webp" alt="Post: Relaxa, nada foi assinado." width="600" height="800" loading="lazy"></a>
-          <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-vale.webp" alt="Post: Esse contrato vale?" width="600" height="800" loading="lazy"></a>
-          <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-word.webp" alt="Post: Abriu o Word e já escreveu Cláusula 1ª? Pulou 10 decisões." width="600" height="800" loading="lazy"></a>
-          <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-registro.webp" alt="Post: Pagou, assinou a escritura e a fazenda ainda não é sua?" width="600" height="800" loading="lazy"></a>
-          <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener"><img src="assets/img/ig-regua.webp" alt="Post: Parecer de 40 páginas pra aluguel de trator?" width="600" height="800" loading="lazy"></a>
-        </div>
-      </div>
-    </div>
-  </section>
+  </div></section>
 
-  <!-- R6 · Oferta -->
-  <section class="sec lt mint" id="oferta">
-    <div class="wrap">
-      <div class="rv">
-        <span class="chip">Oferta e investimento</span>
-        <h2 class="h2">Tudo o que você precisa para atuar com contratos, <mark>em uma formação integrada.</mark></h2>
-      </div>
+  <!-- P11 · Oferta -->
+  <section class="sec lt mint" id="oferta"><div class="wrap">
+      <div class="rv"><span class="chip">Oferta e investimento</span>
+      <h2 class="h2">Tudo o que você precisa para desenvolver sua atuação contratual, <mark>em uma formação integrada.</mark></h2>
+      <p class="lead ld8">Método Jornada Contratual: acesso completo por 2 anos.</p></div>
       <div class="of-g">
-        <div class="stack rv">
-          <div class="it"><div><b>Oito módulos de formação jurídica prática</b><span>Dos fundamentos do Direito Contratual a cada etapa do trabalho: atendimento e honorários, diligências, parecer, estruturação e redação, revisão e entrega.</span></div></div>
-          <div class="it"><div><b>Metodologia de atuação em seis etapas</b><span>Uma estrutura para investigar, decidir e executar, adaptando a profundidade do trabalho a cada operação.</span></div></div>
-          <div class="it"><div><b>Laboratório: 14 coleções disponíveis, 24 previstas</b><span>Manual de cerca de 50 páginas + contrato editável. As próximas dez entram no seu acesso, sem custo adicional.</span></div></div>
-          <div class="it"><div><b>Ferramentas profissionais</b><span>Ficha de atendimento, checklist de diligências, modelo de parecer, estrutura-base de redação e checklists de revisão e entrega.</span></div></div>
-          <div class="it"><div><b>Assistente de inteligência artificial, 24 horas</b><span>Preparado com os conteúdos do método, com respostas a conferir pelo profissional.</span></div></div>
-          <div class="it"><div><b>Atualizações incluídas durante o acesso</b><span>Sem custo adicional, conforme a oferta vigente.</span></div></div>
-          <div class="it"><div><b>Atendimento pelo WhatsApp</b><span>Para dúvidas sobre acesso, materiais e uso da plataforma.</span></div></div>
-        </div>
+        <div class="stack rv"><div class="it"><div><b>Oito módulos de formação jurídica prática</b><span>Dos fundamentos do Direito Contratual a cada etapa do trabalho: atendimento e honorários, diligências, parecer, estruturação e redação, revisão e entrega.</span></div></div><div class="it"><div><b>Metodologia de atuação em seis etapas</b><span>Uma estrutura para investigar, decidir e executar, adaptando a profundidade do trabalho a cada operação.</span></div></div><div class="it"><div><b>Laboratório com 24 coleções previstas, das quais 14 já estão disponíveis</b><span>As próximas dez serão produzidas com sugestões dos alunos durante o período de acesso, sem custo adicional.</span></div></div><div class="it"><div><b>Manuais fundamentados e modelos editáveis do Laboratório</b><span>Cada coleção reúne o manual prático da operação e o instrumento para adaptar ao caso.</span></div></div><div class="it"><div><b>Questionários, checklists e documentos profissionais</b><span>Ficha de atendimento, checklist de diligências, modelo de parecer, estrutura-base de redação e checklists de revisão e entrega, em PDF ou DOCX, conforme o material.</span></div></div><div class="it"><div><b>Assistente de inteligência artificial de apoio ao estudo</b><span>Preparado com os conteúdos do método, disponível 24 horas por dia, com respostas a conferir pelo profissional.</span></div></div><div class="it"><div><b>Atualizações incluídas durante o período de acesso</b><span>Conforme a oferta vigente, sem custo adicional.</span></div></div><div class="it"><div><b>Atendimento pelo WhatsApp</b><span>Para dúvidas sobre acesso, materiais e utilização da plataforma.</span></div></div></div>
         <aside class="price rv" aria-label="Investimento">
           <p class="for">Condição para <span data-v="nome1"></span></p>
           <p class="nm">Método Jornada Contratual</p>
           <p class="ac">Acesso completo por 2 anos</p>
           <span class="x">12x de</span>
           <p class="val"><small>R$</small>50,59</p>
-          <p class="vista">ou <b>R$ 497,90 à vista</b> · total parcelado R$ 607,08</p>
+          <p class="vista">ou <b>R$ 497,90 à vista</b> · total parcelado R$&nbsp;607,08</p>
           <span class="dia">menos de R$ 0,70 por dia, por dois anos</span>
-          <a class="btn btn-p btn-full" href="#" data-checkout>Quero acessar o método <span class="arr" aria-hidden="true">→</span></a>
-          <div class="pay"><span>🔒 Checkout seguro Hubla</span><span>Cartão em até 12x</span><span>Acesso após a confirmação</span></div>
+          <a class="btn btn-p btn-full" href="#" data-checkout>Quero acessar a formação <span class="arr" aria-hidden="true">→</span></a>
+          <div class="pay"><span>🔒 Checkout seguro Hubla</span><span>Cartão em até 12x</span><span>Acesso liberado após a confirmação do pagamento</span><span>Sete dias para solicitar reembolso integral</span></div>
           <a class="wal" href="#" data-whats>Prefiro tirar uma dúvida antes →</a>
         </aside>
       </div>
+      <div class="hubla rv">
+        <div class="hd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><p class="h3" style="margin:0;font-size:clamp(26px,3vw,32px)">O que acontece <mark>depois que você clica</mark></p></div></div>
+        <ol class="dep"><li><b>Escolha a forma de pagamento no checkout</b><span>À vista ou em até 12x no cartão, pela Hubla.</span></li><li><b>Receba o acesso após a confirmação</b><span>A liberação ocorre assim que o pagamento é confirmado.</span></li><li><b>Inicie pelo Ponto Zero ou consulte o módulo pertinente</b><span>Conforme a sua demanda e a organização da plataforma.</span></li></ol>
+      </div>
       <div class="guar rv">
         <div class="seal" aria-hidden="true"><div><b>7</b><span>DIAS</span></div></div>
-        <div><p class="h3" style="margin-bottom:6px">Conheça a formação <mark>com tranquilidade.</mark></p><p>Você tem <b>sete dias, contados da compra</b>, para conhecer os materiais, avaliar a metodologia e verificar se a formação atende às suas necessidades. Se decidir não continuar, peça o <b>reembolso integral</b>, sem precisar justificar. O reembolso é processado pela Hubla.</p></div>
+        <div><p class="h3" style="margin-bottom:6px">Conheça a formação <mark>com tranquilidade.</mark></p><p>Você terá <b>sete dias, contados da compra</b>, para conhecer os materiais disponibilizados, avaliar a metodologia e verificar se a formação atende às suas necessidades.</p><p style="margin-top:10px">Caso decida não continuar, poderá solicitar o <b>reembolso integral</b> nesse prazo, sem necessidade de justificar. O reembolso será processado pela Hubla.</p></div>
       </div>
-      <div class="hubla rv">
-        <div class="hd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><p class="h3" style="margin:0;font-size:clamp(26px,3vw,32px)">Onde o curso fica: <mark>na Hubla.</mark></p></div></div>
-        <p style="margin:0;color:var(--ink2)">O Método Jornada Contratual é vendido e hospedado na <b>Hubla</b>, uma plataforma consolidada no mercado brasileiro de cursos e produtos digitais. É lá que tudo acontece:</p>
-        <ul>
-          <li><b>Pagamento seguro</b> no checkout da Hubla, à vista ou em até 12x no cartão.</li>
-          <li><b>Área de membros</b> onde ficam os módulos, o Laboratório e as ferramentas, com acesso por 2 anos.</li>
-          <li><b>Acesso liberado</b> assim que o pagamento é confirmado.</li>
-          <li><b>Reembolso</b> em até 7 dias, solicitado e processado pela própria plataforma.</li>
-        </ul>
-        <p class="small" style="margin:0">A Arquivo Contratual responde pelo conteúdo do curso; pagamento, acesso e reembolso são operados pela Hubla.</p>
-      </div>
-    </div>
-  </section>
+  </div></section>
 
-  <!-- R7 · Dúvidas -->
-  <section class="sec pp">
-    <div class="wrap">
-      <div class="center rv"><span class="chip">Antes de decidir</span><h2 class="h2">Dúvidas que <mark>sempre aparecem</mark></h2></div>
+  <!-- P12 · Dúvidas -->
+  <section class="sec pp"><div class="wrap">
+      <div class="center rv"><span class="chip">Dúvidas frequentes</span><h2 class="h2">Antes de <mark>decidir</mark></h2><p class="lead">Confira o formato da formação, os materiais incluídos e as condições de acesso.</p></div>
       <div class="faq">
-        <details><summary>Nunca fiz um contrato do zero. Vou conseguir acompanhar?</summary><div class="fa"><p>Sim. O Ponto Zero organiza os fundamentos e os módulos seguintes seguem a ordem do trabalho, com exemplos, casos e ferramentas. Foi pensado para quem quer começar com segurança.</p></div></details>
-        <details><summary>Já trabalho com contratos. Não vai ser básico demais?</summary><div class="fa"><p>Não. Os módulos vão da compreensão da operação à elaboração, revisão e formalização, com um caso integrado complexo e coleções de contratos de vários setores. Você pode consultar direto a etapa de que precisa.</p></div></details>
-        <details><summary>Já fiz curso de Direito Contratual. Qual a diferença?</summary><div class="fa"><p>Cursos costumam seguir a ordem do Código. O método segue a ordem do trabalho: compreender, verificar, orientar, estruturar, testar e implementar. A teoria aparece aplicada à demanda concreta.</p></div></details>
-        <details><summary>Vêm contratos prontos?</summary><div class="fa"><p>Sim. O Laboratório tem 14 coleções disponíveis, cada uma com o manual prático da operação e o modelo editável. Estão previstas 24; as próximas dez serão produzidas com sugestões dos alunos e entram no seu acesso sem custo adicional. Não há garantia de que cada sugestão será atendida.</p></div></details>
-        <details><summary>Como funciona a IA?</summary><div class="fa"><p>É um assistente preparado com os conteúdos e a metodologia da Arquivo Contratual, disponível 24 horas, para apoiar consultas e estudo. As respostas devem ser conferidas por você. Ela não substitui a sua análise jurídica.</p></div></details>
-        <details><summary>Trabalho no jurídico de uma empresa. Serve para mim?</summary><div class="fa"><p>Sim. A metodologia ajuda a organizar análises, elaborar e revisar instrumentos e apoiar decisões, respeitadas as rotinas de cada organização.</p></div></details>
-        <details><summary>O método ensina a cobrar?</summary><div class="fa"><p>O módulo de atendimento trata de escopo, precificação, proposta e contrato de honorários, para mostrar o valor técnico do serviço. A remuneração depende da sua realidade profissional e dos parâmetros éticos aplicáveis.</p></div></details>
-        <details><summary>Ainda não tenho clientes de contratos. Faz sentido?</summary><div class="fa"><p>Sim. Você constrói repertório e aprende a reconhecer demandas antes que elas cheguem. O curso não garante contratação de clientes nem faturamento.</p></div></details>
-        <details><summary>Onde o curso fica hospedado?</summary><div class="fa"><p>Na Hubla, plataforma consolidada de cursos e produtos digitais. O pagamento, a área de membros, o acesso e o reembolso são operados por ela; a Arquivo Contratual responde pelo conteúdo.</p></div></details>
-        <details><summary>Por quanto tempo terei acesso e como recebo?</summary><div class="fa"><p>Dois anos, com as atualizações liberadas nesse período. O acesso é liberado pela Hubla após a confirmação do pagamento.</p></div></details>
-        <details><summary>E se eu não gostar?</summary><div class="fa"><p>Você pode pedir o reembolso integral em até 7 dias contados da compra, sem justificar. O reembolso é processado pela Hubla.</p></div></details>
+<details><summary>É muita teoria? Vou conseguir aplicar?</summary><div class="fa"><p>A teoria aparece para resolver um problema do contrato, e não sozinha. Você vê exemplos, treina com exercícios e tem um documento para usar com o cliente em cada etapa. Se você já tem um contrato na mesa, pode começar direto pela etapa em que ele está.</p></div></details>
+<details><summary>Já trabalho diariamente com contratos. A formação será muito básica para mim?</summary><div class="fa"><p>A Jornada não se restringe a conceitos introdutórios. Ela desenvolve a aplicação do conhecimento, desde a compreensão da operação até a elaboração, revisão e formalização do instrumento. Os módulos e as coleções podem ser consultados conforme as demandas profissionais.</p></div></details>
+<details><summary>Nunca elaborei um contrato do zero. Vou conseguir acompanhar?</summary><div class="fa"><p>O Ponto Zero organiza os fundamentos necessários e os demais módulos seguem a ordem do trabalho. Há exemplos, ferramentas e materiais de consulta para auxiliar o estudo e a aplicação.</p></div></details>
+<details><summary>Trabalho no jurídico de uma empresa. Posso aplicar o método?</summary><div class="fa"><p>Sim. A metodologia auxilia a análise, a estruturação e a revisão das contratações empresariais, respeitadas as particularidades, as rotinas e os procedimentos internos de cada organização.</p></div></details>
+<details><summary>Já fiz outros cursos de Direito Contratual. Qual é o diferencial?</summary><div class="fa"><p>A formação é organizada pelas etapas do trabalho jurídico. A fundamentação é aplicada à investigação dos fatos, à compreensão das operações e à construção de decisões e instrumentos.</p></div></details>
+<details><summary>Como o conteúdo é disponibilizado?</summary><div class="fa"><p>A formação é organizada em oito módulos, com manuais digitais, exemplos de aplicação, casos, exercícios e ferramentas profissionais, além das coleções do Laboratório. Os documentos são disponibilizados em PDF ou DOCX, conforme o material. Você pode estudar no próprio ritmo e consultar os recursos sempre que surgirem dúvidas ou demandas na sua rotina.</p></div></details>
+<details><summary>Onde o curso fica hospedado?</summary><div class="fa"><p>Na Hubla, plataforma consolidada no mercado brasileiro de cursos digitais. Ela cuida do pagamento, da área de membros, do acesso e do reembolso. A Arquivo Contratual responde pelo conteúdo.</p></div></details>
+<details><summary>O método serve para contratos que não estão no Laboratório?</summary><div class="fa"><p>A estrutura de análise pode ser aplicada a diferentes operações. As coleções aprofundam contratos específicos; cada novo caso exige investigar suas particularidades e regras aplicáveis.</p></div></details>
+<details><summary>As 24 coleções já estão disponíveis?</summary><div class="fa"><p>Atualmente, 14 estão liberadas. Outras dez serão produzidas com sugestões dos alunos e disponibilizadas durante o período de acesso, sem custo adicional.</p></div></details>
+<details><summary>Ainda não tenho clientes de contratos. Faz sentido para mim?</summary><div class="fa"><p>Sim. O estudo das operações e da metodologia pode ajudar a reconhecer demandas, construir repertório e preparar o profissional para futuras oportunidades. A formação não garante contratação de clientes.</p></div></details>
+<details><summary>O curso me ajuda a aumentar meus honorários?</summary><div class="fa"><p>O método auxilia a definir escopo, organizar entregas e demonstrar o valor técnico do serviço. A remuneração depende da realidade profissional, das contratações e dos parâmetros éticos aplicáveis.</p></div></details>
+<details><summary>Já utilizo IA e modelos. Por que estudar a Jornada?</summary><div class="fa"><p>Essas ferramentas são úteis quando acompanhadas de critérios jurídicos. A Jornada ensina a compreender fatos, investigar riscos e estruturar decisões que devem orientar o uso de modelos e IA.</p></div></details>
+<details><summary>Como funciona a IA e o atendimento?</summary><div class="fa"><p>A IA apoia consultas aos conteúdos e estudos, e suas respostas devem ser verificadas. O atendimento humano pelo WhatsApp auxilia em dúvidas de acesso, materiais e utilização.</p></div></details>
+<details><summary>Por quanto tempo terei acesso?</summary><div class="fa"><p>Dois anos, incluindo materiais, ferramentas e atualizações previstas durante esse período.</p></div></details>
+<details><summary>Qual é o investimento e como recebo acesso?</summary><div class="fa"><p>R$ 497,90 à vista ou 12 parcelas de R$ 50,59, total de R$ 607,08. O acesso é liberado após a confirmação do pagamento pelo checkout da Hubla.</p></div></details>
+<details><summary>E se a formação não atender às minhas expectativas?</summary><div class="fa"><p>Você poderá solicitar reembolso integral em até sete dias contados da compra, sem necessidade de justificativa.</p></div></details>
       </div>
-      <div class="center rv" style="margin-top:24px"><a class="btn btn-wa" href="#" data-whats><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.2-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg>Falar com a equipe no WhatsApp</a></div>
-    </div>
-  </section>
+      <div class="center rv" style="margin-top:30px"><p class="h3" style="margin:0 0 14px">Ainda tem dúvidas sobre a formação?</p><a class="btn btn-wa" href="#" data-whats><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.2-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg>Tirar dúvidas pelo WhatsApp</a></div>
+  </div></section>
 
-  <!-- R8 · Fechamento -->
-  <section class="sec dk" style="padding-bottom:0">
-    <div class="wrap fim-g">
+  <!-- P13 · Fechamento -->
+  <section class="sec dk" style="padding-bottom:0"><div class="wrap fim-g">
       <div class="rv" style="padding-bottom:clamp(56px,8vw,96px)">
-        <span class="chip">Última coisa</span>
-        <h2 class="h2" style="color:#fff">Você viu como o risco aparece. <mark>O próximo cliente não vai esperar.</mark></h2>
-        <p class="lead" data-v="fechTxt"></p>
-        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px"><a class="btn btn-p" href="#" data-checkout>Quero o método agora <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-g" href="#" data-whats>Conversar antes no WhatsApp</a></div>
-        <p class="small" style="margin-top:12px">12x de R$ 50,59 ou R$ 497,90 à vista · 7 dias para pedir reembolso integral</p>
+        <h2 class="h2" style="color:#fff">A próxima demanda contratual <mark>não precisa ser mais uma experiência de tentativa e erro.</mark></h2>
+        <p class="lead">Compreenda a operação. Identifique as regras aplicáveis. Investigue os riscos. Oriente decisões. Estruture a relação jurídica. Construa e revise o instrumento.</p>
+        <p class="lead">Desenvolva a capacidade de transformar conhecimento jurídico em atuação profissional, com uma metodologia que poderá acompanhar você em diferentes momentos da carreira.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px"><a class="btn btn-p" href="#" data-checkout>Quero acessar a formação <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-g" href="#" data-whats>Tirar dúvidas pelo WhatsApp</a></div>
+        <p class="small" style="margin-top:12px">R$ 497,90 à vista ou 12x de R$ 50,59 (total de R$&nbsp;607,08) · dois anos de acesso · sete dias para solicitar reembolso integral</p>
         <div class="ps"><p style="margin:0"><span class="hand">P.S.</span><span data-v="psTxt"></span></p></div>
       </div>
       <div class="fim-v rv" aria-hidden="true"><img src="assets/img/assinando.webp" alt="" width="546" height="773" loading="lazy"></div>
-    </div>
-  </section>
+  </div></section>
   <footer class="ftr"><div class="wrap">
     <img src="assets/img/logo-ac-branco.png" alt="Arquivo Contratual" width="109" height="26" loading="lazy" style="height:26px;width:auto;opacity:.85">
     <p style="margin:0">© <span id="yr">2026</span> Arquivo Contratual · CNPJ 46.197.574/0001-00 · <a href="https://www.instagram.com/arquivocontratual/" target="_blank" rel="noopener">@arquivocontratual</a></p>
@@ -1107,7 +1166,7 @@ var STEPS = [
   existe:`Você vai ver no final do diagnóstico.`},
 
  {id:'areas', tipo:'perfil', multi:true, campo:'areas', titulo:`Com que tipos de contrato você mais trabalha (ou quer trabalhar)?`, hint:`Pode marcar mais de um.`,
-  ops:[{v:'imobiliario',t:`Imobiliário`},{v:'agro',t:`Agronegócio`},{v:'empresarial',t:`Empresarial e societário`},{v:'servicos',t:`Prestação de serviços`},{v:'consumidor',t:`Consumidor`},{v:'familia',t:`Família e sucessões`},{v:'naosei',t:`Ainda não sei`}]},
+  ops:[{v:'imobiliario',t:`Imobiliário`},{v:'agro',t:`Agronegócio`},{v:'empresarial',t:`Empresarial e societário`},{v:'servicos',t:`Prestação de serviços`},{v:'consumidor',t:`Consumidor`},{v:'familia',t:`Família e sucessões`},{v:'outro',t:`Outro (escreva)`,txt:{l:`Qual tipo de contrato?`,p:`Ex.: contratos de tecnologia`,req:1}},{v:'naosei',t:`Ainda não sei`}]},
 
  {id:"s5", tipo:'situacao', etapa:"e2", tag:"Diligências pré-contratuais",
   caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou assinar a escritura na sexta. O vendedor me mandou a matrícula e está tudo limpo. Ele tem uma lojinha no nome dele, mas isso não tem nada a ver com o imóvel.”</p></div>",
@@ -1156,7 +1215,7 @@ var STEPS = [
   teaser:"Antes da próxima, uma pergunta rápida sobre o seu jeito de trabalhar."},
 
  {id:'como', tipo:'perfil', campo:'como', titulo:`E hoje, como você costuma fazer um contrato?`,
-  ops:[{v:'internet',t:`Pego um modelo na internet e adapto`,ack:`Muita gente começa assim. A próxima situação mostra o risco escondido nisso.`},{v:'antigos',t:`Uso modelos antigos meus ou do escritório`,ack:`Faz sentido. A próxima situação mostra o que costuma vir junto com modelos antigos.`},{v:'ia',t:`Peço para a IA e depois reviso`,ack:`A IA ajuda muito, desde que você saiba o que conferir. Teste isso na próxima.`},{v:'zero',t:`Escrevo do zero`,ack:`Ótimo. Então a próxima é um teste de redação.`},{v:'naofaco',t:`Ainda não faço contratos`,ack:`Sem problema. A próxima mostra um erro que você vai evitar desde o início.`}]},
+  ops:[{v:'internet',t:`Pego um modelo na internet e adapto`,ack:`Muita gente começa assim. A próxima situação mostra o risco escondido nisso.`},{v:'antigos',t:`Uso modelos antigos meus ou do escritório`,ack:`Faz sentido. A próxima situação mostra o que costuma vir junto com modelos antigos.`},{v:'ia',t:`Peço para a IA e depois reviso`,ack:`A IA ajuda muito, desde que você saiba o que conferir. Teste isso na próxima.`},{v:'zero',t:`Escrevo do zero`,ack:`Ótimo. Então a próxima é um teste de redação.`},{v:'naofaco',t:`Ainda não faço contratos`,ack:`Sem problema. A próxima mostra um erro que você vai evitar desde o início.`},{v:'outro',t:`De outro jeito (escreva)`,ack:`Anotado. Agora veja a próxima situação.`,txt:{l:`Como você faz?`,p:`Ex.: peço para um colega fazer`,req:1}}]},
 
  {id:"s8", tipo:'situacao', etapa:"e4", tag:"Estruturação e redação",
   caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou vender 9 mil toneladas de soja para uma empresa. Preço e data já combinamos. Se eles atrasarem o pagamento, pagam 10% de multa. Pode escrever.”</p></div>",
@@ -1170,11 +1229,31 @@ var STEPS = [
   ref:"REsp 2.013.493/SP · STJ, 4ª Turma · maio de 2026", curso:true,
   regra:"Para cada falha possível, uma consequência escrita: atraso, desistência, entrega errada.",
   risco:{v:"R$ 974 mil", t:"Você escreveria só a multa que o cliente pediu e deixaria a desistência de fora."},
-  teaser:"Faltam só duas situações. Mas antes, olhe isto."},
+  teaser:"Faltam só duas situações. Antes, <b>imagine o seu cliente na sua frente</b>."},
 
- {id:'ese-est', tipo:'ese', img:'est',
-  q:`você soubesse transformar a conversa com o cliente em um contrato <u>estruturado e completo</u>, sem copiar e colar?`,
-  existe:`Você vai ver no final, junto com o seu mapa.`},
+ /* conversa com o cliente: sem certo ou errado, não conta nas 10 situações */
+ {id:'protege', tipo:'conversa', campo:'protege', quem:`Seu cliente pergunta`, fala:`Com esse contrato, eu fico protegido?`, titulo:`O que você costuma responder?`,
+  ops:[
+   {v:'tudo', t:`“Fica. Está tudo no contrato.”`, r:`O contrato diz o que <b>deveria</b> acontecer. Ele não faz acontecer.`},
+   {v:'justica', t:`“Fica. Se ele não cumprir, a gente cobra na Justiça.”`, r:`Cobrar, você consegue. <b>Receber é outra história.</b>`},
+   {v:'depende', t:`“Depende de quem está do outro lado e do que ele tem para pagar.”`, r:`É isso. Agora veja como mostrar isso ao cliente.`},
+   {v:'travo', t:`Eu travo. Não sei explicar bem.`, r:`Acontece. Veja um jeito simples de explicar.`}],
+  corpo:`<h3>Um contrato assinado <mark>não garante nada sozinho.</mark></h3>
+   <p>A dívida é paga com os bens do devedor. <b>Se ele não tem bens, seu cliente ganha na Justiça e não recebe.</b></p>
+   <div class="cv-n"><b>71 de cada 100</b><span>processos de execução terminaram 2025 sem conclusão.<small>CNJ, Justiça em Números 2026. Dado geral da Justiça, não só de contratos.</small></span></div>
+   <p>Por isso, <b>com quem</b> o seu cliente negocia pesa mais do que <b>como</b> o contrato foi escrito.</p>`,
+  diga:`O contrato organiza o negócio. O que protege o seu dinheiro é saber, antes de assinar, quem é a outra parte, o que ela tem e que garantia pode dar.`},
+
+ {id:'custa', tipo:'conversa', campo:'custa', quem:`O mesmo cliente diz`, fala:`Mas é só um contrato. Por que custa tudo isso?`, titulo:`Como você explica o seu trabalho?`,
+  ops:[
+   {v:'medida', t:`Digo que vou fazer um contrato sob medida.`, r:`Sob medida para qual negócio? <b>Para saber, é preciso analisar antes.</b>`},
+   {v:'experiencia', t:`Falo da minha experiência e do tempo que levo.`, r:`O cliente não consegue medir a sua experiência. <b>As etapas, ele consegue ver.</b>`},
+   {v:'analise', t:`Mostro o que vou analisar antes de escrever.`, r:`Ótimo. Veja se você mostra todas as etapas.`},
+   {v:'desconto', t:`Acabo dando desconto.`, r:`O desconto aparece quando o cliente <b>só enxerga o documento</b>.`}],
+  corpo:`<h3>Escrever o contrato é só 1 das 6 etapas. <mark>E é a quarta.</mark></h3>
+   <ol class="cv-e"><li><b>Atender</b><span>O que o cliente quer de verdade?</span></li><li><b>Conferir</b><span>Quem é a outra parte, o que ela tem e o que ela deve?</span></li><li><b>Orientar</b><span>Vale assinar, mudar ou desistir?</span></li><li class="on"><b>Escrever</b><span>Transformar as decisões em cláusulas.</span></li><li><b>Testar</b><span>E se atrasar, faltar ou alguém desistir?</span></li><li><b>Formalizar</b><span>Assinatura certa, prova guardada e cliente orientado.</span></li></ol>
+   <p>Copiar um modelo, pedir para a IA ou escrever do zero: <b>tudo isso é só a etapa 4.</b> Se você não mostra as outras cinco, o cliente compara o seu preço com o de um modelo da internet.</p>`,
+  diga:`Você não paga por um papel. Paga para saber se deve assinar, com quem e em quais condições.`},
 
  {id:"s9", tipo:'situacao', etapa:"e5", tag:"Revisão do contrato",
   caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“O shopping mandou o contrato da minha loja. São cinco anos, com reajuste todo ano pelo IGP-DI. Já li e gostei. Só confere se está tudo certinho?”</p></div>",
@@ -1205,7 +1284,7 @@ var STEPS = [
   ref:"AREsp 3.217.736/GO · STJ, decisão da relatora · setembro de 2026", curso:false,
   regra:"Negócio fechado é o que você consegue provar: quem, o quê, quanto e até quando.",
   risco:{v:"R$ 9,65 milhões", t:"Seu cliente contaria com um negócio que não conseguiria provar."},
-  teaser:"Pronto: 10 de 10. Só mais três perguntas rápidas para montar seu resultado."},
+  teaser:"Pronto: 10 de 10. Só mais quatro perguntas rápidas para montar seu resultado."},
 
  {id:'ia', tipo:'perfil', campo:'ia', titulo:`Você usa inteligência artificial no trabalho?`,
   ops:[{v:'diario',t:`Uso todo dia`},{v:'asvezes',t:`Uso às vezes`},{v:'naoconfio',t:`Testei e não confio nas respostas`},{v:'naouso',t:`Ainda não uso`}]},
@@ -1217,8 +1296,12 @@ var STEPS = [
  {id:'quando', tipo:'perfil', campo:'quando', titulo:`Se você tivesse um roteiro claro para cada etapa, quando começaria a aplicar?`,
   ops:[{v:'agora',t:`Agora: tenho um contrato na mesa`},{v:'30d',t:`Nos próximos 30 dias`},{v:'preparar',t:`Quero me preparar antes de buscar clientes`},{v:'curioso',t:`Só estou curioso(a)`}]},
 
- {id:'objecao', tipo:'perfil', campo:'objecao', titulo:`Última: o que mais pesa quando você pensa em investir em uma formação?`,
+ {id:'objecao', tipo:'perfil', campo:'objecao', titulo:`Penúltima: o que mais pesa quando você pensa em investir em uma formação?`,
   ops:[{v:'teoria',t:`Medo de ser mais teoria que eu não aplico`},{v:'frustrado',t:`Já comprei curso que não me ajudou`},{v:'preco',t:`O valor`},{v:'tempo',t:`Falta de tempo`},{v:'nada',t:`Nada. Se for bom, eu invisto`}]},
+
+ {id:'compraria', tipo:'perfil', campo:'compraria', titulo:`Última: se você fosse investir hoje para resolver o seu maior problema com contratos, no que investiria?`,
+  txt:{l:`E qual é esse problema?`,p:`Ex.: tenho um contrato para revisar e não sei por onde começar`},
+  ops:[{v:'curso',t:`Um curso completo, para aprender a fazer do começo ao fim`},{v:'prontos',t:`Contratos e documentos prontos, com explicação de como usar`},{v:'ia',t:`Uma ferramenta de IA que escreve e revisa contratos comigo`},{v:'design',t:`Um aplicativo para personalizar meus contratos com design e a minha marca`},{v:'especialista',t:`Um especialista para revisar meu contrato e tirar minhas dúvidas`},{v:'clientes',t:`Ajuda para conseguir clientes e cobrar melhor`},{v:'outro',t:`Outra coisa (escreva)`,txt:{l:`No que você investiria, e para resolver qual problema?`,p:`Escreva do seu jeito`,req:1}}]},
 
  {id:'loader', tipo:'loader'},
  {id:'captura', tipo:'captura'}
@@ -1239,12 +1322,12 @@ var ETAPAS = [
 ];
 
 var TRAVA = {
- lei:{t:'saber qual lei se aplica', foco:`O método começa pela pergunta da situação 3: <b>quais regras incidem?</b> O Ponto Zero organiza os fundamentos (natureza da relação, regras imperativas, espaço de negociação) e o Manual de Diligências Pré-Contratuais mostra o que verificar em cada caso.`, c:'lei'},
- investigar:{t:'saber o que investigar antes de escrever', foco:`O <b>Manual de Diligências Pré-Contratuais</b> e o checklist de diligências mostram o que verificar em cada caso (pessoas, poderes, titularidade, garantias, condições relevantes) e quando parar de investigar.`, c:'investigar'},
- estruturar:{t:'estruturar e redigir sem copiar modelo', foco:`O módulo de <b>Estruturação e Redação Contratual</b> ensina a transformar todo o entendimento da operação em um contrato estruturado e completo: primeiro a arquitetura (obrigações, prazos, pagamentos, consequências), depois as cláusulas.`, c:'estruturar'},
- revisar:{t:'revisar minuta da outra parte', foco:`O módulo de <b>Revisão Contratual</b> e o checklist de revisão ensinam a testar o texto contra a operação, na ordem do risco, com coerência jurídica, econômica e operacional.`, c:'revisar'},
- cobrar:{t:'saber quanto cobrar', foco:`O módulo de <b>atendimento e honorários</b> trata de escopo, precificação, proposta e contrato de honorários, para você mostrar o valor técnico do trabalho antes de dizer o preço.`, c:'cobrar'},
- clientes:{t:'conseguir clientes de contratos', foco:`Nenhum curso sério garante clientes. O que o método entrega é o que faz o cliente confiar, voltar e indicar: <b>segurança técnica e um processo de trabalho</b> que ele percebe desde o primeiro atendimento.`, c:'base'}
+ lei:{t:'saber qual lei se aplica', foco:`Comece pelo <b>módulo 1</b>. Ele ensina a descobrir qual lei vale para cada contrato, o que ela proíbe e o que dá para negociar.`, c:'lei'},
+ investigar:{t:'saber o que investigar antes de escrever', foco:`Vá direto ao <b>módulo 4</b>. Ele mostra o que conferir em cada caso, onde pesquisar e quando parar. O checklist vem junto.`, c:'investigar'},
+ estruturar:{t:'estruturar e redigir sem copiar modelo', foco:`Vá direto ao <b>módulo 6</b>. Primeiro você organiza quem faz o quê, até quando e o que acontece se não fizer. Só depois escreve as cláusulas.`, c:'estruturar'},
+ revisar:{t:'revisar minuta da outra parte', foco:`Vá direto ao <b>módulo 7</b>. Você aprende a testar a minuta da outra parte e a montar a lista do que pedir para mudar.`, c:'revisar'},
+ cobrar:{t:'saber quanto cobrar', foco:`Vá direto ao <b>módulo 3</b>. Ele mostra como definir o que está incluído no serviço, medir o trabalho, montar a proposta e explicar o preço ao cliente.`, c:'cobrar'},
+ clientes:{t:'conseguir clientes de contratos', foco:`Nenhum curso sério garante clientes. O que ajuda é o cliente perceber segurança desde a primeira conversa, e isso começa no <b>módulo 3</b>.`, c:'cobrar'}
 };
 
 
@@ -1286,7 +1369,7 @@ function setHeader(st){
   var N=STEPS.length-1, x=S.i/N, p=Math.round((0.1+0.9*Math.pow(x,0.85))*100);
   if(st.tipo==='intro')p=6;
   $('#pbar').style.width=p+'%';
-  var lbl = st.tipo==='situacao' ? 'Situação '+testNum(st)+' de 10' : st.tipo==='perfil' ? 'Sobre você' : st.tipo==='ese' ? 'E se…' : st.tipo==='captura'||st.tipo==='loader' ? 'Seu resultado' : 'Diagnóstico Contratual';
+  var lbl = st.tipo==='situacao' ? 'Situação '+testNum(st)+' de 10' : st.tipo==='perfil' ? 'Sobre você' : st.tipo==='ese' ? 'E se…' : st.tipo==='conversa' ? 'Você e o cliente' : st.tipo==='captura'||st.tipo==='loader' ? 'Seu resultado' : 'Diagnóstico Contratual';
   $('#plbl').textContent=lbl; $('#ppct').textContent=st.tipo==='intro'?'':p+'%';
   $('#back').hidden = S.i===0 || st.tipo==='loader';
   $('#gcount').textContent=answered()+'/10';
@@ -1332,17 +1415,42 @@ var R={
   var cur=S.perfil[st.campo], multi=!!st.multi, sel=multi?(cur||[]).slice():cur;
   var h='<div class="pf">'+toast()+'<span class="sobre">Sobre você · pergunta rápida</span><h2 class="qtitle">'+st.titulo+'</h2>'+(st.hint?'<p class="hint">'+st.hint+'</p>':'')+'<div class="opts'+(multi?' multi':'')+'">';
   st.ops.forEach(function(o,j){var on=multi?sel.indexOf(o.v)>-1:sel===o.v;h+='<button class="opt'+(on?' sel':'')+'" data-v="'+o.v+'"><span class="k">'+(multi?(on?'✓':''):String.fromCharCode(65+j))+'</span><span>'+o.t+'</span></button>'});
-  h+='</div>'+(multi?'<div class="cont"><button class="btn btn-p btn-full" id="ok" '+(sel.length?'':'disabled')+'>Continuar <span class="arr">→</span></button></div>':'')+'</div>';
+  h+='</div>'+(multi?'<div class="cont"><button class="btn btn-p btn-full" id="ok" '+(sel.length?'':'disabled')+'>Continuar <span class="arr">→</span></button></div>':'')+'<div class="esc" id="esc" hidden><div class="fld"><label for="esc-t"></label><textarea id="esc-t" rows="2" maxlength="300"></textarea></div><button class="btn btn-p btn-full" id="esc-ok">Continuar <span class="arr">→</span></button></div></div>';
   el.innerHTML=h;
+  // campo para escrever (opção "outro" ou pergunta com complemento)
+  var box=$('#esc',el), ta=$('#esc-t',el), kt=st.campo+'_txt', cfg=null;
+  function abre(o,foco){cfg=o.txt||st.txt||null; box.hidden=!cfg; if(!cfg)return;
+    $('label',box).innerHTML=cfg.l+(cfg.req?'':' <small>(opcional)</small>'); ta.placeholder=cfg.p; confere();
+    if(foco){if(cfg.req)ta.focus({preventScroll:true}); setTimeout(function(){box.scrollIntoView({block:'end',behavior:'smooth'})},80)}}
+  function confere(){if(multi){$('#ok',el).disabled=!sel.length||(sel.indexOf('outro')>-1&&ta.value.trim().length<3);return}$('#esc-ok',el).disabled=!!(cfg&&cfg.req&&ta.value.trim().length<3)}
+  ta.value=S.perfil[kt]||''; ta.oninput=function(){S.perfil[kt]=ta.value;save();confere()};
+  $('#esc-ok',el).onclick=function(){S.perfil[kt]=ta.value.replace(/\s+/g,' ').trim();save();next()};
+  if(multi){$('#esc-ok',el).remove();$('.opts',el).after(box);var om=st.ops.filter(function(z){return z.txt})[0];if(om&&sel.indexOf(om.v)>-1)abre(om,false)}
+  if(!multi&&sel){var o0=st.ops.filter(function(z){return z.v===sel})[0]; o0&&abre(o0,false)}
   $$('.opt',el).forEach(function(b){b.onclick=function(){
     var v=b.getAttribute('data-v');
     if(multi){var k=sel.indexOf(v); if(v==='naosei'){sel=k>-1?[]:['naosei']} else {sel=sel.filter(function(x){return x!=='naosei'}); k=sel.indexOf(v); if(k>-1)sel.splice(k,1); else sel.push(v);}
       $$('.opt',el).forEach(function(x){var on=sel.indexOf(x.getAttribute('data-v'))>-1;x.classList.toggle('sel',on);$('.k',x).textContent=on?'✓':''});
-      $('#ok',el).disabled=!sel.length;}
+      if(om){if(sel.indexOf(om.v)>-1){if(box.hidden)abre(om,true)}else{box.hidden=true;ta.value='';delete S.perfil[kt]}}
+      confere();}
     else {S.perfil[st.campo]=v; save(); $$('.opt',el).forEach(function(x){x.classList.remove('sel')}); b.classList.add('sel');
-      var o=st.ops.filter(function(z){return z.v===v})[0]; ackMsg=o&&o.ack||null; setTimeout(next,260);}
+      var o=st.ops.filter(function(z){return z.v===v})[0]; ackMsg=o&&o.ack||null; if(o&&(o.txt||st.txt))abre(o,true); else {delete S.perfil[kt];save();setTimeout(next,260)}}
   }});
-  if(multi)$('#ok',el).onclick=function(){S.perfil[st.campo]=sel;save();ackMsg=null;next()};
+  if(multi)$('#ok',el).onclick=function(){S.perfil[st.campo]=sel;if(S.perfil[kt])S.perfil[kt]=S.perfil[kt].replace(/\s+/g,' ').trim();save();ackMsg=null;next()};
+ },
+
+ conversa:function(st,el){
+  var h='<div class="pf cv">'+toast()+'<span class="sobre">Sem certo ou errado</span><div class="case"><div class="fala"><small>'+st.quem+'</small><p>“'+st.fala+'”</p></div></div><h2 class="qtitle">'+st.titulo+'</h2><div class="opts">';
+  st.ops.forEach(function(o,j){h+='<button class="opt" data-v="'+o.v+'"><span class="k">'+String.fromCharCode(65+j)+'</span><span>'+o.t+'</span></button>'});
+  h+='</div><div class="cv-r" id="cv-r" aria-live="polite" hidden></div></div>';
+  el.innerHTML=h; var box=$('#cv-r',el);
+  function abre(v,rolar){var o=st.ops.filter(function(z){return z.v===v})[0]; if(!o)return;
+    $$('.opt',el).forEach(function(x){x.classList.toggle('sel',x.getAttribute('data-v')===v)});
+    box.innerHTML='<p class="cv-l">'+o.r+'</p><div class="cv-b">'+st.corpo+'</div><div class="cv-d"><small>Diga ao seu cliente</small><p>“'+st.diga+'”</p></div><button class="btn btn-p btn-full" id="nx">Continuar <span class="arr">→</span></button>';
+    box.hidden=false; $('#nx',box).onclick=function(){ackMsg=null;next()};
+    if(rolar)setTimeout(function(){box.scrollIntoView({block:'start',behavior:'smooth'})},120)}
+  $$('.opt',el).forEach(function(b){b.onclick=function(){var v=b.getAttribute('data-v');S.perfil[st.campo]=v;save();abre(v,true)}});
+  if(S.perfil[st.campo])abre(S.perfil[st.campo],false);
  },
 
  situacao:function(st,el){
@@ -1440,9 +1548,9 @@ function sendLead(){
   var d=S.lead.tel.replace(/\D/g,''), resp=TESTS.map(function(t,k){var a=S.ans[t.id];return (k+1)+':'+(a===undefined?'-':String.fromCharCode(65+a))+(a===t.certa?'✓':'✗')}).join(' ');
   var profLbl={advogado:'Advogado(a)',bacharel:'Bacharel em Direito',estudante:'Estudante de Direito',outra:'Outra: '+S.lead.outra}[S.lead.prof];
   var data={data:new Date().toLocaleString('pt-BR'),nome:S.lead.nome,whatsapp:S.lead.tel,uf:DDD_UF[d.slice(0,2)]||'',profissao:profLbl,acertos:score(),
-    situacao:label('situacao',S.perfil.situacao),trava:label('trava',S.perfil.trava),areas:label('areas',S.perfil.areas),como_faz:label('como',S.perfil.como),
-    tempo:label('tempo',S.perfil.tempo),ia:label('ia',S.perfil.ia),quando:label('quando',S.perfil.quando),objecao:label('objecao',S.perfil.objecao),
-    pontos_cegos:cegas().join(' | '),respostas:'v6 '+resp,utm_source:UTM.utm_source||'',utm_medium:UTM.utm_medium||'',utm_campaign:UTM.utm_campaign||'',utm_content:UTM.utm_content||'',utm_term:UTM.utm_term||'',pagina:location.href.split('#')[0]};
+    situacao:label('situacao',S.perfil.situacao),trava:label('trava',S.perfil.trava),areas:label('areas',S.perfil.areas).replace('Outro (escreva)',function(){return 'Outro: '+(S.perfil.areas_txt||'')}),como_faz:S.perfil.como==='outro'?'Outro: '+(S.perfil.como_txt||''):label('como',S.perfil.como),
+    tempo:label('tempo',S.perfil.tempo),ia:label('ia',S.perfil.ia),quando:label('quando',S.perfil.quando),objecao:label('objecao',S.perfil.objecao)+(S.perfil.compraria?' || INVESTIRIA EM: '+label('compraria',S.perfil.compraria)+(S.perfil.compraria_txt?' || '+(S.perfil.compraria==='outro'?'ESCREVEU':'PROBLEMA')+': '+S.perfil.compraria_txt:''):''),
+    pontos_cegos:cegas().join(' | '),respostas:'v11 '+resp+(S.perfil.protege?' || FICO PROTEGIDO?: '+label('protege',S.perfil.protege):'')+(S.perfil.custa?' || POR QUE CUSTA?: '+label('custa',S.perfil.custa):''),utm_source:UTM.utm_source||'',utm_medium:UTM.utm_medium||'',utm_campaign:UTM.utm_campaign||'',utm_content:UTM.utm_content||'',utm_term:UTM.utm_term||'',pagina:location.href.split('#')[0]};
   if(CONFIG.LEAD_WEBHOOK){try{fetch(CONFIG.LEAD_WEBHOOK,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)})}catch(e){}}
   track('Lead',{content_name:'Diagnóstico Contratual',acertos:score(),profissao:S.lead.prof,quando:S.perfil.quando||''});
   try{gtag('event','generate_lead',{value:0,currency:'BRL'})}catch(e){}
@@ -1461,7 +1569,7 @@ function showResult(){
   var tv=TRAVA[S.perfil.trava]||null;
   setV('nome1',first); setV('score',sc+'/10'); setV('perfil',perfil); setV('perfilTxt',ptxt);
   $('#ring2').style.setProperty('--p',sc*10);
-  var trv=$('[data-v="travaTxt"]'); if(tv){trv.innerHTML='Você contou que o que mais te trava é <b>'+tv.t+'</b>. Guarde isso: mais abaixo eu mostro onde isso é resolvido no método.'} else trv.style.display='none';
+  var trv=$('[data-v="travaTxt"]'); if(tv){trv.innerHTML='Você contou que o que mais te trava é <b>'+tv.t+'</b>. Guarde isso: mais abaixo eu mostro em qual módulo isso se resolve.'} else trv.style.display='none';
   // mapa: onde o cliente ficaria em risco
   var err=TESTS.filter(function(t){return S.ans[t.id]!==t.certa}), nE=err.length;
   setV('mapaTit', nE?('Em '+(nE===1?'1 delas, se fosse seu cliente, ele teria':nE+' delas, se fossem seus clientes, eles teriam')+' saído '+(nE===1?'prejudicado.':'prejudicados.')):'E você teria protegido o cliente em todas.');
@@ -1469,12 +1577,18 @@ function showResult(){
   $('#nos').innerHTML=TESTS.map(function(t,k){return '<i class="'+(S.ans[t.id]===t.certa?'g':'r')+'">'+(k+1)+'</i>'}).join('');
   $('#nos').setAttribute('aria-label','Você protegeu o cliente em '+sc+' de 10 situações');
   var rc=function(t){return '<div class="rk"><div class="rk-n">'+testNum(t)+'</div><div><small>'+t.tag+'</small><p>'+t.risco.t+'</p></div><div class="rk-v"><small>em jogo</small><b>'+t.risco.v+'</b></div></div>'};
-  $('#riscos').innerHTML=err.slice(0,4).map(rc).join('')+(nE>4?'<details><summary>Ver os outros '+(nE-4)+(nE===5?' caso':' casos')+'</summary>'+err.slice(4).map(rc).join('')+'</details>':'')+(nE?'<p class="rk-f">Um cliente prejudicado não volta. E conta para os outros.</p>':'');
+  $('#riscos').innerHTML=err.slice(0,3).map(rc).join('')+(nE>3?'<details><summary>Ver os outros '+(nE-3)+(nE===4?' caso':' casos')+'</summary>'+err.slice(3).map(rc).join('')+'</details>':'')+(nE?'<p class="rk-f">Um cliente prejudicado não volta. E conta para os outros.</p>':'');
   $('#regras').innerHTML=TESTS.map(function(t){var ok=S.ans[t.id]===t.certa;return '<li><p>'+t.regra+'<small>'+(ok?'✓ você acertou':'✗ ponto cego')+' · '+t.tag+'</small></p></li>'}).join('');
   // foco personalizado
   var foco=$('#foco'); if(tv){foco.innerHTML='<p class="h3">Para quem trava em “'+tv.t+'”</p><p>'+tv.foco+'</p>';$$('#covers li').forEach(function(im){if((im.getAttribute('data-c')||'').indexOf(tv.c)>-1)im.classList.add('hl')})} else foco.style.display='none';
+  var arS=S.perfil.areas||[];$$('#areas-l li').forEach(function(li){if(arS.indexOf(li.getAttribute('data-a'))>-1)li.classList.add('hl')});
+  $$('#sg8 li').forEach(function(li){if((li.getAttribute('data-t')||'').split(' ').indexOf(S.perfil.tempo)>-1)li.classList.add('hl')});
+  var fl=$$('#fl8 button');fl.forEach(function(b){b.onclick=function(){fl.forEach(function(x){x.setAttribute('aria-pressed',x===b)});var f=b.getAttribute('data-f');$$('#areas-l li').forEach(function(li){li.hidden=f!=='all'&&li.getAttribute('data-s')!==f})}});
+  var cf=$$('#car8 figure'),cd=$$('#car8 button'),ci=0,ct,cg=function(n){ci=(n+cf.length)%cf.length;cf.forEach(function(x,k){x.classList.toggle('on',k===ci)});cd.forEach(function(x,k){x.classList.toggle('on',k===ci)})};
+  cd.forEach(function(b,k){b.onclick=function(){clearInterval(ct);cg(k)}});
+  if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))ct=setInterval(function(){cg(ci+1)},3200);
   // fechamento e P.S.
-  var q=S.perfil.quando, fech={agora:'Você disse que tem um contrato na mesa agora. Ele pode ser o primeiro que você faz na ordem certa: compreender, verificar, orientar, estruturar, testar e implementar.',
+  var q=S.perfil.quando, fech={agora:'Você disse que tem um contrato na mesa agora. Ele pode ser o primeiro que você faz na ordem certa: atender, conferir, orientar, escrever, revisar e entregar.',
     '30d':'Você disse que quer aplicar nos próximos 30 dias. Começando hoje, você chega lá com a base pronta e as ferramentas na mão.',
     preparar:'Você disse que quer se preparar antes de buscar clientes. Esse é exatamente o momento de construir a base, e não quando o cliente já estiver esperando.',
     curioso:'Você chegou até aqui por curiosidade. Agora você sabe onde estão os seus pontos cegos. A pergunta é o que fazer com eles.'}[q]||'Você pode atender no improviso. Ou pode chegar com um roteiro: o que perguntar, quais regras incidem, o que verificar, como estruturar e o que testar antes de assinar.';

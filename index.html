@@ -204,7 +204,7 @@ mark{color:inherit;background:linear-gradient(transparent 52%,var(--hl) 52%,var(
 .cv-e{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:7px;counter-reset:ce}
 .cv-e li{counter-increment:ce;position:relative;padding:9px 12px 9px 50px;border-radius:12px;background:var(--cream);font-size:15.5px;line-height:1.35}
 .cv-e li::before{content:counter(ce);position:absolute;left:10px;top:9px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-weight:800;font-size:14px}
-.cv-e b{display:block}.cv-e span{color:var(--ink2)}.cv-e .on{background:var(--note);outline:2px solid var(--rose-d)}.cv-e .on::before{background:var(--rose-d)}
+.cv-e b{display:block;line-height:28px}.cv-e li:has(span) b{line-height:1.35}.cv-e span{color:var(--ink2)}.cv-e .on{background:var(--note);outline:2px solid var(--rose-d)}.cv-e .on::before{background:var(--rose-d)}
 .cv-d{position:relative;margin:16px 0 20px;background:var(--ok-bg);border-radius:18px 18px 4px 18px;padding:16px 18px}
 .cv-d small{display:block;font:800 11.5px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ok);margin-bottom:8px}.cv-d p{margin:0;font-size:17.5px;line-height:1.45;font-weight:600}
 .an .ld8 b{color:#fff}.an-t{color:#fff;font-size:clamp(28px,3.8vw,38px);line-height:1.12;margin:30px 0 0}.an-c{margin-top:16px}
@@ -1239,9 +1239,11 @@ var STEPS = [
    {v:'depende', t:`“Depende de quem está do outro lado e do que ele tem para pagar.”`, r:`É isso. Agora veja como mostrar isso ao cliente.`},
    {v:'travo', t:`Eu travo. Não sei explicar bem.`, r:`Acontece. Veja um jeito simples de explicar.`}],
   corpo:`<h3>Um contrato assinado <mark>não garante nada sozinho.</mark></h3>
-   <p>A dívida é paga com os bens do devedor. <b>Se ele não tem bens, seu cliente ganha na Justiça e não recebe.</b></p>
+   <p>Atraso, descumprimento, dano ou outro prejuízo: quando um negócio dá errado, <b>quase tudo termina em dinheiro.</b></p>
+   <ol class="cv-e"><li><b>O problema acontece.</b></li><li><b>Seu cliente entra na Justiça.</b></li><li><b>O juiz manda pagar uma indenização.</b></li><li class="on"><b>Só paga quem tem dinheiro ou bens.</b><span>Se a outra parte não tem, seu cliente ganha e não recebe.</span></li></ol>
    <div class="cv-n"><b>71 de cada 100</b><span>processos de execução terminaram 2025 sem conclusão.<small>CNJ, Justiça em Números 2026. Dado geral da Justiça, não só de contratos.</small></span></div>
-   <p>Por isso, <b>com quem</b> o seu cliente negocia pesa mais do que <b>como</b> o contrato foi escrito.</p>`,
+   <p>Por isso, <b>com quem</b> o seu cliente negocia pesa mais do que <b>como</b> o contrato foi escrito.</p>
+   <p>Se o negócio é grande ou tem muito risco, analise antes de escrever: <b>a outra parte consegue pagar por um prejuízo?</b> Se não consegue, o melhor é orientar o cliente a <b>não contratar</b>.</p>`,
   diga:`O contrato organiza o negócio. O que protege o seu dinheiro é saber, antes de assinar, quem é a outra parte, o que ela tem e que garantia pode dar.`},
 
  {id:'custa', tipo:'conversa', campo:'custa', quem:`O mesmo cliente diz`, fala:`Mas é só um contrato. Por que custa tudo isso?`, titulo:`Como você explica o seu trabalho?`,
@@ -1299,9 +1301,9 @@ var STEPS = [
  {id:'objecao', tipo:'perfil', campo:'objecao', titulo:`Penúltima: o que mais pesa quando você pensa em investir em uma formação?`,
   ops:[{v:'teoria',t:`Medo de ser mais teoria que eu não aplico`},{v:'frustrado',t:`Já comprei curso que não me ajudou`},{v:'preco',t:`O valor`},{v:'tempo',t:`Falta de tempo`},{v:'nada',t:`Nada. Se for bom, eu invisto`}]},
 
- {id:'compraria', tipo:'perfil', campo:'compraria', titulo:`Última: se você fosse investir hoje para resolver o seu maior problema com contratos, no que investiria?`,
-  txt:{l:`E qual é esse problema?`,p:`Ex.: tenho um contrato para revisar e não sei por onde começar`},
-  ops:[{v:'curso',t:`Um curso completo, para aprender a fazer do começo ao fim`},{v:'prontos',t:`Contratos e documentos prontos, com explicação de como usar`},{v:'ia',t:`Uma ferramenta de IA que escreve e revisa contratos comigo`},{v:'design',t:`Um aplicativo para personalizar meus contratos com design e a minha marca`},{v:'especialista',t:`Um especialista para revisar meu contrato e tirar minhas dúvidas`},{v:'clientes',t:`Ajuda para conseguir clientes e cobrar melhor`},{v:'outro',t:`Outra coisa (escreva)`,txt:{l:`No que você investiria, e para resolver qual problema?`,p:`Escreva do seu jeito`,req:1}}]},
+ {id:'compraria', tipo:'perfil', multi:true, campo:'compraria', hint:`Pode marcar quantas quiser.`, titulo:`Última: se você fosse investir hoje para resolver o seu maior problema com contratos, no que investiria?`,
+  txt:{l:`Seu problema não está aqui? Escreva qual é.`,p:`Ex.: tenho um contrato para revisar e não sei por onde começar`},
+  ops:[{v:'curso',t:`Um curso completo, para aprender a fazer do começo ao fim`},{v:'prontos',t:`Contratos e documentos prontos, com explicação de como usar`},{v:'ia',t:`Uma ferramenta de IA que escreve e revisa contratos comigo`},{v:'design',t:`Um aplicativo para personalizar meus contratos com design e a minha marca`},{v:'especialista',t:`Um especialista para revisar meu contrato e tirar minhas dúvidas`},{v:'clientes',t:`Ajuda para conseguir clientes e cobrar melhor`},{v:'outro',t:`Outra coisa (escreva)`,txt:{l:`Escreva o que seria e qual problema quer resolver.`,p:`Escreva do seu jeito`,req:1}}]},
 
  {id:'loader', tipo:'loader'},
  {id:'captura', tipo:'captura'}
@@ -1422,16 +1424,16 @@ var R={
   function abre(o,foco){cfg=o.txt||st.txt||null; box.hidden=!cfg; if(!cfg)return;
     $('label',box).innerHTML=cfg.l+(cfg.req?'':' <small>(opcional)</small>'); ta.placeholder=cfg.p; confere();
     if(foco){if(cfg.req)ta.focus({preventScroll:true}); setTimeout(function(){box.scrollIntoView({block:'end',behavior:'smooth'})},80)}}
-  function confere(){if(multi){$('#ok',el).disabled=!sel.length||(sel.indexOf('outro')>-1&&ta.value.trim().length<3);return}$('#esc-ok',el).disabled=!!(cfg&&cfg.req&&ta.value.trim().length<3)}
+  function confere(){if(multi){var tt=ta.value.trim().length>2;$('#ok',el).disabled=!(sel.length||(st.txt&&tt))||(sel.indexOf('outro')>-1&&!tt);return}$('#esc-ok',el).disabled=!!(cfg&&cfg.req&&ta.value.trim().length<3)}
   ta.value=S.perfil[kt]||''; ta.oninput=function(){S.perfil[kt]=ta.value;save();confere()};
   $('#esc-ok',el).onclick=function(){S.perfil[kt]=ta.value.replace(/\s+/g,' ').trim();save();next()};
-  if(multi){$('#esc-ok',el).remove();$('.opts',el).after(box);var om=st.ops.filter(function(z){return z.txt})[0];if(om&&sel.indexOf(om.v)>-1)abre(om,false)}
+  if(multi){$('#esc-ok',el).remove();$('.opts',el).after(box);var om=st.ops.filter(function(z){return z.txt})[0];if(om&&sel.indexOf(om.v)>-1)abre(om,false);else if(st.txt)abre({},false)}
   if(!multi&&sel){var o0=st.ops.filter(function(z){return z.v===sel})[0]; o0&&abre(o0,false)}
   $$('.opt',el).forEach(function(b){b.onclick=function(){
     var v=b.getAttribute('data-v');
     if(multi){var k=sel.indexOf(v); if(v==='naosei'){sel=k>-1?[]:['naosei']} else {sel=sel.filter(function(x){return x!=='naosei'}); k=sel.indexOf(v); if(k>-1)sel.splice(k,1); else sel.push(v);}
       $$('.opt',el).forEach(function(x){var on=sel.indexOf(x.getAttribute('data-v'))>-1;x.classList.toggle('sel',on);$('.k',x).textContent=on?'✓':''});
-      if(om){if(sel.indexOf(om.v)>-1){if(box.hidden)abre(om,true)}else{box.hidden=true;ta.value='';delete S.perfil[kt]}}
+      if(om){if(sel.indexOf(om.v)>-1){if(v===om.v)abre(om,true)}else if(st.txt)abre({},false);else{box.hidden=true;ta.value='';delete S.perfil[kt]}}
       confere();}
     else {S.perfil[st.campo]=v; save(); $$('.opt',el).forEach(function(x){x.classList.remove('sel')}); b.classList.add('sel');
       var o=st.ops.filter(function(z){return z.v===v})[0]; ackMsg=o&&o.ack||null; if(o&&(o.txt||st.txt))abre(o,true); else {delete S.perfil[kt];save();setTimeout(next,260)}}
@@ -1549,8 +1551,8 @@ function sendLead(){
   var profLbl={advogado:'Advogado(a)',bacharel:'Bacharel em Direito',estudante:'Estudante de Direito',outra:'Outra: '+S.lead.outra}[S.lead.prof];
   var data={data:new Date().toLocaleString('pt-BR'),nome:S.lead.nome,whatsapp:S.lead.tel,uf:DDD_UF[d.slice(0,2)]||'',profissao:profLbl,acertos:score(),
     situacao:label('situacao',S.perfil.situacao),trava:label('trava',S.perfil.trava),areas:label('areas',S.perfil.areas).replace('Outro (escreva)',function(){return 'Outro: '+(S.perfil.areas_txt||'')}),como_faz:S.perfil.como==='outro'?'Outro: '+(S.perfil.como_txt||''):label('como',S.perfil.como),
-    tempo:label('tempo',S.perfil.tempo),ia:label('ia',S.perfil.ia),quando:label('quando',S.perfil.quando),objecao:label('objecao',S.perfil.objecao)+(S.perfil.compraria?' || INVESTIRIA EM: '+label('compraria',S.perfil.compraria)+(S.perfil.compraria_txt?' || '+(S.perfil.compraria==='outro'?'ESCREVEU':'PROBLEMA')+': '+S.perfil.compraria_txt:''):''),
-    pontos_cegos:cegas().join(' | '),respostas:'v11 '+resp+(S.perfil.protege?' || FICO PROTEGIDO?: '+label('protege',S.perfil.protege):'')+(S.perfil.custa?' || POR QUE CUSTA?: '+label('custa',S.perfil.custa):''),utm_source:UTM.utm_source||'',utm_medium:UTM.utm_medium||'',utm_campaign:UTM.utm_campaign||'',utm_content:UTM.utm_content||'',utm_term:UTM.utm_term||'',pagina:location.href.split('#')[0]};
+    tempo:label('tempo',S.perfil.tempo),ia:label('ia',S.perfil.ia),quando:label('quando',S.perfil.quando),objecao:label('objecao',S.perfil.objecao)+((S.perfil.compraria||[]).length?' || INVESTIRIA EM: '+S.perfil.compraria.map(function(x){return label('compraria',x).replace(' (escreva)','')}).join(' + '):'')+(S.perfil.compraria_txt?' || PROBLEMA: '+S.perfil.compraria_txt:''),
+    pontos_cegos:cegas().join(' | '),respostas:'v13 '+resp+(S.perfil.protege?' || FICO PROTEGIDO?: '+label('protege',S.perfil.protege):'')+(S.perfil.custa?' || POR QUE CUSTA?: '+label('custa',S.perfil.custa):''),utm_source:UTM.utm_source||'',utm_medium:UTM.utm_medium||'',utm_campaign:UTM.utm_campaign||'',utm_content:UTM.utm_content||'',utm_term:UTM.utm_term||'',pagina:location.href.split('#')[0]};
   if(CONFIG.LEAD_WEBHOOK){try{fetch(CONFIG.LEAD_WEBHOOK,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)})}catch(e){}}
   track('Lead',{content_name:'Diagnóstico Contratual',acertos:score(),profissao:S.lead.prof,quando:S.perfil.quando||''});
   try{gtag('event','generate_lead',{value:0,currency:'BRL'})}catch(e){}

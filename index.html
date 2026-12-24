@@ -159,6 +159,13 @@ mark{color:inherit;background:linear-gradient(transparent 52%,var(--hl) 52%,var(
 .opt.wrong .k{background:var(--bad);border-color:var(--bad);color:#fff}
 .opts.multi .opt .k{border-radius:7px}
 .cont{margin-top:16px}
+.opts.cl .opt{font-family:Georgia,"Times New Roman",serif;font-weight:400;background:var(--paper);border-radius:8px}
+.opts.cl .opt b{font-weight:700;margin-right:2px}
+.opts.cl .opt.sel{background:#f4f6fb}.opts.cl .opt.right{background:var(--ok-bg)}.opts.cl .opt.wrong{background:var(--bad-bg)}
+.opt.falta{border-style:dashed}.opt.falta::after{content:"faltou marcar";margin-left:auto;flex:none;align-self:center;font:800 11px/1 var(--sans);color:var(--ok)}
+.rk.sozinho{border-left-color:var(--navy)}.rk.sozinho .rk-n{background:var(--navy)}.rk.sozinho .rk-v{background:#eef1fa}.rk.sozinho .rk-v b{color:var(--navy)}
+.faz-h{font-family:var(--hand);font-weight:700;font-size:clamp(28px,5vw,36px);line-height:1.08;margin:18px 0 0;color:var(--ink)}
+.faz-p{margin:0;color:var(--ink2);font-size:16.5px}
 
 /* feedback */
 .fb{margin-top:18px;animation:in .5s cubic-bezier(.2,.8,.2,1)}
@@ -1083,7 +1090,8 @@ var CONFIG = {
 
 /* ------------------------- CONTEÚDO DO QUIZ -------------------------
    tipo: intro | perfil | situacao | ese | loader | captura
-   Em "situacao": certa = índice da opção correta (0, 1 ou 2).            */
+   Em "situacao": certa = índice da opção correta (A=0, B=1, C=2, D=3).
+   Quando certa é uma lista, ex.: [1,3], a pessoa marca todas e só conta se acertar o conjunto. */
 var STEPS = [
  {id:'intro', tipo:'intro'},
 
@@ -1095,32 +1103,43 @@ var STEPS = [
    {v:'empresa', t:`Cuido dos contratos de uma empresa`, ack:`Perfeito. Várias situações daqui chegam com frequência em um jurídico de empresa.`}
   ]},
 
- {id:"s1", tipo:'situacao', etapa:"base", tag:"Fundamentos do contrato",
-  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Meu pai faleceu e minha mãe é a inventariante. Ela já acertou a venda do sítio com um comprador. Só falta você fazer o contrato.”</p></div>",
-  pergunta:"O inventário ainda não terminou. O que você faz?",
-  ops:["Faço o contrato em nome da mãe, porque a inventariante representa o espólio.", "Explico que, antes, faltam o acordo dos herdeiros e a autorização do juiz.", "Faço o contrato e coloco uma cláusula: os outros herdeiros assinam depois."], certa:1,
-  ok:"Você seguiu o caminho certo.", bad:"Aqui o seu cliente sairia prejudicado.",
-  porque:"Com a morte, a herança passa a <b>todos os herdeiros</b> (art. 1.784 do Código Civil). A inventariante administra os bens, mas não pode vender sozinha: precisa ouvir os interessados e ter autorização do juiz (art. 619 do CPC). Antes de escrever, a pergunta é: quem pode vender isto?",
-  dano:"O contrato ficaria pronto, o comprador pagaria, e a venda poderia ser desfeita anos depois.",
-  real:{f:"Uma viúva, como inventariante, vendeu ao neto os direitos sobre um imóvel rural da herança. Os outros herdeiros não concordaram e não havia autorização do juiz.",
-   d:"O STJ manteve a venda <b>nula</b>. E deixou claro que esse defeito não se conserta com o tempo: a venda era de 2016, a ação só começou em 2021, e mesmo assim o negócio caiu."},
-  ref:"REsp 2.195.594/AC · STJ, 3ª Turma · abril de 2026", curso:false,
-  regra:"Antes da cláusula, a pergunta: quem é o dono e quem pode vender?",
-  risco:{v:"O sítio da família", t:"Você faria a venda de um bem que a sua cliente não podia vender sozinha."},
-  teaser:"Na próxima, o cliente quer saber o preço. <b>E você ainda não sabe o que ele precisa.</b>"},
+ {id:"s1", tipo:'situacao',
+  etapa:"base",
+  tag:"Quais regras incidem?",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou alugar minha casa para uma família. Faz um contrato de 12 meses, para eu não ficar preso. Se der certo, a gente vai renovando. Daqui a uns três anos, peço a casa de volta.”</p></div>",
+  pergunta:"Ele quer poder pedir a casa sem dar motivo. Qual prazo você coloca?",
+  ops:["12 meses, com renovação automática. Somando 30 meses, ele já pode pedir.", "30 meses já no primeiro contrato. No fim do prazo, ele pode pedir.", "12 meses, com uma cláusula: no fim do contrato, o inquilino devolve a casa.", "Sem prazo definido. Assim, basta avisar com 30 dias de antecedência."],
+  certa:1,
+  ok:"Isso. O prazo maior é o que solta o dono.",
+  bad:"O contrato curto prenderia o seu cliente.",
+  porque:"Parece o contrário, mas é a lei. Na locação para moradia, o dono só pede a casa sem motivo, no fim do prazo, se <b>um único contrato</b> tiver 30 meses ou mais (art. 46 da Lei 8.245/91). Com prazo menor, ou sem prazo, ele precisa de um motivo previsto em lei ou de esperar cinco anos (art. 47). Renovar não soma.",
+  dano:"Depois de três anos, ele pediria a casa e descobriria que ainda não pode.",
+  real:{"f": "Um dono alugou por 6 meses e renovou duas vezes, por um ano cada. Somando tudo, 30 meses. Aí pediu o imóvel de volta, sem dar motivo.", "d": "O STJ <b>negou o despejo</b>. Os 30 meses precisam estar em um só contrato. Somar as renovações não vale na locação para moradia."},
+  ref:"REsp 1.364.668/MG · STJ, 3ª Turma · novembro de 2017",
+  curso:false,
+  regra:"O cliente pede um prazo. Você confere o que a lei faz com esse prazo.",
+  risco:{"v": "A própria casa", "t": "O dono pediria a casa de volta e descobriria que o prazo curto o prendeu."},
+  faz:{"t": "Escrever o prazo, a multa de saída e a garantia dessa locação.", "m": "Módulo 6"},
+  teaser:"Na próxima, o contrato é o seu. <b>E uma cláusula dele não vale.</b>"},
 
- {id:"s2", tipo:'situacao', etapa:"e1", tag:"Atendimento e honorários",
-  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“É só um contratinho de venda da minha fazenda. Já está tudo combinado, o corretor ajudou em tudo. Quanto você cobra?”</p></div>",
-  pergunta:"O que você responde?",
-  ops:["Passo o preço na hora. Contrato de compra e venda é quase sempre igual.", "Marco uma conversa para entender o negócio e só depois passo o preço.", "Peço os dados das partes e mando o preço junto com a primeira minuta."], certa:1,
-  ok:"Isso. Primeiro o negócio, depois o preço.", bad:"Assim, o seu cliente sairia prejudicado.",
-  porque:"“Contratinho” é o resumo do cliente, não é o negócio. Sem saber quem participa, quem paga o quê e o que ficou sem combinar, você não sabe o tamanho do trabalho. Então <b>não sabe quanto cobrar nem o que precisa estar no contrato</b>. Entenda primeiro, explique as etapas e só então diga o preço.",
-  dano:"O que você não perguntou não entra no contrato. O cliente só descobre quando alguém cobra.",
-  real:{f:"Na venda de uma fazenda de R$ 54 milhões, o contrato citava o corretor como único profissional do negócio. Só não dizia quanto ele receberia.",
-   d:"O corretor foi à Justiça. O tribunal fixou 6%, com base na tabela do CRECI: <b>R$ 3,24 milhões</b>. O STJ manteve."},
-  ref:"AgInt no AREsp 3.283.980/SP · STJ, 4ª Turma · outubro de 2026", curso:false,
-  regra:"Primeiro entenda o negócio. Depois diga como vai ser o trabalho e quanto custa.",
-  risco:{v:"R$ 3,24 milhões", t:"Você faria o contrato sem perguntar o que as partes esqueceram de combinar."},
+ {id:"s2", tipo:'situacao',
+  etapa:"e1",
+  tag:"Atendimento e honorários",
+  fmt:"doc",
+  caso:"<p>Este é o <b>seu</b> contrato de honorários, com pagamento parcelado. O cliente está pronto para assinar.</p>",
+  pergunta:"Uma destas cláusulas não vale. Qual?",
+  ops:["<b>3ª</b> Se o cliente atrasar uma parcela, paga multa de 10% e mais juros de 1% ao mês.", "<b>4ª</b> Serviço que não está nesta lista é cobrado à parte.", "<b>6ª</b> Se o cliente trocar de advogado, vencem na hora todas as parcelas que faltam.", "<b>7ª</b> A primeira consulta é paga, mesmo que o cliente não contrate o resto."],
+  certa:2,
+  ok:"Isso. Você achou a cláusula que não se sustenta.",
+  bad:"Você manteria uma cláusula que não se sustenta.",
+  porque:"O cliente pode trocar de advogado quando quiser, porque a relação depende de confiança. Por isso, <b>não cabe punição pela troca</b>. O que você pode cobrar é o trabalho já feito. A saída é dividir o serviço em etapas, com o preço de cada uma. Já a multa por atraso no pagamento é outra coisa, e pode existir.",
+  dano:"Aqui o prejuízo é seu: você trabalharia e não conseguiria cobrar do jeito que escreveu.",
+  real:{"f": "Um contrato de honorários dizia que, se a cliente trocasse de advogado, todas as parcelas venceriam de uma vez. Ela trocou, e o advogado cobrou tudo na Justiça.", "d": "O STJ <b>encerrou a cobrança</b>. O advogado só tem direito ao valor proporcional ao trabalho que fez, e precisaria de outra ação para receber."},
+  ref:"REsp 1.882.117/MS · STJ, 3ª Turma · outubro de 2020",
+  curso:true,
+  regra:"Divida o seu serviço em etapas e ponha preço em cada uma. É isso que protege você.",
+  risco:{"v": "Os seus honorários", "t": "Você cobraria por uma cláusula que a Justiça não aceita."},
+  faz:{"t": "Dividir o seu próximo serviço em etapas, com o preço de cada uma.", "m": "Módulo 3"},
   teaser:"A próxima acontece todo ano no campo. <b>E quase todo mundo escreve do jeito errado.</b>"},
 
  {id:'trava', tipo:'perfil', campo:'trava', titulo:`Pergunta rápida: o que mais te trava hoje com contratos?`,
@@ -1129,36 +1148,47 @@ var STEPS = [
    {v:'investigar', t:`Saber o que investigar antes de escrever`, ack:`Anotado. Logo vêm três situações só sobre investigação.`},
    {v:'estruturar', t:`Estruturar e redigir sem copiar modelo`, ack:`Anotado. A situação 8 é só sobre isso.`},
    {v:'revisar', t:`Revisar minuta da outra parte`, ack:`Anotado. A situação 9 é exatamente isso: uma minuta que veio da outra parte.`},
-   {v:'cobrar', t:`Saber quanto cobrar`, ack:`Anotado. É por isso que a situação anterior começa pela conversa, e não pelo preço.`},
+   {v:'cobrar', t:`Saber quanto cobrar`, ack:`Anotado. Dividir o serviço em etapas, como na situação anterior, é o começo da resposta.`},
    {v:'clientes', t:`Conseguir clientes de contratos`, ack:`Anotado. Segurança técnica é o que faz o cliente voltar e indicar.`}
   ]},
 
- {id:"s3", tipo:'situacao', etapa:"base", tag:"Quais regras incidem?",
-  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou arrendar minha terra por 12 sacas de soja por hectare, por ano. Aqui todo mundo faz assim. Coloca desse jeito no contrato.”</p></div>",
-  pergunta:"Como você escreve o preço?",
-  ops:["Em sacas, como o cliente pediu. As partes são livres para combinar o preço.", "Em reais, com a opção de pagar em soja pela cotação do dia do vencimento.", "Em sacas, com o valor equivalente em reais ao lado, para ficar mais seguro."], certa:1,
-  ok:"Caminho certo. O cliente pede, a lei limita.", bad:"Fazer o que o cliente pediu prejudicaria o cliente.",
-  porque:"Arrendamento rural tem regra própria. O art. 18 do Decreto 59.566/66 manda fixar o preço <b>em dinheiro</b> e proíbe quantidade fixa de produto, ou o equivalente dela em dinheiro. O que pode ser em soja é o pagamento, pela cotação da época. Costume da região não muda essa regra.",
-  dano:"Se o arrendatário não pagar, a cláusula que o seu cliente pediu vira a defesa de quem deve.",
-  real:{f:"Um contrato de arrendamento fixava o preço em sacas de soja. O valor foi cobrado por execução, e o devedor contestou a cláusula.",
-   d:"O STJ considerou a cláusula nula e <b>encerrou a execução</b>: sem um valor certo em dinheiro, o contrato não servia para esse tipo de cobrança. A dívida só poderia ser buscada por outro caminho."},
-  ref:"AgInt nos EDcl no REsp 2.082.503/MT · STJ, 3ª Turma · outubro de 2025", curso:false,
-  regra:"O cliente diz como quer. Você confere se a lei deixa, antes de escrever.",
-  risco:{v:"O aluguel da terra", t:"Você escreveria o preço de um jeito que a lei proíbe, e a cobrança poderia cair."},
-  teaser:"Na próxima, o risco está <b>do seu lado da mesa</b>."},
+ {id:"s3", tipo:'situacao',
+  etapa:"base",
+  tag:"Quais regras incidem?",
+  fmt:"doc",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou arrendar minha terra para o vizinho plantar soja. Peguei este contrato com um amigo. Aqui todo mundo usa assim.”</p></div>",
+  pergunta:"Quais cláusulas precisam mudar? Marque todas.",
+  ops:["<b>2ª</b> O arrendatário não pode passar a terra para outra pessoa sem autorização do dono.", "<b>3ª</b> O contrato dura uma safra, de um ano, e pode ser renovado.", "<b>5ª</b> Se a fazenda for vendida, o comprador tem que respeitar o arrendamento.", "<b>6ª</b> O preço é de 12 sacas de soja por hectare, por ano."],
+  certa:[1, 3],
+  ok:"Isso. Você achou as duas.",
+  bad:"O costume da região venceu a lei neste contrato.",
+  porque:"Arrendamento rural tem regra própria, no Decreto 59.566/66. Para lavoura como a soja, o prazo mínimo é de <b>três anos</b> (art. 13). E o preço precisa ser <b>em dinheiro</b> (art. 18): em soja, só o pagamento. As outras duas estão certas. A venda da fazenda não encerra o arrendamento, e passar a terra adiante exige autorização.",
+  dano:"O vizinho poderia ficar os três anos na terra, e a cobrança do preço poderia cair.",
+  real:{"f": "Um contrato de arrendamento fixava o preço em sacas de soja. O valor foi cobrado por execução, e o devedor contestou a cláusula.", "d": "O STJ considerou a cláusula nula e <b>encerrou a execução</b>: sem um valor certo em dinheiro, o contrato não servia para esse tipo de cobrança. A dívida só poderia ser buscada por outro caminho."},
+  ref:"AgInt nos EDcl no REsp 2.082.503/MT · STJ, 3ª Turma · outubro de 2025",
+  curso:false,
+  regra:"Costume da região não muda a lei. Descubra a regra antes de escrever.",
+  risco:{"v": "O preço e o prazo da terra", "t": "Você aprovaria um contrato com cláusulas que a lei proíbe, ou mudaria as que estavam certas."},
+  faz:{"t": "Reescrever o prazo e o preço desse arrendamento do jeito que a lei aceita.", "m": "Módulo 1"},
+  teaser:"Na próxima, a família inteira concorda. <b>Isso basta?</b>"},
 
- {id:"s4", tipo:'situacao', etapa:"e2", tag:"Quem pode assinar",
-  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Estou comprando uma fazenda pela empresa da minha filha. Eu cuido de tudo e assino por ela. Pode preparar o contrato.”</p></div>",
-  pergunta:"Você já pesquisou o vendedor. E agora?",
-  ops:["Preparo o contrato. Ele negociou tudo, é da família e é o meu cliente.", "Peço o contrato social e confirmo quem pode assinar pela empresa.", "Ele assina agora como interessado, e a filha assina quando puder."], certa:1,
-  ok:"Isso. Você conferiu o seu próprio cliente.", bad:"Você investigou a outra parte e esqueceu do seu cliente.",
-  porque:"Quem compra é a <b>empresa</b>, e não o pai. Só assina por ela quem o contrato social indica, ou quem tem procuração válida para aquela compra. Muita gente pesquisa a outra parte e não confere quem está sentado na própria sala.",
-  dano:"Você entregaria um contrato que não obriga a empresa. Para a outra parte, a venda pareceria fechada. Não estaria.",
-  real:{f:"Uma fazenda de <b>R$ 17 milhões</b> foi negociada pelo pai da administradora da empresa compradora. Ele não era sócio, e a procuração que tinha não valia para aquela compra. A filha, única que podia assinar, nunca assinou.",
-   d:"A Justiça decidiu que o contrato <b>não chegou a existir</b>. O vendedor, que confiou na negociação, ficou sem a venda, não recebeu a multa de R$ 850 mil e ainda foi condenado a pagar honorários."},
-  ref:"Apelação 0801593-37.2022.8.12.0006 · Tribunal de Justiça · abril de 2025", curso:false,
-  regra:"Confira os poderes dos dois lados. Comece pelo seu próprio cliente.",
-  risco:{v:"R$ 17 milhões", t:"Você prepararia o contrato com quem não podia assinar pela empresa."},
+ {id:"s4", tipo:'situacao',
+  etapa:"e2",
+  tag:"Quem pode vender",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Meu pai faleceu, e o inventário está na Justiça. Somos três irmãos, todos maiores, e minha mãe. Os quatro querem vender o sítio e assinam juntos. Pode fazer o contrato?”</p></div>",
+  pergunta:"O que você faz?",
+  ops:["Faço. Com todos os herdeiros e a mãe assinando, não falta ninguém.", "Faço quatro contratos: cada um vende a sua parte do sítio.", "Oriento a esperar. Bem de herança só pode ser vendido quando o inventário acaba.", "Peço ao juiz do inventário a autorização para vender. Depois, o contrato."],
+  certa:3,
+  ok:"Isso. Todos de acordo ainda não basta.",
+  bad:"A família concorda. Mas falta um passo, ou sobra uma proibição.",
+  porque:"Enquanto o inventário corre na Justiça, vender um bem da herança exige <b>autorização do juiz</b>, mesmo com todos de acordo (art. 619 do CPC e art. 1.793, § 3º, do Código Civil). E dá para vender antes do fim, com essa autorização. Se o inventário fosse em cartório, o caminho seria outro: a autorização pode sair por escritura (Resolução 571/2024 do CNJ).",
+  dano:"O comprador pagaria por uma venda sem efeito. Ou a família perderia um negócio que podia fazer.",
+  real:{"f": "Uma viúva, como inventariante, vendeu ao neto os direitos sobre um imóvel rural da herança. Não havia autorização do juiz, e os outros herdeiros também não concordaram.", "d": "O STJ manteve a venda <b>nula</b>. E esse defeito não se conserta com o tempo: a venda era de 2016, a ação só começou em 2021, e mesmo assim o negócio caiu."},
+  ref:"REsp 2.195.594/AC · STJ, 3ª Turma · abril de 2026",
+  curso:false,
+  regra:"Além de saber quem é o dono, descubra quem precisa autorizar.",
+  risco:{"v": "O sítio da família", "t": "A família venderia sem a autorização que faltava, ou desistiria de uma venda possível."},
+  faz:{"t": "Listar os documentos que você pediria antes de escrever essa venda.", "m": "Módulo 4"},
   teaser:"Antes da próxima, uma pergunta rápida para você."},
 
  {id:'ese-lab', tipo:'ese', img:'lab',
@@ -1168,67 +1198,87 @@ var STEPS = [
  {id:'areas', tipo:'perfil', multi:true, campo:'areas', titulo:`Com que tipos de contrato você mais trabalha (ou quer trabalhar)?`, hint:`Pode marcar mais de um.`,
   ops:[{v:'imobiliario',t:`Imobiliário`},{v:'agro',t:`Agronegócio`},{v:'empresarial',t:`Empresarial e societário`},{v:'servicos',t:`Prestação de serviços`},{v:'consumidor',t:`Consumidor`},{v:'familia',t:`Família e sucessões`},{v:'outro',t:`Outro (escreva)`,txt:{l:`Qual tipo de contrato?`,p:`Ex.: contratos de tecnologia`,req:1}},{v:'naosei',t:`Ainda não sei`}]},
 
- {id:"s5", tipo:'situacao', etapa:"e2", tag:"Diligências pré-contratuais",
-  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou assinar a escritura na sexta. O vendedor me mandou a matrícula e está tudo limpo. Ele tem uma lojinha no nome dele, mas isso não tem nada a ver com o imóvel.”</p></div>",
-  pergunta:"Você libera a assinatura?",
-  ops:["Libero. Com a matrícula limpa e a escritura assinada, o imóvel já é dele.", "Ainda não. Pesquiso dívidas no CPF e no CNPJ e oriento sobre o registro.", "Libero, desde que o vendedor declare na escritura que não tem dívidas."], certa:1,
-  ok:"Caminho certo. Você protegeu o cliente.", bad:"Aqui o seu cliente poderia perder o imóvel.",
-  porque:"A matrícula mostra a situação do imóvel, não todas as dívidas do dono. No caso do empresário individual, a dívida da loja <b>também é dele</b>. E escritura assinada ainda não transfere o imóvel: o comprador só vira dono com o registro (art. 1.245 do Código Civil).",
-  dano:"Seu cliente pagaria pelo imóvel e poderia perdê-lo por uma dívida que ninguém pesquisou.",
-  real:{f:"Uma empresa comprou um imóvel com a matrícula sem penhora e certidões negativas do CPF do vendedor. A dívida estava no CNPJ dele, inscrita quase seis meses antes da compra.",
-   d:"O STJ tratou a venda como <b>fraude à execução</b>, sem precisar provar má-fé da compradora. Na cobrança da Fazenda, o que conta é a data em que a dívida foi inscrita."},
-  ref:"REsp 2.173.311/PE · STJ, 2ª Turma · maio de 2026", curso:true,
-  regra:"Não pare no “está tudo limpo”. Pesquise o imóvel e o dono, no CPF e no CNPJ.",
-  risco:{v:"O imóvel já pago", t:"Você confiaria na matrícula, e a dívida estava no CNPJ do vendedor."},
-  teaser:"Na próxima, o cliente já tem 20 compradores. <b>Mas o negócio pode acontecer?</b>"},
+ {id:"s5", tipo:'situacao',
+  etapa:"e2",
+  tag:"Diligências pré-contratuais",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“A matrícula do imóvel está limpa e as certidões no CPF do vendedor também. Ele tem uma lojinha no nome dele, mas isso não tem nada a ver. Assino a escritura na sexta e registro no ano que vem, quando sobrar dinheiro.”</p></div>",
+  pergunta:"O que ele precisa fazer para não perder o imóvel? Marque tudo.",
+  ops:["Pesquisar também as dívidas no CNPJ da lojinha.", "Colocar na escritura que o vendedor responde por qualquer dívida.", "Registrar a escritura na matrícula assim que assinar.", "Levar a escritura ao Cartório de Títulos e Documentos."],
+  certa:[0, 2],
+  ok:"Isso. Você protegeu o cliente dos dois lados.",
+  bad:"Ainda ficaria uma porta aberta.",
+  porque:"Quando a loja está no nome da pessoa, a dívida da loja <b>também é dela</b>. E a escritura assinada ainda não transfere o imóvel: até o <b>registro na matrícula</b>, o dono continua sendo o vendedor (art. 1.245 do Código Civil). Colocar que o vendedor responde ajuda a cobrar dele depois, mas não segura o imóvel. O Cartório de Títulos e Documentos não registra imóvel.",
+  dano:"Ele pagaria pelo imóvel e poderia perdê-lo por uma dívida que ninguém pesquisou.",
+  real:{"f": "Uma empresa comprou um imóvel com a matrícula sem penhora e certidões negativas do CPF do vendedor. A dívida estava no CNPJ dele, inscrita quase seis meses antes da compra.", "d": "O STJ tratou a venda como <b>fraude à execução</b>, sem precisar provar má-fé da compradora. Na cobrança da Fazenda, o que conta é a data em que a dívida foi inscrita."},
+  ref:"REsp 2.173.311/PE · STJ, 2ª Turma · maio de 2026",
+  curso:true,
+  regra:"Pesquise o imóvel e o dono, no CPF e no CNPJ. E registre logo.",
+  risco:{"v": "O imóvel já pago", "t": "Seu cliente pagaria, e o imóvel ainda poderia ser perdido por dívida do vendedor."},
+  faz:{"t": "Montar a lista de certidões dessa compra e dizer o que cada uma mostra.", "m": "Módulo 4"},
+  teaser:"Na próxima, seu cliente vai gastar R$ 300 mil <b>em um prédio que não é dele</b>."},
 
- {id:"s6", tipo:'situacao', etapa:"e2", tag:"O negócio é viável?",
-  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou dividir meu terreno em 20 lotes e vender. A prefeitura ainda não aprovou, mas todos os compradores sabem disso. Faz um contrato para eu usar com todos?”</p></div>",
-  pergunta:"O que você faz?",
-  ops:["Faço o contrato e deixo escrito que o comprador conhece a situação do lote.", "Não faço ainda. Primeiro, o loteamento precisa ser aprovado e registrado.", "Faço só uma promessa de venda. A venda mesmo fica para depois da aprovação."], certa:1,
-  ok:"Isso. Às vezes, orientar é dizer “ainda não”.", bad:"O contrato ficaria ótimo. E não valeria nada.",
-  porque:"Existe negócio que não pode ser feito daquele jeito, por melhor que seja o contrato. O art. 37 da Lei 6.766/79 proíbe <b>vender e também prometer vender</b> lote de loteamento sem registro. Nenhuma cláusula resolve isso. O seu trabalho é mostrar o que precisa acontecer antes.",
-  dano:"Seu cliente sairia com 20 contratos nulos e teria que devolver o dinheiro dos compradores.",
-  real:{f:"Um lote foi vendido em um loteamento sem registro. O próprio contrato avisava que a situação era irregular, e o comprador aceitou.",
-   d:"Para o STJ, a venda era <b>nula mesmo assim</b>. O comprador saber do problema não torna o negócio válido: cada parte devolve o que recebeu."},
-  ref:"REsp 2.166.273/SP · STJ, 3ª Turma · outubro de 2024", curso:false,
-  regra:"Antes de perguntar como escrever, pergunte se o negócio pode acontecer.",
-  risco:{v:"20 contratos nulos", t:"Você escreveria um contrato para um negócio que ainda não podia ser feito."},
+ {id:"s6", tipo:'situacao',
+  etapa:"e2",
+  tag:"O negócio é viável?",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Achei o ponto do meu restaurante. O contrato de aluguel é de cinco anos, e vou gastar R$ 300 mil na reforma. Se o dono vender o prédio, quem comprar tem que respeitar o meu contrato, né?”</p></div>",
+  pergunta:"O que você responde?",
+  ops:["Tem. Contrato com prazo certo vale também para quem compra.", "Tem, desde que o comprador já saiba do contrato de aluguel antes de comprar.", "Só se o contrato disser isso e estiver averbado na matrícula do prédio.", "Nem precisa. O inquilino tem preferência e pode comprar o prédio antes."],
+  certa:2,
+  ok:"Isso. Você salvou a reforma dele.",
+  bad:"Ele faria a reforma sem saber desse risco.",
+  porque:"Na locação urbana, quem compra o imóvel pode encerrar o aluguel e dar <b>90 dias</b> para o inquilino sair. Para impedir, a lei pede três coisas: prazo certo, uma cláusula dizendo que o contrato continua com o comprador, e a <b>averbação na matrícula</b> (art. 8º da Lei 8.245/91). Preferência só ajuda quem tem dinheiro para comprar o prédio.",
+  dano:"O prédio seria vendido, e ele poderia ter 90 dias para sair e deixar a reforma para trás.",
+  real:{"f": "Um inquilino alugou duas lojas de shopping por dez anos e construiu dois teatros nelas. O contrato dizia que valeria também para um novo dono, mas isso não foi averbado na matrícula. O shopping foi vendido.", "d": "O STJ <b>encerrou o aluguel</b>. A escritura de compra citava a locação, mas isso não bastou: sem a averbação, o comprador não era obrigado a respeitar o contrato."},
+  ref:"REsp 1.669.612/RJ · STJ, 3ª Turma · agosto de 2018",
+  curso:false,
+  regra:"Vai investir em imóvel alugado? Cláusula de continuidade e averbação na matrícula.",
+  risco:{"v": "R$ 300 mil de reforma", "t": "O prédio seria vendido, e o restaurante poderia ter que sair em 90 dias."},
+  faz:{"t": "Escrever a cláusula que obriga o comprador do prédio e deixá-la pronta para averbar.", "m": "Módulo 6"},
   teaser:"Mais da metade. Tem uma coisa para te mostrar."},
 
  {id:'ese-dil', tipo:'ese', img:'dil', marco:true,
   q:`antes de escrever uma linha, você tivesse um roteiro do <u>que investigar em cada caso</u> (pessoas, poderes, o bem, garantias) e de <u>quando parar</u>?`,
   existe:`Está no final do diagnóstico, junto com o seu resultado.`},
 
- {id:"s7", tipo:'situacao', etapa:"e3", tag:"Diagnóstico e orientação",
+ {id:"s7", tipo:'situacao',
+  etapa:"e3",
+  tag:"Diagnóstico e orientação",
   caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Quero sair da franquia, estou no prejuízo. Eles mandaram o distrato. Só quero assinar e me livrar disso.”</p></div><p class=\"cn\">Você lê o documento e encontra esta frase:</p><div class=\"doc dst\">O franqueado dá <u>ampla, geral e irrestrita quitação</u> do contrato e de todos os demais direitos e obrigações da relação.</div>",
-  pergunta:"Você achou um problema. O que diz ao cliente?",
-  ops:["Que ele pode assinar. Se quiser, cobra o prejuízo depois, em outra ação.", "Que, assinando assim, ele perde o direito de cobrar. E mostro as opções.", "Que há um “risco na cláusula de quitação” e que a decisão é dele."], certa:1,
-  ok:"Caminho certo. Ele vai decidir sabendo.", bad:"Seu cliente assinaria sem entender o que perdeu.",
-  porque:"Achar o problema é metade do trabalho. A outra metade é o cliente <b>entender a consequência antes de decidir</b>. Diga em uma frase o que ele perde e mostre os caminhos: acertar o prejuízo agora, colocar uma ressalva no texto ou não assinar.",
+  pergunta:"O que você diz ao cliente?",
+  ops:["Que pode assinar. A quitação encerra o contrato, e não o prejuízo que ele já teve.", "Que, assinando assim, ele não cobra mais o prejuízo. E mostro as opções.", "Que há um “risco na cláusula de quitação” e que a decisão é dele.", "Que não assine. Primeiro entra com a ação e depois discute a saída."],
+  certa:1,
+  ok:"Isso. Ele vai decidir sabendo.",
+  bad:"Seu cliente decidiria sem entender o que perde.",
+  porque:"Achar o problema é metade do trabalho. A outra metade é o cliente <b>entender a consequência antes de decidir</b>. Diga em uma frase o que ele perde e mostre os caminhos: acertar o prejuízo agora, colocar uma ressalva no texto ou não assinar. Falar só em “risco” não explica nada, e mandar brigar é decidir por ele.",
   dano:"Ele assinaria para resolver logo e só depois descobriria que abriu mão da indenização.",
-  real:{f:"Um franqueado assinou um distrato com quitação ampla, geral e irrestrita. Depois, entrou na Justiça para cobrar os prejuízos que teve com a franquia.",
-   d:"A ação foi <b>encerrada sem analisar os prejuízos</b>, por causa da quitação. O TJSP manteve, e o STJ não aceitou reabrir a discussão."},
-  ref:"AREsp 3.062.416/SP · STJ, 4ª Turma · maio de 2026", curso:false,
+  real:{"f": "Um franqueado assinou um distrato com quitação ampla, geral e irrestrita. Depois, entrou na Justiça para cobrar os prejuízos que teve com a franquia.", "d": "A ação foi <b>encerrada sem analisar os prejuízos</b>, por causa da quitação. O TJSP manteve, e o STJ não aceitou reabrir a discussão."},
+  ref:"AREsp 3.062.416/SP · STJ, 4ª Turma · maio de 2026",
+  curso:false,
   regra:"O cliente precisa entender o que perde antes de decidir se assina.",
-  risco:{v:"Toda a indenização", t:"Seu cliente abriria mão de cobrar o prejuízo sem saber disso."},
+  risco:{"v": "Toda a indenização", "t": "Seu cliente decidiria sem entender que deixaria de cobrar o prejuízo."},
+  faz:{"t": "Escrever ao cliente, em uma página, o que ele perde e quais caminhos tem.", "m": "Módulo 5"},
   teaser:"Antes da próxima, uma pergunta rápida sobre o seu jeito de trabalhar."},
 
  {id:'como', tipo:'perfil', campo:'como', titulo:`E hoje, como você costuma fazer um contrato?`,
   ops:[{v:'internet',t:`Pego um modelo na internet e adapto`,ack:`Muita gente começa assim. A próxima situação mostra o risco escondido nisso.`},{v:'antigos',t:`Uso modelos antigos meus ou do escritório`,ack:`Faz sentido. A próxima situação mostra o que costuma vir junto com modelos antigos.`},{v:'ia',t:`Peço para a IA e depois reviso`,ack:`A IA ajuda muito, desde que você saiba o que conferir. Teste isso na próxima.`},{v:'zero',t:`Escrevo do zero`,ack:`Ótimo. Então a próxima é um teste de redação.`},{v:'naofaco',t:`Ainda não faço contratos`,ack:`Sem problema. A próxima mostra um erro que você vai evitar desde o início.`},{v:'outro',t:`De outro jeito (escreva)`,ack:`Anotado. Agora veja a próxima situação.`,txt:{l:`Como você faz?`,p:`Ex.: peço para um colega fazer`,req:1}}]},
 
- {id:"s8", tipo:'situacao', etapa:"e4", tag:"Estruturação e redação",
-  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou vender 9 mil toneladas de soja para uma empresa. Preço e data já combinamos. Se eles atrasarem o pagamento, pagam 10% de multa. Pode escrever.”</p></div>",
-  pergunta:"Você vai escrever a multa. O que faz?",
-  ops:["Escrevo como ele pediu: multa de 10% se a compradora atrasar o pagamento.", "Pergunto o que mais pode dar errado e escrevo a consequência de cada falha.", "Escrevo a multa por atraso. Se for outro problema, o juiz aplica a mesma."], certa:1,
-  ok:"Isso. Você pensou no que ele não pensou.", bad:"A multa ficaria escrita para o problema errado.",
-  porque:"O cliente pensa no problema que já conhece. Quem redige precisa pensar nos outros: e se a compradora <b>desistir</b>? E se não retirar a soja, ou retirar só uma parte? O que não está escrito vira discussão, e a multa do atraso não se estica para cobrir o resto.",
-  dano:"Se a compradora desistisse, o seu cliente não teria multa nenhuma para cobrar.",
-  real:{f:"Uma empresa vendeu 9 mil toneladas de soja. A compradora desistiu: não retirou e não pagou. O contrato só tinha multa para <b>atraso no pagamento</b>.",
-   d:"O juiz e o TJSP deram à vendedora R$ 974 mil de multa. O STJ <b>derrubou</b>: multa por atraso não vale para desistência, e o juiz não pode ampliar o que as empresas escreveram."},
-  ref:"REsp 2.013.493/SP · STJ, 4ª Turma · maio de 2026", curso:true,
-  regra:"Para cada falha possível, uma consequência escrita: atraso, desistência, entrega errada.",
-  risco:{v:"R$ 974 mil", t:"Você escreveria só a multa que o cliente pediu e deixaria a desistência de fora."},
+ {id:"s8", tipo:'situacao',
+  etapa:"e4",
+  tag:"Estruturação e redação",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Vou vender 9 mil toneladas de soja. Se a compradora desistir, ela paga 10% de multa, já combinamos. E se o meu prejuízo for maior que a multa, eu cobro a diferença dela, né?”</p></div>",
+  pergunta:"O que você responde?",
+  ops:["Cobra. Quem causa o prejuízo paga tudo. A multa é só o começo da conta.", "Cobra, se provar na Justiça que o prejuízo foi maior que a multa.", "Não cobra. Quem escolhe multa abre mão do resto, e isso não se muda.", "Só se o contrato disser isso. Sem essa frase, ele fica só com a multa."],
+  certa:3,
+  ok:"Isso. Uma frase decide essa conta.",
+  bad:"Faltaria uma frase. E ela vale muito dinheiro.",
+  porque:"Está no art. 416 do Código Civil: mesmo que o prejuízo seja maior, o credor <b>não pode cobrar a diferença se o contrato não prever</b>. Com a previsão, a multa vira o mínimo, e ele prova o que passou dela. Por isso, antes de escrever a multa, pergunte ao cliente: se der errado, quanto você perde?",
+  dano:"Se a compradora desistisse, ele receberia os 10% e ficaria com o resto do prejuízo.",
+  real:{"f": "Um contrato entre uma multinacional de tecnologia e a sua distribuidora no Brasil limitava a indenização a US$ 1 milhão. A distribuidora foi à Justiça para receber o prejuízo inteiro, e ganhou no tribunal paulista.", "d": "O STJ, por maioria, <b>fez valer o limite escrito</b>. Se o prejuízo passar de US$ 1 milhão, ela não recebe a diferença."},
+  ref:"REsp 1.989.291/SP · STJ, 3ª Turma · outubro de 2023",
+  curso:true,
+  regra:"Escreveu multa? Diga também se o prejuízo maior pode ser cobrado.",
+  risco:{"v": "O prejuízo além da multa", "t": "Seu cliente contaria com um dinheiro que o contrato não deixa cobrar."},
+  faz:{"t": "Escrever essa multa com a frase que permite cobrar o prejuízo maior.", "m": "Módulo 6"},
   teaser:"Faltam só duas situações. Antes, <b>imagine o seu cliente na sua frente</b>."},
 
  /* conversa com o cliente: sem certo ou errado, não conta nas 10 situações */
@@ -1257,35 +1307,46 @@ var STEPS = [
    <p>Copiar um modelo, pedir para a IA ou escrever do zero: <b>tudo isso é só a etapa 4.</b> Se você não mostra as outras cinco, o cliente compara o seu preço com o de um modelo da internet.</p>`,
   diga:`Você não paga por um papel. Paga para saber se deve assinar, com quem e em quais condições.`},
 
- {id:"s9", tipo:'situacao', etapa:"e5", tag:"Revisão do contrato",
-  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“O shopping mandou o contrato da minha loja. São cinco anos, com reajuste todo ano pelo IGP-DI. Já li e gostei. Só confere se está tudo certinho?”</p></div>",
-  pergunta:"Como você revisa?",
-  ops:["Confiro os dados, corrijo o texto e libero. Esse índice é permitido e comum.", "Simulo os cinco anos: se o índice disparar, o que o contrato prevê?", "Libero. Se o índice disparar, depois o juiz troca por um mais justo."], certa:1,
-  ok:"Caminho certo. Revisar é simular.", bad:"O texto estaria certo. O seu cliente, em risco.",
-  porque:"Revisar não é corrigir português. É <b>imaginar o contrato funcionando</b>: e se o índice disparar, a loja vender menos ou alguém quiser sair? Se o contrato não mostra a saída, a hora de negociar é antes de assinar. Um teto para o reajuste ou um índice substituto, por exemplo.",
-  dano:"Seu cliente ficaria preso a um reajuste que não consegue pagar e que o juiz pode não mudar.",
-  real:{f:"Uma loja de shopping tinha o aluguel corrigido pelo IGP-DI, que subiu cerca de 17% na pandemia. Ela pediu à Justiça para trocar o índice pelo IPCA.",
-   d:"<b>Perdeu em todas as instâncias.</b> Para o STJ, não basta o índice subir. É preciso provar um desequilíbrio grave, e isso não ficou provado. O shopping também já tinha dado descontos."},
-  ref:"AgInt no AREsp 2.811.836/SP · STJ, 4ª Turma · março de 2026", curso:false,
-  regra:"Revisar é simular: se der errado, o contrato mostra a saída?",
-  risco:{v:"Cinco anos de aluguel", t:"Você liberaria um contrato sem saída para o dia em que o índice disparasse."},
-  teaser:"A última cabe em um emoji."},
+ {id:"s9", tipo:'situacao',
+  etapa:"e5",
+  tag:"Revisão do contrato",
+  fmt:"doc",
+  caso:"<div class=\"fala\"><small>Seu cliente diz</small><p>“Fechei com uma empresa grande. Vou financiar R$ 800 mil em máquinas só para atender esse contrato, e pago em três anos. Eles mandaram a minuta. O prazo é de três anos, então está tranquilo. Dá uma olhada?”</p></div>",
+  pergunta:"Qual destas cláusulas é a mais perigosa para ele?",
+  ops:["<b>5ª</b> Qualquer das partes pode encerrar o contrato, com aviso de 30 dias.", "<b>7ª</b> O pagamento é feito 60 dias depois da nota fiscal.", "<b>8ª</b> Se a contratada atrasar a entrega, paga multa de 10% sobre o valor do pedido.", "<b>9ª</b> O preço só é reajustado uma vez por ano, pelo IPCA."],
+  certa:0,
+  ok:"Isso. O prazo de três anos não existia.",
+  bad:"A mais perigosa parecia a mais justa.",
+  porque:"Ela vale para os dois lados e por isso parece justa. Mas só um lado tem R$ 800 mil financiados. Com a 5ª, o contrato de três anos <b>pode acabar em 30 dias</b>. Peça um prazo mínimo que pague as máquinas, ou uma compensação para a saída antecipada. O art. 473 do Código Civil protege quem investiu, mas só depois de um processo. As outras três custam dinheiro. Essa pode quebrar a empresa.",
+  dano:"O contrato acabaria em 30 dias, e o financiamento das máquinas continuaria.",
+  real:{"f": "Uma empresa de telemarketing investiu para atender um cliente. Ele encerrou o contrato, e cumpriu o aviso prévio que estava escrito. O tribunal paulista negou a indenização.", "d": "Ela só ganhou no STJ: o aviso era curto demais para recuperar o investimento. E recebe <b>só o que precisou gastar</b> para cumprir o contrato, não o lucro que esperava."},
+  ref:"REsp 1.874.358/SP · STJ, 3ª Turma · agosto de 2021",
+  curso:true,
+  regra:"Leia o prazo junto com a cláusula de saída. Uma pode apagar a outra.",
+  risco:{"v": "R$ 800 mil em máquinas", "t": "O contrato poderia acabar em 30 dias, e a dívida duraria três anos."},
+  faz:{"t": "Montar o pedido de mudança dessa cláusula, com o motivo e um texto novo.", "m": "Módulo 7"},
+  teaser:"A última começa com um emoji."},
 
  {id:'tempo', tipo:'perfil', campo:'tempo', titulo:`Pergunta rápida: há quanto tempo você se formou ou atua?`,
   ops:[{v:'faculdade',t:`Ainda estou na faculdade`},{v:'semoab',t:`Sou formado(a), ainda sem OAB`},{v:'ate3',t:`Até 3 anos de OAB`},{v:'3a10',t:`De 3 a 10 anos`},{v:'mais10',t:`Mais de 10 anos`},{v:'outra',t:`Não sou da área jurídica`}]},
 
- {id:"s10", tipo:'situacao', etapa:"e6", tag:"Formalização e prova",
-  caso:"<div class=\"wa\"><div class=\"who\">Seu cliente e o vendedor</div><div class=\"bub me\">Então fechamos a soja da próxima safra? Depois te mando o contrato com a quantidade e o preço.<small>09:12 ✓✓</small></div><div class=\"bub they emoji\">👍<small>09:14</small></div></div><div class=\"fala\"><small>Seu cliente diz</small><p>“Olha aí, ele mandou o joinha. Está fechado, né? Já posso contar com essa soja?”</p></div>",
-  pergunta:"O que você orienta?",
-  ops:["Que está fechado. Soja não exige contrato escrito, e o 👍 vale como aceite.", "Que confirme por escrito quem vende, quanto, o preço e o prazo, e assine.", "Que faça uma ata notarial da conversa. Com ela, o negócio está garantido."], certa:1,
-  ok:"Isso. Agora dá para provar.", bad:"O 👍 está lá. O contrato, não.",
-  porque:"WhatsApp pode provar um contrato, mas <b>só prova o que está na conversa</b>. Esse 👍 responde a uma mensagem sem quantidade, preço ou prazo. A ata notarial guarda a conversa, mas não coloca nela o que faltou. Formalizar é deixar claro quem aceitou e o que aceitou.",
-  dano:"Seu cliente contaria com uma soja que não conseguiria cobrar.",
-  real:{f:"Uma cooperativa dizia ter fechado pelo WhatsApp a compra de 130 mil sacas de soja. A outra parte não assinou o contrato e não cumpriu.",
-   d:"A cooperativa pediu <b>R$ 9,65 milhões e perdeu</b>. As mensagens não mostravam com segurança quem aceitou, nem a quantidade, o preço e o prazo."},
-  ref:"AREsp 3.217.736/GO · STJ, decisão da relatora · setembro de 2026", curso:false,
+ {id:"s10", tipo:'situacao',
+  etapa:"e6",
+  tag:"Formalização e prova",
+  caso:"<div class=\"wa\"><div class=\"who\">Seu cliente e o vendedor</div><div class=\"bub me\">Então fechamos a soja da próxima safra?<small>09:12 ✓✓</small></div><div class=\"bub they emoji\">👍<small>09:14</small></div><div class=\"bub me\">Mandei o contrato na plataforma, com a quantidade, o preço e a data.<small>10:30 ✓✓</small></div><div class=\"bub they\">Assinado.<small>10:41</small></div></div><div class=\"fala\"><small>Seu cliente pergunta</small><p>“Ele assinou com um código que chegou no e-mail. Não tem certificado digital nem testemunha. Precisa refazer?”</p></div>",
+  pergunta:"O que você responde?",
+  ops:["Não precisa. Guarde o contrato e o relatório de assinaturas da plataforma.", "Precisa. Sem o certificado digital ICP-Brasil, a assinatura eletrônica não tem validade.", "Precisa de duas testemunhas. Sem elas, não dá para executar o contrato.", "Não precisa. O joinha já fechava o negócio, e o contrato só confirmou."],
+  certa:0,
+  ok:"Isso. Nem tudo precisa ser refeito.",
+  bad:"Você refaria o que já vale, ou confiaria no que não prova.",
+  porque:"O 👍 sozinho provava pouco: não dizia quantidade, preço nem data. O contrato assinado resolve. A lei aceita assinatura <b>fora da ICP-Brasil</b> quando as partes aceitam aquele meio (MP 2.200-2, art. 10, § 2º). E dispensa testemunhas quando a plataforma confere a integridade do documento (art. 784, § 4º, do CPC). Se ele negar a assinatura, o relatório ajuda a provar.",
+  dano:"Refazer à toa atrasa o negócio e dá ao outro lado a chance de desistir. Confiar só no 👍 é pior.",
+  real:{"f": "Uma cooperativa dizia ter fechado pelo WhatsApp a compra de 130 mil sacas de soja, sem contrato assinado. Pediu <b>R$ 9,65 milhões e perdeu</b>: as mensagens não mostravam com segurança o que foi combinado.", "d": "Em outro caso, a cobrança de um título com assinatura eletrônica fora da ICP-Brasil foi barrada logo no início. O STJ <b>mandou seguir</b>: o juiz não pode recusar a assinatura só por isso."},
+  ref:"AREsp 3.217.736/GO (setembro de 2026) e REsp 2.205.708/PR (novembro de 2025) · STJ",
+  curso:true,
   regra:"Negócio fechado é o que você consegue provar: quem, o quê, quanto e até quando.",
-  risco:{v:"R$ 9,65 milhões", t:"Seu cliente contaria com um negócio que não conseguiria provar."},
+  risco:{"v": "A prova do negócio", "t": "Você refaria um contrato que já valia, ou confiaria em um emoji que prova pouco."},
+  faz:{"t": "Montar a pasta de provas desse contrato: o que guardar e por quê.", "m": "Módulo 8"},
   teaser:"Pronto: 10 de 10. Só mais quatro perguntas rápidas para montar seu resultado."},
 
  {id:'ia', tipo:'perfil', campo:'ia', titulo:`Você usa inteligência artificial no trabalho?`,
@@ -1308,10 +1369,6 @@ var STEPS = [
  {id:'loader', tipo:'loader'},
  {id:'captura', tipo:'captura'}
 ];
-
-/* posição da resposta certa em cada situação (A=0, B=1, C=2), para não haver padrão */
-var POS=[1,2,0,2,0,1,0,2,1,0];
-STEPS.filter(function(s){return s.tipo==='situacao'}).forEach(function(t,k){var c=t.ops[t.certa],o=t.ops.filter(function(x,j){return j!==t.certa});o.splice(POS[k],0,c);t.ops=o;t.certa=POS[k];});
 
 var ETAPAS = [
  {k:'base', n:'base', t:'Fundamentos: quais regras incidem?', d:'Qual lei se aplica antes de qualquer cláusula.'},
@@ -1360,7 +1417,9 @@ function save(){try{localStorage.setItem(CONFIG.STORAGE,JSON.stringify(S))}catch
 var params=new URLSearchParams(location.search), UTM={};
 params.forEach(function(v,k){if(/^(utm_|fbclid|gclid|src|sck|xcod)/i.test(k))UTM[k]=v});
 
-function score(){var n=0;TESTS.forEach(function(t){if(S.ans[t.id]===t.certa)n++});return n}
+function acertou(t){var a=S.ans[t.id];return Array.isArray(t.certa)?Array.isArray(a)&&a.join()===t.certa.join():a===t.certa}
+function letras(a){return (Array.isArray(a)?a:[a]).map(function(x){return String.fromCharCode(65+x)})}
+function score(){return TESTS.filter(acertou).length}
 function answered(){return TESTS.filter(function(t){return S.ans[t.id]!==undefined}).length}
 function testNum(st){return TESTS.indexOf(st)+1}
 
@@ -1456,19 +1515,19 @@ var R={
  },
 
  situacao:function(st,el){
-  var n=testNum(st), a=S.ans[st.id];
+  var n=testNum(st), a=S.ans[st.id], multi=Array.isArray(st.certa), certas=multi?st.certa:[st.certa], sel=[];
   var h=toast()+'<div class="kicker"><span class="num">Situação '+n+'</span><span class="et">· '+st.tag+'</span></div>'+
-   '<div class="case">'+st.caso+'</div><h2 class="qtitle">'+st.pergunta+'</h2><div class="opts" id="opts">';
-  st.ops.forEach(function(o,j){h+='<button class="opt" data-j="'+j+'"><span class="k">'+String.fromCharCode(65+j)+'</span><span>'+o+'</span></button>'});
-  h+='</div><div id="fb"></div>';
+   '<div class="case">'+st.caso+'</div><h2 class="qtitle">'+st.pergunta+'</h2><div class="opts'+(st.fmt==='doc'?' cl':'')+(multi?' multi':'')+'" id="opts">';
+  st.ops.forEach(function(o,j){h+='<button class="opt" data-j="'+j+'"'+(multi?' aria-pressed="false"':'')+'><span class="k">'+String.fromCharCode(65+j)+'</span><span>'+o+'</span></button>'});
+  h+='</div>'+(multi?'<button class="btn btn-p btn-full cont" id="conf" disabled>Conferir minha resposta <span class="arr">→</span></button>':'')+'<div id="fb"></div>';
   el.innerHTML=h;
   var opts=$('#opts',el);
   function reveal(j,first){
-    opts.classList.add('done');
-    $$('.opt',opts).forEach(function(b){var k=+b.getAttribute('data-j');b.disabled=true;if(k===st.certa)b.classList.add('right');else if(k===j)b.classList.add('wrong')});
-    var ok=j===st.certa, last=n===10;
+    opts.classList.add('done'); var cb=$('#conf',el); if(cb)cb.remove(); var js=multi?j:[j];
+    $$('.opt',opts).forEach(function(b){var k=+b.getAttribute('data-j');b.disabled=true;b.classList.remove('sel');if(certas.indexOf(k)>-1){b.classList.add('right');if(multi&&js.indexOf(k)<0)b.classList.add('falta')}else if(js.indexOf(k)>-1)b.classList.add('wrong')});
+    var ok=acertou(st), last=n===10, lt=letras(st.certa);
     var f='<div class="fb">'+
-     '<div class="verd"><img src="assets/img/'+(ok?'joinha':'ops')+'-busto.webp" alt="" width="130" height="'+(ok?150:130)+'"><div class="t '+(ok?'ok':'bad')+'">'+(ok?st.ok:st.bad)+'<small>'+(ok?'Você acertou.':'A resposta certa é a '+String.fromCharCode(65+st.certa)+'.')+'</small></div></div>'+
+     '<div class="verd"><img src="assets/img/'+(ok?'joinha':'ops')+'-busto.webp" alt="" width="130" height="'+(ok?150:130)+'"><div class="t '+(ok?'ok':'bad')+'">'+(ok?st.ok:st.bad)+'<small>'+(ok?'Você acertou.':(multi?'Era para marcar '+lt.join(' e ')+', e só elas.':'A resposta certa é a '+lt[0]+'.'))+'</small></div></div>'+
      '<div class="why"><h4>'+(ok?'Por que esse é o caminho':'O que fazer, e por quê')+'</h4><p>'+st.porque+'</p></div>'+
      (ok?'':'<div class="prat"><h4>O prejuízo do cliente</h4><p>'+st.dano+'</p></div>')+
      '<div class="juris"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 006 0zM19 7l-3 7a3 3 0 006 0z"/></svg>'+(ok?'Já aconteceu de verdade':'Isso já foi parar na Justiça')+'</h4><p>'+st.real.f+'</p><div class="dec"><b>O que o tribunal decidiu</b><p>'+st.real.d+'</p></div><p class="jp">'+st.ref+(st.curso?' <span>decisão estudada no curso</span>':'')+'</p></div>'+
@@ -1483,7 +1542,10 @@ var R={
     }
   }
   if(a!==undefined) reveal(a,false);
-  else $$('.opt',opts).forEach(function(b){b.onclick=function(){var j=+b.getAttribute('data-j');S.ans[st.id]=j;save();b.classList.add('sel');setTimeout(function(){reveal(j,true)},180)}});
+  else if(multi){var cf=$('#conf',el);
+    $$('.opt',opts).forEach(function(b){b.onclick=function(){var j=+b.getAttribute('data-j'),p=sel.indexOf(j);if(p>-1)sel.splice(p,1);else sel.push(j);var on=p<0;b.classList.toggle('sel',on);b.setAttribute('aria-pressed',on);cf.disabled=!sel.length}});
+    cf.onclick=function(){sel.sort();S.ans[st.id]=sel;save();reveal(sel,true)}}
+   else $$('.opt',opts).forEach(function(b){b.onclick=function(){var j=+b.getAttribute('data-j');S.ans[st.id]=j;save();b.classList.add('sel');setTimeout(function(){reveal(j,true)},180)}});
  },
 
  ese:function(st,el){
@@ -1494,7 +1556,7 @@ var R={
    ia:'<div class="chat" role="img" aria-label="Exemplo ilustrativo" style="width:100%"><div class="top"><span class="av"><img src="assets/img/logo-ac-branco.png" alt="" style="filter:invert(1);width:24px"></span><div><b>Assistente da formação</b><span>preparado com os materiais do método</span></div></div><div class="msg u">Vou redigir uma promessa de compra e venda de imóvel rural. O que eu confiro antes?</div><div class="msg b">Antes da minuta, confirme:<ul><li>matrícula atualizada e cadeia dominial</li><li>CAR, ITR e certidões do imóvel</li><li>certidões pessoais dos vendedores</li><li>ônus, penhoras e ações em curso</li></ul></div><p class="disc">Exemplo ilustrativo de consulta.</p></div>'
   }[st.img];
   var h='<div class="ese">';
-  if(st.marco){var d='';TESTS.forEach(function(t){var a=S.ans[t.id];d+='<i class="'+(a===undefined?'':(a===t.certa?'ok':'bad'))+'"></i>'});
+  if(st.marco){var d='';TESTS.forEach(function(t){var a=S.ans[t.id];d+='<i class="'+(a===undefined?'':(acertou(t)?'ok':'bad'))+'"></i>'});
     h+='<div class="milestone"><img src="assets/img/apontando-busto.webp" alt="" width="70" style="width:64px;flex:none"><div><b>Mais da metade!</b><span>'+answered()+' regras no seu Guia de Bolso. Faltam '+(10-answered())+' situações.</span><div class="dots">'+d+'</div></div></div>';}
   h+='<div class="q"><span>e se…</span><p>'+st.q+'</p></div><div class="vis">'+vis+'</div>'+
    '<div class="exist"><span class="stamp">EXISTE.</span><span>'+st.existe+'</span></div>'+
@@ -1543,16 +1605,16 @@ function maskTel(v){var d=v.replace(/\D/g,'').slice(0,11);if(d.length<=2)return 
 var DDD_UF={'11':'SP','12':'SP','13':'SP','14':'SP','15':'SP','16':'SP','17':'SP','18':'SP','19':'SP','21':'RJ','22':'RJ','24':'RJ','27':'ES','28':'ES','31':'MG','32':'MG','33':'MG','34':'MG','35':'MG','37':'MG','38':'MG','41':'PR','42':'PR','43':'PR','44':'PR','45':'PR','46':'PR','47':'SC','48':'SC','49':'SC','51':'RS','53':'RS','54':'RS','55':'RS','61':'DF','62':'GO','64':'GO','63':'TO','65':'MT','66':'MT','67':'MS','68':'AC','69':'RO','71':'BA','73':'BA','74':'BA','75':'BA','77':'BA','79':'SE','81':'PE','87':'PE','82':'AL','83':'PB','84':'RN','85':'CE','88':'CE','86':'PI','89':'PI','91':'PA','93':'PA','94':'PA','92':'AM','97':'AM','95':'RR','96':'AP','98':'MA','99':'MA'};
 
 function label(campo,v){var st=STEPS.filter(function(s){return s.campo===campo})[0]; if(!st)return v||''; var f=function(x){var o=st.ops.filter(function(z){return z.v===x})[0];return o?o.t:x}; return Array.isArray(v)?v.map(f).join(', '):(v?f(v):'')}
-function cegas(){var out=[];ETAPAS.forEach(function(e){var ts=TESTS.filter(function(t){return t.etapa===e.k}), w=ts.filter(function(t){return S.ans[t.id]!==t.certa}).length; if(w)out.push(e.t)});return out}
+function cegas(){var out=[];ETAPAS.forEach(function(e){var ts=TESTS.filter(function(t){return t.etapa===e.k}), w=ts.filter(function(t){return !acertou(t)}).length; if(w)out.push(e.t)});return out}
 
 function sendLead(){
   if(S.leadSent||S.demo)return;
-  var d=S.lead.tel.replace(/\D/g,''), resp=TESTS.map(function(t,k){var a=S.ans[t.id];return (k+1)+':'+(a===undefined?'-':String.fromCharCode(65+a))+(a===t.certa?'✓':'✗')}).join(' ');
+  var d=S.lead.tel.replace(/\D/g,''), resp=TESTS.map(function(t,k){var a=S.ans[t.id];return (k+1)+':'+(a===undefined?'-':letras(a).join('+'))+(acertou(t)?'✓':'✗')}).join(' ');
   var profLbl={advogado:'Advogado(a)',bacharel:'Bacharel em Direito',estudante:'Estudante de Direito',outra:'Outra: '+S.lead.outra}[S.lead.prof];
   var data={data:new Date().toLocaleString('pt-BR'),nome:S.lead.nome,whatsapp:S.lead.tel,uf:DDD_UF[d.slice(0,2)]||'',profissao:profLbl,acertos:score(),
     situacao:label('situacao',S.perfil.situacao),trava:label('trava',S.perfil.trava),areas:label('areas',S.perfil.areas).replace('Outro (escreva)',function(){return 'Outro: '+(S.perfil.areas_txt||'')}),como_faz:S.perfil.como==='outro'?'Outro: '+(S.perfil.como_txt||''):label('como',S.perfil.como),
     tempo:label('tempo',S.perfil.tempo),ia:label('ia',S.perfil.ia),quando:label('quando',S.perfil.quando),objecao:label('objecao',S.perfil.objecao)+((S.perfil.compraria||[]).length?' || INVESTIRIA EM: '+S.perfil.compraria.map(function(x){return label('compraria',x).replace(' (escreva)','')}).join(' + '):'')+(S.perfil.compraria_txt?' || PROBLEMA: '+S.perfil.compraria_txt:''),
-    pontos_cegos:cegas().join(' | '),respostas:'v13 '+resp+(S.perfil.protege?' || FICO PROTEGIDO?: '+label('protege',S.perfil.protege):'')+(S.perfil.custa?' || POR QUE CUSTA?: '+label('custa',S.perfil.custa):''),utm_source:UTM.utm_source||'',utm_medium:UTM.utm_medium||'',utm_campaign:UTM.utm_campaign||'',utm_content:UTM.utm_content||'',utm_term:UTM.utm_term||'',pagina:location.href.split('#')[0]};
+    pontos_cegos:cegas().join(' | '),respostas:'v14 '+resp+(S.perfil.protege?' || FICO PROTEGIDO?: '+label('protege',S.perfil.protege):'')+(S.perfil.custa?' || POR QUE CUSTA?: '+label('custa',S.perfil.custa):''),utm_source:UTM.utm_source||'',utm_medium:UTM.utm_medium||'',utm_campaign:UTM.utm_campaign||'',utm_content:UTM.utm_content||'',utm_term:UTM.utm_term||'',pagina:location.href.split('#')[0]};
   if(CONFIG.LEAD_WEBHOOK){try{fetch(CONFIG.LEAD_WEBHOOK,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)})}catch(e){}}
   track('Lead',{content_name:'Diagnóstico Contratual',acertos:score(),profissao:S.lead.prof,quando:S.perfil.quando||''});
   try{gtag('event','generate_lead',{value:0,currency:'BRL'})}catch(e){}
@@ -1565,22 +1627,26 @@ function showResult(){
   first=first.charAt(0).toUpperCase()+first.slice(1).toLowerCase();
   var perfil, ptxt;
   var com='Muita gente aprende contratos copiando e colando: acha um modelo, troca os nomes e entrega. Nunca precisou decidir, então nunca desenvolveu esse raciocínio. ', fim='Para cada situação do teste, existe um caso parecido que já foi parar na Justiça. Atuar com contratos é mais complexo do que parece, e é por isso que vale tanto.';
-  if(sc>=9){perfil='Você raciocina bem. E em um contrato novo?';ptxt='Você foi muito bem. A pergunta agora é outra: você chegaria à resposta com a mesma segurança em um contrato que nunca viu? '+fim}
-  else if(sc>=6){perfil='Bom raciocínio, com falhas que custam caro.';ptxt='Você acertou a maior parte. '+com+fim}
+  var pronta='Só que, aqui, a resposta certa já estava escrita na tela, e você precisou reconhecer. No escritório, o cliente conta a história e ninguém mostra quatro opções: é você quem percebe o problema, acha a regra e escreve a cláusula. ';
+  var disse=S.perfil.protege==='travo'?'Você mesmo contou que trava quando o cliente pergunta se está protegido. ':S.perfil.custa==='desconto'?'Você mesmo contou que acaba dando desconto quando o cliente pergunta por que custa tudo isso. ':'';
+  if(sc>=9){perfil='Você reconhece a resposta. E sem as alternativas?';ptxt='Você foi muito bem: '+sc+' de 10. '+pronta+disse}
+  else if(sc>=6){perfil='Bom raciocínio, com falhas que custam caro.';ptxt='Você acertou '+sc+' de 10. '+pronta+disse+'E, nas que errou, quem pagaria seria o cliente.'}
   else {perfil='Contrato é mais difícil do que te contaram.';ptxt=com+fim}
   var tv=TRAVA[S.perfil.trava]||null;
   setV('nome1',first); setV('score',sc+'/10'); setV('perfil',perfil); setV('perfilTxt',ptxt);
   $('#ring2').style.setProperty('--p',sc*10);
   var trv=$('[data-v="travaTxt"]'); if(tv){trv.innerHTML='Você contou que o que mais te trava é <b>'+tv.t+'</b>. Guarde isso: mais abaixo eu mostro em qual módulo isso se resolve.'} else trv.style.display='none';
   // mapa: onde o cliente ficaria em risco
-  var err=TESTS.filter(function(t){return S.ans[t.id]!==t.certa}), nE=err.length;
-  setV('mapaTit', nE?('Em '+(nE===1?'1 delas, se fosse seu cliente, ele teria':nE+' delas, se fossem seus clientes, eles teriam')+' saído '+(nE===1?'prejudicado.':'prejudicados.')):'E você teria protegido o cliente em todas.');
-  setV('mapaTxt', nE?'Não são apenas exercícios. Nos casos reais, eram clientes de verdade, com dinheiro, terra, imóvel e reputação em jogo. Se fosse você no atendimento, com a resposta que deu:':'Dinheiro, terra, imóvel e reputação estavam em jogo, e você tomou a decisão certa. O próximo caso, porém, não vem com três alternativas.');
-  $('#nos').innerHTML=TESTS.map(function(t,k){return '<i class="'+(S.ans[t.id]===t.certa?'g':'r')+'">'+(k+1)+'</i>'}).join('');
+  var err=TESTS.filter(function(t){return !acertou(t)}), nE=err.length;
+  setV('mapaTit', nE?('Em '+(nE===1?'1 delas, se fosse seu cliente, ele teria':nE+' delas, se fossem seus clientes, eles teriam')+' saído '+(nE===1?'prejudicado.':'prejudicados.')):'Você acertou as 10. Agora, faça sem as alternativas.');
+  setV('mapaTxt', nE?'Não são apenas exercícios. Nos casos reais, eram clientes de verdade, com dinheiro, terra, imóvel e reputação em jogo. Se fosse você no atendimento, com a resposta que deu:':'Dinheiro, terra, imóvel e reputação estavam em jogo, e você reconheceu a decisão certa em todas. Reconhecer é o começo. O cliente paga por quem faz.');
+  $('#nos').innerHTML=TESTS.map(function(t,k){return '<i class="'+(acertou(t)?'g':'r')+'">'+(k+1)+'</i>'}).join('');
   $('#nos').setAttribute('aria-label','Você protegeu o cliente em '+sc+' de 10 situações');
+  var ORD=['s8','s7','s9','s5','s2','s6','s3','s10','s1','s4'];
   var rc=function(t){return '<div class="rk"><div class="rk-n">'+testNum(t)+'</div><div><small>'+t.tag+'</small><p>'+t.risco.t+'</p></div><div class="rk-v"><small>em jogo</small><b>'+t.risco.v+'</b></div></div>'};
-  $('#riscos').innerHTML=err.slice(0,3).map(rc).join('')+(nE>3?'<details><summary>Ver os outros '+(nE-3)+(nE===4?' caso':' casos')+'</summary>'+err.slice(3).map(rc).join('')+'</details>':'')+(nE?'<p class="rk-f">Um cliente prejudicado não volta. E conta para os outros.</p>':'');
-  $('#regras').innerHTML=TESTS.map(function(t){var ok=S.ans[t.id]===t.certa;return '<li><p>'+t.regra+'<small>'+(ok?'✓ você acertou':'✗ ponto cego')+' · '+t.tag+'</small></p></li>'}).join('');
+  $('#riscos').innerHTML=err.slice(0,3).map(rc).join('')+(nE>3?'<details><summary>Ver os outros '+(nE-3)+(nE===4?' caso':' casos')+'</summary>'+err.slice(3).map(rc).join('')+'</details>':'')+(nE?'<p class="rk-f">Um cliente prejudicado não volta. E conta para os outros.</p>':'')+
+   (sc>=6?'<p class="faz-h">'+(nE?'E nas que você acertou: conseguiria fazer sozinho?':'Você conseguiria fazer isto sozinho?')+'</p><p class="faz-p">Escolher a resposta é o primeiro passo. Isto é o que o cliente contrata:</p>'+TESTS.filter(acertou).sort(function(a,b){return ORD.indexOf(a.id)-ORD.indexOf(b.id)}).slice(0,3).map(function(t){return '<div class="rk sozinho"><div class="rk-n">'+testNum(t)+'</div><div><small>'+t.tag+'</small><p>'+t.faz.t+'</p></div><div class="rk-v"><small>você aprende no</small><b>'+t.faz.m+'</b></div></div>'}).join(''):'');
+  $('#regras').innerHTML=TESTS.map(function(t){var ok=acertou(t);return '<li><p>'+t.regra+'<small>'+(ok?'✓ você acertou':'✗ ponto cego')+' · '+t.tag+'</small></p></li>'}).join('');
   // foco personalizado
   var foco=$('#foco'); if(tv){foco.innerHTML='<p class="h3">Para quem trava em “'+tv.t+'”</p><p>'+tv.foco+'</p>';$$('#covers li').forEach(function(im){if((im.getAttribute('data-c')||'').indexOf(tv.c)>-1)im.classList.add('hl')})} else foco.style.display='none';
   var arS=S.perfil.areas||[];$$('#areas-l li').forEach(function(li){if(arS.indexOf(li.getAttribute('data-a'))>-1)li.classList.add('hl')});
@@ -1597,7 +1663,7 @@ function showResult(){
   setV('fechTxt',fech);
   var ps={teoria:'Você disse que tem medo de ser mais teoria que não se aplica. Então faça o teste mais honesto: abra a etapa do contrato que está na sua mesa, use a ferramenta dela e veja se ajudou. Você tem 7 dias para isso, com reembolso integral se não servir.',
     frustrado:'Você disse que já comprou curso que não ajudou. Por isso existe a garantia: você tem 7 dias para conhecer tudo e, se não for o que esperava, pede o reembolso integral sem justificar.',
-    preco:'Você disse que o valor pesa. Faça a conta pela situação 2: uma frase que faltou custou R$ 3,24 milhões. O curso custa menos de R$ 0,70 por dia. E você ainda tem 7 dias para pedir reembolso.',
+    preco:'Você disse que o valor pesa. Faça a conta pela situação 10: sem um contrato assinado, uma cooperativa pediu R$ 9,65 milhões e perdeu. O curso custa menos de R$ 0,70 por dia. E você ainda tem 7 dias para pedir reembolso.',
     tempo:'Você disse que falta tempo. O método foi organizado para consulta: quando o contrato chegar, você vai direto à etapa de que precisa, com a ferramenta na mão.',
     nada:'Você disse que, se for bom, investe. Você tem 7 dias para conhecer os materiais e decidir com calma, com reembolso integral se não for o que espera.'}[S.perfil.objecao]||'Você tem 7 dias, contados da compra, para conhecer tudo e pedir reembolso integral se não for o que espera.';
   setV('psTxt',ps);
@@ -1637,7 +1703,7 @@ function setV(k,v){$$('[data-v="'+k+'"]').forEach(function(e){e.innerHTML=v})}
 
 /* atalho de revisão: #resultado preenche respostas de exemplo (não envia lead) */
 if(location.hash==='#resultado'){
-  TESTS.forEach(function(t,k){S.ans[t.id]=(k%3===2)?0:t.certa});
+  TESTS.forEach(function(t,k){S.ans[t.id]=(k%3===2)?(Array.isArray(t.certa)?[0]:(t.certa?0:1)):t.certa});
   S.perfil={situacao:'sufoco',trava:'lei',areas:['imobiliario','agro'],como:'internet',tempo:'ate3',ia:'asvezes',quando:'30d',objecao:'teoria'};
   S.lead={nome:'Visitante Teste',tel:'(67) 99999-9999',prof:'advogado'}; S.demo=true;
   showResult();
